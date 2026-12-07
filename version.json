@@ -1,5 +1,5 @@
 {
-  "version": "3.91.1",
+  "version": "3.92.0",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Corrige la cinematique et les images d'evenements de La Derniere Veille."
+  "notes": "Interne : affichage du Gardien range en liste d'etapes. Rien ne change a l'ecran."
 }
