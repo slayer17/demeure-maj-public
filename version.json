@@ -1,5 +1,5 @@
 {
-  "version": "3.87.12",
+  "version": "3.87.13",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Appli sans aucun secret integre. Mises a jour depuis le depot public. Nouvelle cle de signature : reinstaller l'appli une fois."
+  "notes": "Securite : verification des scenarios, des parties et des messages recus. Aucun secret dans l'appli."
 }
