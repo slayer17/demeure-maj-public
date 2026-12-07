@@ -1,5 +1,5 @@
 {
-  "version": "3.89.2",
+  "version": "3.90.0",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Corrige les notifications reçues en double ou triple par les joueurs."
+  "notes": "Plus aucune liaison par Internet : tout passe par le Wi-Fi local du Gardien."
 }
