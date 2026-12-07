@@ -1,5 +1,6 @@
 {
-  "version": "3.92.0",
+  "version": "3.92.1",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Interne : affichage du Gardien range en liste d'etapes. Rien ne change a l'ecran."
+  "notes": "La video d'ouverture de « De l'autre cote du miroir » est la nouvelle.",
+  "code": 236
 }
