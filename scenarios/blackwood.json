@@ -1,0 +1,1064 @@
+[
+ {
+  "id": "mwrnjrcp",
+  "cree": "2026-11-22T09:46:24.697Z",
+  "params": {
+   "joueurs": "3",
+   "duree": "2 h",
+   "diff": "Normale",
+   "mode": "unique",
+   "theme": "Un chasseur hors du temps — Un rituel qui a mal tourné",
+   "idees": "Où : 🔀 Un mélange. La demeure : Le manoir d'une vieille famille. L'époque : Années 1920. Ce qui s'est passé : Un rituel qui a mal tourné. La menace : Un chasseur hors du temps (1 Chien de Tindalos, 2 Cultistes). Le personnage clé : Josiah Blackwood, la victime à sauver. Pour gagner : Sauver quelqu'un et le ramener · lieu : au choix de l'appli. Le rebondissement : Aucun, histoire directe. L'ambiance : Course contre la montre. Réglages : 3 ou 4 investigateur(s) · 2 h · Normale. Monstres : 1 Chien de Tindalos, 2 Cultistes. 8 tuiles.",
+   "interview": {
+    "lieu": "melange",
+    "depart": "",
+    "fin": "",
+    "imposees": [],
+    "demeure": "Le manoir d'une vieille famille",
+    "epoque": "Années 1920",
+    "evenement": "Un rituel qui a mal tourné",
+    "menace": "Un chasseur hors du temps",
+    "perso": "Josiah Blackwood",
+    "role": "la victime à sauver",
+    "gagner": "escorte",
+    "twist": "Aucun, histoire directe",
+    "ambiance": "Course contre la montre",
+    "faits": "Le professeur Ambrose Blackwood, père de Josiah, a tenté un rituel pour voir à travers le temps, dans son cabinet du manoir. Le rituel a mal tourné : il a attiré une créature qui chasse à travers les angles du temps. Ambrose est mort la nuit du rituel, il y a trois jours. Son fils Josiah Blackwood, un jeune homme de 19 ans, a tout vu ; la créature le traque lui aussi. Il s'est enfermé quelque part dans la propriété et n'ose plus bouger. Les investigateurs sont appelés par le notaire de la famille, Maître Henry Pratt, un homme honnête qui a reçu un télégramme affolé de Josiah. Personne n'est coupable : c'est un accident. Il faut retrouver Josiah et le ramener avant que la créature ne l'atteigne."
+   },
+   "ivRep": {
+    "reglages": {
+     "joueurs": "3",
+     "duree": "2 h",
+     "diff": "Normale",
+     "enigmes": "normal",
+     "traitre": "non",
+     "plus": ""
+    },
+    "tuiles": {
+     "depart": "",
+     "fin": "",
+     "imposees": []
+    },
+    "perso": {
+     "nom": "Josiah Blackwood",
+     "libre": "",
+     "choix": "la victime à sauver"
+    },
+    "lieu": {
+     "choix": "melange",
+     "libre": ""
+    },
+    "demeure": {
+     "libre": "",
+     "choix": "Le manoir d'une vieille famille"
+    },
+    "epoque": {
+     "libre": "",
+     "choix": "Années 1920"
+    },
+    "evenement": {
+     "libre": "",
+     "choix": "Un rituel qui a mal tourné"
+    },
+    "menace": {
+     "libre": "",
+     "choix": "Un chasseur hors du temps"
+    },
+    "gagner": {
+     "libre": "",
+     "choix": "escorte"
+    },
+    "fin": {},
+    "twist": {
+     "libre": "",
+     "choix": "Aucun, histoire directe"
+    },
+    "ambiance": {
+     "libre": "",
+     "choix": "Course contre la montre"
+    },
+    "faits": "Le professeur Ambrose Blackwood, père de Josiah, a tenté un rituel pour voir à travers le temps, dans son cabinet du manoir. Le rituel a mal tourné : il a attiré une créature qui chasse à travers les angles du temps. Ambrose est mort la nuit du rituel, il y a trois jours. Son fils Josiah Blackwood, un jeune homme de 19 ans, a tout vu ; la créature le traque lui aussi. Il s'est enfermé quelque part dans la propriété et n'ose plus bouger. Les investigateurs sont appelés par le notaire de la famille, Maître Henry Pratt, un homme honnête qui a reçu un télégramme affolé de Josiah. Personne n'est coupable : c'est un accident. Il faut retrouver Josiah et le ramener avant que la créature ne l'atteigne."
+   }
+  },
+  "steps": {
+   "concept": {
+    "titre": "Les Angles de Blackwood",
+    "accroche": "Un rituel interdit a ouvert les angles du temps, et une bête sans âge poursuit le dernier héritier des Blackwood.",
+    "introduction": "Novembre 1926. Par une nuit d'automne pluvieuse, Maître Henry Pratt, notaire de la famille Blackwood, vous a réunis en urgence. Quelques heures plus tôt, il a reçu un télégramme incohérent de Josiah Blackwood, le fils unique du professeur Ambrose Blackwood. Le jeune homme de dix-neuf ans y annonce la mort brutale de son père, parle d'ombres aux angles impossibles qui rampent sur les murs, et supplie qu'on vienne le chercher avant que « la chose des angles » ne le trouve. La police a cru à une farce d'étudiant. Alors Maître Pratt s'est tourné vers vous. Dans les papiers du professeur, il a trouvé vos noms, notés de la main d'un certain docteur Silas Wren : « Si un jour le pire arrive, ce sont eux qu'il faut appeler. » Vous arrivez devant la grille rouillée du manoir. La bâtisse est plongée dans le noir, battue par le vent. La porte est entrouverte, et un froid glacial suinte des murs. Chaque minute compte : si Josiah est encore vivant, il ne tiendra plus très longtemps.",
+    "verite": "Il y a trois jours, dans son cabinet, installé dans la Salle de la tour, le professeur Ambrose Blackwood a mené un rituel pour observer le passé à travers les angles du temps, grâce à des pages d'un grimoire que son ami Silas Wren lui avait confiées : il voulait voir où furent dressées les premières Veilles. Le rituel a mal tourné et attiré un Chien de Tindalos, un prédateur qui traque ses proies à travers les angles aigus de l'espace. Ambrose en est mort la nuit même. Josiah a tout vu, et la créature a maintenant sa trace. Terrifié, il a envoyé un télégramme au notaire, puis s'est enfermé dans une pièce de la propriété dont il n'ose plus sortir. Personne n'est coupable : c'est un accident. La créature se rapproche de lui un peu plus chaque heure ; les investigateurs doivent le retrouver et le ramener avant qu'elle ne l'atteigne. Depuis des semaines, deux adorateurs d'un vieux culte de la région rôdaient autour du manoir, intrigués par les recherches de Ambrose. Le rituel a confirmé leurs croyances : ils veulent maintenant livrer Josiah à la bête, qu'ils vénèrent.",
+    "personnages": [
+     {
+      "nom": "Josiah Blackwood",
+      "role": "jeune homme de 19 ans, témoin du rituel, traqué par la créature et enfermé dans la propriété"
+     },
+     {
+      "nom": "Ambrose Blackwood",
+      "role": "son père, érudit de l'occulte, mort il y a trois jours à cause de son rituel"
+     },
+     {
+      "nom": "Maître Henry Pratt",
+      "role": "notaire honnête de la famille, qui a appelé les investigateurs"
+     }
+    ],
+    "choix": [
+     {
+      "numero": 1,
+      "question": "Que devient Josiah Blackwood ?",
+      "effet": "détermine l'objectif",
+      "options": [
+       {
+        "lettre": "A",
+        "libelle": "Josiah Blackwood, la victime à sauver — Sauver quelqu'un et le ramener",
+        "consequence": "Sauver quelqu'un et le ramener"
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "question": "Quel secret l'enquête révèle-t-elle ?",
+      "effet": "détermine le secret révélé par l'enquête",
+      "options": [
+       {
+        "lettre": "A",
+        "libelle": "Un rituel qui a mal tourné",
+        "consequence": "Aucun, histoire directe"
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "question": "Où Josiah Blackwood est-il retenu ?",
+      "effet": "détermine la salle du dernier indice",
+      "options": [
+       {
+        "lettre": "A",
+        "libelle": "🔀 Un mélange",
+        "consequence": "Grenier"
+       }
+      ]
+     }
+    ],
+    "relu": true
+   },
+   "plan": {
+    "description": "Le manoir d'une vieille famille. De l'extérieur jusqu'aux profondeurs.",
+    "depart": "Entrée",
+    "salles": [
+     {
+      "nom": "Allée",
+      "tuile": "Allée",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Véranda",
+      "tuile": "Allée",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Salle de la tour",
+      "tuile": "Salle de la tour",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Escalier de la tour",
+      "tuile": "Salle de la tour",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Rangement du grenier",
+      "tuile": "Salle de la tour",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Vestibule",
+      "tuile": "Vestibule",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Salon",
+      "tuile": "Salon",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Vestiaire",
+      "tuile": "Salon",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Grenier",
+      "tuile": "Grenier",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Escalier du grenier",
+      "tuile": "Grenier",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Couloir 3",
+      "tuile": "Couloir 3",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Salle de bain 1",
+      "tuile": "Salle de bain 1",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Couloir d'angle 1",
+      "tuile": "Salle de bain 1",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Couloir d'angle 2",
+      "tuile": "Salle de bain 1",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Jardin",
+      "tuile": "Jardin",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Entrée",
+      "tuile": "Jardin",
+      "role": "",
+      "ambiance": ""
+     }
+    ],
+    "placement": [
+     {
+      "face": "Allée",
+      "rot": 1,
+      "x": 0,
+      "y": 2,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Salle de la tour",
+      "rot": 0,
+      "x": 0,
+      "y": 0,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Vestibule",
+      "rot": 2,
+      "x": 2,
+      "y": 2,
+      "w": 3,
+      "h": 2
+     },
+     {
+      "face": "Salon",
+      "rot": 2,
+      "x": 3,
+      "y": 4,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Grenier",
+      "rot": 0,
+      "x": 1,
+      "y": 4,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Couloir 3",
+      "rot": 3,
+      "x": 5,
+      "y": 2,
+      "w": 1,
+      "h": 2
+     },
+     {
+      "face": "Salle de bain 1",
+      "rot": 3,
+      "x": 5,
+      "y": 4,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Jardin",
+      "rot": 3,
+      "x": 3,
+      "y": 0,
+      "w": 2,
+      "h": 2
+     }
+    ],
+    "connexions": [
+     {
+      "entre": "Allée ↔ Salle de la tour",
+      "type": "porte"
+     },
+     {
+      "entre": "Allée ↔ Vestibule",
+      "type": "porte"
+     },
+     {
+      "entre": "Grenier ↔ Vestibule",
+      "type": "porte"
+     },
+     {
+      "entre": "Jardin ↔ Vestibule",
+      "type": "porte"
+     },
+     {
+      "entre": "Salon ↔ Vestibule",
+      "type": "porte"
+     },
+     {
+      "entre": "Couloir 3 ↔ Vestibule",
+      "type": "porte"
+     },
+     {
+      "entre": "Grenier ↔ Salon",
+      "type": "porte"
+     },
+     {
+      "entre": "Couloir 3 ↔ Salle de bain 1",
+      "type": "porte"
+     }
+    ],
+    "retirees": [],
+    "nonVerifiees": []
+   },
+   "cartes": {
+    "pistes": [
+     {
+      "option": "A",
+      "indices": [
+       {
+        "numero": 4,
+        "salle": "Salle de la tour",
+        "texte": "En venant à bout de la Boîte à Puzzle, dans l'ancien cabinet du professeur, vous découvrez parmi les mécanismes une petite clé en laiton, attachée à une étiquette jaunie : « penderie ». Dessous, un billet de la main de Josiah : « Père cachait ses papiers dans le vestibule. Il disait que personne ne fouille jamais une penderie. »"
+       },
+       {
+        "numero": 3,
+        "salle": "Vestibule",
+        "texte": "La clé tourne, et la porte de fer de la grande penderie s'ouvre. Derrière les manteaux du professeur, un double fond cède sous vos doigts. À l'intérieur, une liasse de notes sur des rituels temporels et une Clé en Argent étincelante. Sur la dernière page, Ambrose a écrit : « Les angles du couloir me regardent. Je ne passe plus par là sans frissonner. »"
+       },
+       {
+        "numero": 2,
+        "salle": "Couloir d'angle 1",
+        "texte": "Sur une console du couloir, le brouillon à demi brûlé du télégramme envoyé à Maître Pratt et une formule recopiée trois fois d'une main tremblante : la Phrase Magique. Au-dessus de vos têtes, les poutres grincent ; quelqu'un, ou quelque chose, bouge sous les combles, parmi les vieux meubles entassés."
+       },
+       {
+        "numero": 1,
+        "salle": "Grenier",
+        "texte": "Derrière une malle renversée, Josiah Blackwood est recroquevillé, livide, serrant contre lui le journal de son père. Les dernières pages racontent le rituel raté et la bête attirée à travers les angles du temps. Dans les coins de la pièce, une fumée bleuâtre commence à suinter. Révélez la carte Objectif."
+       }
+      ]
+     }
+    ],
+    "variantes": [
+     {
+      "option": "A",
+      "changements": [
+       {
+        "salle": "Salle de la tour",
+        "type": "Obstacle",
+        "titre": "Boîte à Puzzle",
+        "detail": "Une lourde boîte en bois est posée sur une table au centre de la pièce. Son couvercle est une mosaïque de pierre gravée de signes, brisée en plusieurs morceaux qu'il faut remettre en ordre. Vous devez résoudre l'Énigme Rune #8 pour défausser cette carte et continuer à explorer cette salle.",
+        "solution": "Énigme Rune #8 avec les pièces de l'énigme : l'investigateur a autant d'actions que son Intellect."
+       }
+      ]
+     }
+    ],
+    "exploration": [
+     {
+      "salle": "Allée",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Les Chants de Dhol"
+      ]
+     },
+     {
+      "salle": "Véranda",
+      "cartes": [
+       "Colt 38"
+      ]
+     },
+     {
+      "salle": "Salle de la tour",
+      "cartes": [
+       "Clé en Laiton"
+      ]
+     },
+     {
+      "salle": "Escalier de la tour",
+      "cartes": [
+       "Rien d'Intéressant",
+       "De Vermis Mysteriis"
+      ]
+     },
+     {
+      "salle": "Rangement du grenier",
+      "cartes": [
+       "Signe des Anciens"
+      ]
+     },
+     {
+      "salle": "Vestibule",
+      "cartes": [
+       "Clé en Argent"
+      ]
+     },
+     {
+      "salle": "Salon",
+      "cartes": [
+       "Hache"
+      ]
+     },
+     {
+      "salle": "Vestiaire",
+      "cartes": [
+       "Rien d'Intéressant"
+      ]
+     },
+     {
+      "salle": "Grenier",
+      "cartes": []
+     },
+     {
+      "salle": "Escalier du grenier",
+      "cartes": [
+       "Couteau"
+      ]
+     },
+     {
+      "salle": "Couloir 3",
+      "cartes": [
+       "Torche"
+      ]
+     },
+     {
+      "salle": "Salle de bain 1",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Cultes Innommables"
+      ]
+     },
+     {
+      "salle": "Couloir d'angle 1",
+      "cartes": [
+       "Phrase Magique"
+      ]
+     },
+     {
+      "salle": "Couloir d'angle 2",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Whisky"
+      ]
+     },
+     {
+      "salle": "Jardin",
+      "cartes": [
+       "Extincteur"
+      ]
+     },
+     {
+      "salle": "Entrée",
+      "cartes": []
+     }
+    ],
+    "verrous_communs": [
+     {
+      "salle": "Vestibule",
+      "type": "Obstacle",
+      "titre": "Placard Verrouillé",
+      "detail": "Dans un renfoncement du vestibule, une grande penderie en fer est fermée à clé ; le battant porte des rayures, comme si quelqu'un avait essayé de l'ouvrir de force. Un grand placard en fer, fermé à clé : il faudrait une clé en laiton. Vous ne pouvez pas explorer au-delà de cette carte.",
+      "solution": "Clé en Laiton (à trouver dans « Salle de la tour »)"
+     },
+     {
+      "salle": "Salon",
+      "type": "Verrou",
+      "titre": "Porte Cadenassée",
+      "detail": "Une chaîne et un gros cadenas rouillé ferment la porte du salon. La porte est fermée. Résolvez l'Énigme Verrou #4A pour défausser cette carte.",
+      "solution": "La porte est fermée. Résolvez l'Énigme Verrou #4A pour défausser cette carte. — salle bonus : derrière, Hache."
+     },
+     {
+      "salle": "Vestiaire",
+      "type": "Verrou",
+      "titre": "Porte Scellée",
+      "detail": "Des planches clouées à la hâte barrent cette porte, comme si quelqu'un avait voulu enfermer quelque chose derrière. Cette salle reste fermée (Porte Scellée).",
+      "solution": ""
+     },
+     {
+      "salle": "Grenier",
+      "type": "Verrou",
+      "titre": "Verrou Magique",
+      "detail": "Une fumée froide passe sous la porte du grenier, et des symboles tracés à la craie couvrent le bois. Un verrou scellé par magie : il ne cède qu'à celui qui prononce la bonne phrase. Cette porte est fermée.",
+      "solution": "Phrase Magique (à trouver dans « Couloir d'angle 1 »)"
+     },
+     {
+      "salle": "Couloir d'angle 1",
+      "type": "Verrou",
+      "titre": "Porte Fermée",
+      "detail": "Le bois de la porte est glacé, et une odeur d'ozone filtre sous le battant. Une serrure solide : il faudrait une clé d'argent pour l'ouvrir. Cette porte est fermée.",
+      "solution": "Clé en Argent (à trouver dans « Vestibule »)"
+     },
+     {
+      "salle": "Véranda",
+      "type": "Verrou",
+      "titre": "Porte Coincée",
+      "detail": "La porte de la véranda, gonflée par l'humidité, refuse de bouger. Test de Force. Réussite : défaussez cette carte. Échec : la porte reste fermée.",
+      "solution": "Test de Force. Réussite : défaussez cette carte. Échec : la porte reste fermée. — salle bonus : derrière, Colt 38."
+     },
+     {
+      "salle": "Allée",
+      "type": "Obstacle",
+      "titre": "Coupure de Courant",
+      "detail": "Les lanternes de l'allée grésillent, puis s'éteignent d'un coup ; tout est plongé dans le noir et le froid. Placez un pion Obscurité dans cette salle. Vous devez résoudre l'Énigme Connexion #1A pour défausser cette carte et continuer à explorer cette salle.",
+      "solution": "Placez un pion Obscurité dans cette salle. Vous devez résoudre l'Énigme Connexion #1A pour défausser cette carte et continuer à explorer cette salle. — c'est un leurre : rien d'utile pour l'enquête derrière."
+     },
+     {
+      "salle": "Escalier de la tour",
+      "type": "Obstacle",
+      "titre": "Coffret",
+      "detail": "Sous les marches, un petit coffret de fer est cadenassé, couvert de poussière et de toiles d'araignée. Vous devez résoudre l'Énigme Verrou #5A pour défausser cette carte et continuer à explorer cette salle.",
+      "solution": "Énigme Verrou #5A (pièces de la boîte). — salle leurre : derrière, De Vermis Mysteriis."
+     }
+    ]
+   },
+   "objectifs": {
+    "objectifs": [
+     {
+      "option": "A",
+      "titre": "Les Angles de Blackwood",
+      "texte_revelation": "Josiah est vivant, mais la bête des angles est tout près. Il faut le ramener jusqu'à l'entrée du jardin, hors de la maison, avant qu'elle ne l'atteigne.",
+      "victoire_investigateurs": "Un investigateur dans « Grenier », sans monstre vivant dans la salle, dépense 1 action pour libérer Josiah (il a 5 points de vie). Il faut ensuite le ramener jusqu'à « Entrée » (l'entrée du jardin). Josiah suit gratuitement l'investigateur qui l'accompagne (ses déplacements ne coûtent aucune action). Un autre investigateur dans la même salle peut prendre le relais de l'escorte.",
+      "victoire_gardien": "Tuer le PNJ (il a 5 points de vie) ou tous les investigateurs, ou atteindre la résolution du dernier événement.",
+      "condition_revelation": "",
+      "fin_victoire": "Vous franchissez la grille avec Josiah, haletant mais vivant. Derrière vous, le manoir semble se tordre un instant, puis redevient silencieux. Au matin, Maître Pratt fait murer le cabinet du professeur.",
+      "fin_defaite": "Une fumée bleue jaillit d'un angle du mur, et la bête fond sur Josiah. Ses cris s'éteignent dans les couloirs. Le manoir Blackwood garde désormais deux morts, et vous n'en sortirez peut-être jamais."
+     }
+    ],
+    "fin_cachee": null
+   },
+   "gardien": {
+    "lettres": [
+     {
+      "titre": "Billet de Josiah",
+      "texte": "Père voulait regarder le passé. J'ai vu la chose sortir de l'angle du mur et le prendre. Maintenant elle me cherche : j'entends ses griffes dans les coins. Je me suis enfermé là-haut. Si quelqu'un lit ceci, venez vite.",
+      "auteur": "Josiah Blackwood"
+     },
+     {
+      "titre": "Notes du professeur",
+      "texte": "Ce soir, j'essaierai la formule dans mon cabinet. Si mes calculs sont justes, je verrai le passé de mes propres yeux. Josiah me trouve imprudent. Il a tort : la science n'a rien à craindre des angles.",
+      "auteur": "Ambrose Blackwood"
+     }
+    ],
+    "menace_depart": "1 pion Menace, et le Gardien pioche 1 carte Mythe",
+    "menace_par_tour": "1 par investigateur présent",
+    "cartes_action": [
+     "Présence Maléfique (coût 1) : Piochez 1 carte Mythe et 1 carte Trauma. Si c'était votre première action du tour, vous pouvez arrêter là pour gagner 1 point de menace.",
+     "Commander les Séides (coût 1) : Déplacez un monstre jusqu'à 2 cases. Une seule fois par monstre et par tour.",
+     "Invoquer des Adorateurs (coût 1) : Placez un Cultiste sur une case contenant un Autel. Autel : Escalier de la tour. Seulement avec une figurine de Cultiste encore libre ; jamais celle du geôlier, mise de côté dès la mise en place.",
+     "Invocation (coût 3) : Tuez des Cultistes d'une même salle pour y placer un monstre : 1 Cultiste = Zombie, 2 = Chien de Tindalos, 3 = Shoggoth. Seulement si une figurine de ce monstre est encore libre dans la boîte ; sinon, l'invocation est impossible (la figurine du geôlier reste de côté).",
+     "Sombre Rituel (coût 1) : Pour chaque Cultiste en jeu, piochez 1 carte Trauma ou Mythe. Vos Cultistes ne peuvent pas attaquer ce tour-ci. Une fois par tour."
+    ],
+    "reserve": [
+     "Cultiste (1 figurine : le geôlier — mettez-la de côté ; à la révélation de l'objectif, placez-la dans « Grenier »)",
+     "Chien de Tindalos"
+    ],
+    "marqueurs": [
+     {
+      "salle": "Escalier de la tour",
+      "marqueur": "Autel"
+     },
+     {
+      "salle": "Rangement du grenier",
+      "marqueur": "Malle (Cachette)",
+      "note": "un investigateur peut s'y cacher (étape de mouvement ou d'action) : un monstre qui l'attaque utilise les cartes Combat « Monstre contre Dissimulé »"
+     },
+     {
+      "salle": "Escalier du grenier",
+      "marqueur": "Malle (Cachette)",
+      "note": "un investigateur peut s'y cacher (étape de mouvement ou d'action) : un monstre qui l'attaque utilise les cartes Combat « Monstre contre Dissimulé »"
+     },
+     {
+      "salle": "Salle de la tour",
+      "marqueur": "Bibliothèque (Barricade)",
+      "note": "à pousser contre une porte pour retarder les monstres pendant la fuite"
+     },
+     {
+      "salle": "Véranda",
+      "marqueur": "Conduit",
+      "note": "relié au conduit de « Couloir d'angle 2 » (seuls les monstres bêtes passent)"
+     },
+     {
+      "salle": "Couloir d'angle 2",
+      "marqueur": "Conduit",
+      "note": "relié au conduit de « Véranda » (seuls les monstres bêtes passent)"
+     },
+     {
+      "salle": "Couloir 3",
+      "marqueur": "Porte scellée",
+      "note": "au bout du couloir côté nord (haut du plan) de la tuile Couloir 3 : elle ne mène nulle part, on ne peut pas la franchir"
+     },
+     {
+      "salle": "Salle de bain 1",
+      "marqueur": "Porte scellée",
+      "note": "sur la porte côté est (droite du plan) de la tuile Salle de bain 1 : elle ne mène nulle part, on ne peut pas la franchir"
+     }
+    ],
+    "monstres_depart": [
+     {
+      "monstre": "Cultiste",
+      "salle": "Rangement du grenier",
+      "note": ""
+     }
+    ],
+    "mythe": "Deck Mythe de 15 cartes, choisies dans tous les paquets pour coller aux salles du plan (allée, véranda, tour, grenier, jardin, vestibule) : Ça Serpente Devant Vous (coût 1), Où Est la Porte ? (coût 1), Vertige (coût 0), Plancher Branlant (coût 0), Plongé dans les Ténèbres (coût 1), Voix Déroutantes (coût 2), Esprit Frappeur (coût 0), Obscurité Profonde (coût 1), Des Cieux Étranges (coût 0), D'en Dessous (coût 2), Gouffre Sans Fond (coût 1), Traqué par l'Ombre (coût 1), Manque de Concentration (coût 0), Cerné (coût 1), Qui Est Là ? (coût 1). Le reste du Mythe retourne dans la boîte. Les cartes « ? » (traître) ne servent jamais. À jouer pendant le tour d'un investigateur (coût en menace indiqué sur la carte).",
+    "paquet_mythe": {
+     "icones": [],
+     "cartes": [
+      "Ça Serpente Devant Vous (coût 1)",
+      "Où Est la Porte ? (coût 1)",
+      "Vertige (coût 0)",
+      "Plancher Branlant (coût 0)",
+      "Plongé dans les Ténèbres (coût 1)",
+      "Voix Déroutantes (coût 2)",
+      "Esprit Frappeur (coût 0)",
+      "Obscurité Profonde (coût 1)",
+      "Des Cieux Étranges (coût 0)",
+      "D'en Dessous (coût 2)",
+      "Gouffre Sans Fond (coût 1)",
+      "Traqué par l'Ombre (coût 1)",
+      "Manque de Concentration (coût 0)",
+      "Cerné (coût 1)",
+      "Qui Est Là ? (coût 1)"
+     ],
+     "texte": "Deck Mythe de 15 cartes, choisies dans tous les paquets pour coller aux salles du plan (allée, véranda, tour, grenier, jardin, vestibule) : Ça Serpente Devant Vous (coût 1), Où Est la Porte ? (coût 1), Vertige (coût 0), Plancher Branlant (coût 0), Plongé dans les Ténèbres (coût 1), Voix Déroutantes (coût 2), Esprit Frappeur (coût 0), Obscurité Profonde (coût 1), Des Cieux Étranges (coût 0), D'en Dessous (coût 2), Gouffre Sans Fond (coût 1), Traqué par l'Ombre (coût 1), Manque de Concentration (coût 0), Cerné (coût 1), Qui Est Là ? (coût 1). Le reste du Mythe retourne dans la boîte. Les cartes « ? » (traître) ne servent jamais. À jouer pendant le tour d'un investigateur (coût en menace indiqué sur la carte)."
+    },
+    "trauma": "Cartes Trauma de la boîte : à jouer quand un investigateur subit des dégâts (blessure, bord rouge) ou de l'horreur (démence, bord bleu).",
+    "evenements": [
+     {
+      "tour": 3,
+      "temps": 3,
+      "titre": "Les angles du temps",
+      "texte_a_lire": "Une odeur de poussière glacée envahit les couloirs. Dans l'ombre, les angles des murs semblent s'étirer, comme si quelque chose les observait.",
+      "effet": "Si l'Indice 4 n'a pas été trouvé, chaque investigateur prend 1 point d'horreur. Sinon, le Gardien gagne 2 pions Menace."
+     },
+     {
+      "tour": 6,
+      "temps": 3,
+      "titre": "Des griffes dans les murs",
+      "texte_a_lire": "Un grattement sec court le long des plinthes, d'un angle à l'autre, puis s'arrête net. La bête cherche son chemin.",
+      "effet": "La bête surgit d'un angle du mur : placez le Chien de Tindalos (réserve) dans « Couloir d'angle 2 ». Le Gardien gagne 2 pions Menace."
+     },
+     {
+      "tour": 9,
+      "temps": 3,
+      "titre": "Une fumée bleue",
+      "texte_a_lire": "Une fumée bleuâtre suinte d'un coin du plafond, puis disparaît. Quelque part, Josiah pousse un cri étouffé.",
+      "effet": "Si l'Indice 2 n'a pas été trouvé, chaque investigateur fait un test de Volonté ; en cas d'échec, il prend 1 point d'horreur. Sinon, le Gardien gagne 2 pions Menace."
+     },
+     {
+      "tour": 13,
+      "temps": 4,
+      "titre": "Tout près",
+      "texte_a_lire": "Les murs gémissent et les angles se tordent : la bête a retrouvé la trace de Josiah. Il ne reste plus une minute à perdre.",
+      "effet": "Révélez la carte Objectif (si elle ne l'est pas déjà). Le Gardien gagne 1 pion Menace par investigateur."
+     },
+     {
+      "tour": 19,
+      "temps": 6,
+      "titre": "L'ultime angle",
+      "texte_a_lire": "Un hurlement inhumain traverse le manoir. La bête a franchi le dernier angle qui la séparait de sa proie.",
+      "effet": "Si l'objectif n'est pas accompli, le Gardien gagne la partie."
+     }
+    ],
+    "conseils": [
+     "Ne dépense pas toute ta menace aux premiers tours : garde-la pour les moments où un investigateur explore seul.",
+     "Laisse les investigateurs trouver les premiers indices sans trop les gêner : la pression doit monter vers la fin."
+    ]
+   },
+   "relecture": {
+    "note_globale": "Vérification automatique : scénario cohérent (ossature construite par l'appli).",
+    "problemes": []
+   }
+  },
+  "choisi": true,
+  "typeObjectif": "escorte",
+  "ossature": {
+   "N": 4,
+   "depart": "Entrée",
+   "finale": "Grenier",
+   "indices": [
+    {
+     "numero": 4,
+     "salle": "Salle de la tour",
+     "suivante": "Vestibule",
+     "objet": "Clé en Laiton",
+     "verrou": null,
+     "typeVerrou": null
+    },
+    {
+     "numero": 3,
+     "salle": "Vestibule",
+     "suivante": "Couloir d'angle 1",
+     "objet": "Clé en Argent",
+     "verrou": "Placard Verrouillé",
+     "typeVerrou": "Obstacle"
+    },
+    {
+     "numero": 2,
+     "salle": "Couloir d'angle 1",
+     "suivante": "Grenier",
+     "objet": "Phrase Magique",
+     "verrou": "Porte Fermée",
+     "typeVerrou": "Verrou"
+    },
+    {
+     "numero": 1,
+     "salle": "Grenier",
+     "suivante": null,
+     "objet": null,
+     "verrou": "Verrou Magique",
+     "typeVerrou": "Verrou"
+    }
+   ],
+   "leurres": [
+    {
+     "salle": "Escalier de la tour",
+     "pour": 4,
+     "objet": "De Vermis Mysteriis",
+     "verrou": "Coffre à Runes",
+     "typeVerrou": "Obstacle"
+    },
+    {
+     "salle": "Allée",
+     "pour": 3,
+     "objet": "Les Chants de Dhol",
+     "verrou": "Coupure de Courant",
+     "typeVerrou": "Obstacle"
+    },
+    {
+     "salle": "Couloir d'angle 2",
+     "pour": 2,
+     "objet": "Whisky",
+     "verrou": null,
+     "typeVerrou": null
+    },
+    {
+     "salle": "Salle de bain 1",
+     "pour": 1,
+     "objet": "Cultes Innommables",
+     "verrou": null,
+     "typeVerrou": null
+    }
+   ],
+   "bonus": [
+    {
+     "salle": "Salon",
+     "objet": "Hache",
+     "verrou": "Porte Cadenassée"
+    },
+    {
+     "salle": "Véranda",
+     "objet": "Colt 38",
+     "verrou": "Porte Coincée"
+    }
+   ],
+   "scellees": [
+    "Vestiaire"
+   ],
+   "enigmes": [
+    {
+     "code": "8",
+     "type": "Rune",
+     "salle": "Salle de la tour",
+     "genre": "Obstacle",
+     "titre": "Boîte à Puzzle"
+    },
+    {
+     "code": "5A",
+     "type": "Verrou",
+     "salle": "Escalier de la tour",
+     "genre": "Obstacle",
+     "titre": "Coffret"
+    }
+   ],
+   "verrous": [
+    {
+     "salle": "Salon",
+     "nom": "Porte Cadenassée",
+     "type": "Verrou",
+     "simple": true
+    },
+    {
+     "salle": "Vestiaire",
+     "nom": "Porte Scellée",
+     "type": "Verrou",
+     "scellee": true
+    },
+    {
+     "salle": "Grenier",
+     "nom": "Verrou Magique",
+     "type": "Verrou",
+     "ouvrePar": "Phrase Magique",
+     "salleCle": "Couloir d'angle 1"
+    },
+    {
+     "salle": "Couloir d'angle 1",
+     "nom": "Porte Fermée",
+     "type": "Verrou",
+     "ouvrePar": "Clé en Argent",
+     "salleCle": "Vestibule"
+    },
+    {
+     "salle": "Véranda",
+     "nom": "Porte Coincée",
+     "type": "Verrou",
+     "simple": true
+    },
+    {
+     "salle": "Allée",
+     "nom": "Coupure de Courant",
+     "type": "Obstacle",
+     "leurre": true
+    },
+    {
+     "salle": "Vestibule",
+     "nom": "Placard Verrouillé",
+     "type": "Obstacle",
+     "ouvrePar": "Clé en Laiton",
+     "salleCle": "Salle de la tour"
+    },
+    {
+     "salle": "Escalier de la tour",
+     "nom": "Coffret",
+     "type": "Obstacle",
+     "leurre": true
+    }
+   ],
+   "monstres": [
+    {
+     "monstre": "Cultiste",
+     "salle": "Rangement du grenier"
+    }
+   ],
+   "reserve": [
+    "Cultiste (1 figurine : le geôlier — mettez-la de côté ; à la révélation de l'objectif, placez-la dans « Grenier »)",
+    "Chien de Tindalos"
+   ],
+   "marqueurs": [
+    {
+     "salle": "Escalier de la tour",
+     "marqueur": "Autel"
+    },
+    {
+     "salle": "Rangement du grenier",
+     "marqueur": "Malle (Cachette)",
+     "note": "un investigateur peut s'y cacher (étape de mouvement ou d'action) : un monstre qui l'attaque utilise les cartes Combat « Monstre contre Dissimulé »"
+    },
+    {
+     "salle": "Escalier du grenier",
+     "marqueur": "Malle (Cachette)",
+     "note": "un investigateur peut s'y cacher (étape de mouvement ou d'action) : un monstre qui l'attaque utilise les cartes Combat « Monstre contre Dissimulé »"
+    },
+    {
+     "salle": "Salle de la tour",
+     "marqueur": "Bibliothèque (Barricade)",
+     "note": "à pousser contre une porte pour retarder les monstres pendant la fuite"
+    },
+    {
+     "salle": "Véranda",
+     "marqueur": "Conduit",
+     "note": "relié au conduit de « Couloir d'angle 2 » (seuls les monstres bêtes passent)"
+    },
+    {
+     "salle": "Couloir d'angle 2",
+     "marqueur": "Conduit",
+     "note": "relié au conduit de « Véranda » (seuls les monstres bêtes passent)"
+    },
+    {
+     "salle": "Couloir 3",
+     "marqueur": "Porte scellée",
+     "note": "au bout du couloir côté nord (haut du plan) de la tuile Couloir 3 : elle ne mène nulle part, on ne peut pas la franchir"
+    },
+    {
+     "salle": "Salle de bain 1",
+     "marqueur": "Porte scellée",
+     "note": "sur la porte côté est (droite du plan) de la tuile Salle de bain 1 : elle ne mène nulle part, on ne peut pas la franchir"
+    }
+   ],
+   "objectif": {
+    "gardes": "Cultiste",
+    "joueurs": 3,
+    "type": "escorte",
+    "salle": "Grenier",
+    "depart": "Entrée",
+    "monstre": "Chien de Tindalos",
+    "nomMonstre": "",
+    "revelation": "",
+    "nGardes": 1
+   },
+   "exploration": [
+    {
+     "salle": "Allée",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Les Chants de Dhol"
+     ]
+    },
+    {
+     "salle": "Véranda",
+     "cartes": [
+      "Colt 38"
+     ]
+    },
+    {
+     "salle": "Salle de la tour",
+     "cartes": [
+      "Clé en Laiton"
+     ]
+    },
+    {
+     "salle": "Escalier de la tour",
+     "cartes": [
+      "Rien d'Intéressant",
+      "De Vermis Mysteriis"
+     ]
+    },
+    {
+     "salle": "Rangement du grenier",
+     "cartes": [
+      "Signe des Anciens"
+     ]
+    },
+    {
+     "salle": "Vestibule",
+     "cartes": [
+      "Clé en Argent"
+     ]
+    },
+    {
+     "salle": "Salon",
+     "cartes": [
+      "Hache"
+     ]
+    },
+    {
+     "salle": "Vestiaire",
+     "cartes": [
+      "Rien d'Intéressant"
+     ]
+    },
+    {
+     "salle": "Grenier",
+     "cartes": []
+    },
+    {
+     "salle": "Escalier du grenier",
+     "cartes": [
+      "Couteau"
+     ]
+    },
+    {
+     "salle": "Couloir 3",
+     "cartes": [
+      "Torche"
+     ]
+    },
+    {
+     "salle": "Salle de bain 1",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Cultes Innommables"
+     ]
+    },
+    {
+     "salle": "Couloir d'angle 1",
+     "cartes": [
+      "Phrase Magique"
+     ]
+    },
+    {
+     "salle": "Couloir d'angle 2",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Whisky"
+     ]
+    },
+    {
+     "salle": "Jardin",
+     "cartes": [
+      "Extincteur"
+     ]
+    },
+    {
+     "salle": "Entrée",
+     "cartes": []
+    }
+   ],
+   "evenements": [
+    {
+     "tour": 3,
+     "temps": 3,
+     "effet": "Si l'Indice 4 n'a pas été trouvé, chaque investigateur prend 1 point d'horreur. Sinon, le Gardien gagne 2 pions Menace."
+    },
+    {
+     "tour": 6,
+     "temps": 3,
+     "effet": "La bête surgit d'un angle du mur : placez le Chien de Tindalos (réserve) dans « Couloir d'angle 2 ». Le Gardien gagne 2 pions Menace."
+    },
+    {
+     "tour": 9,
+     "temps": 3,
+     "effet": "Si l'Indice 2 n'a pas été trouvé, chaque investigateur fait un test de Volonté ; en cas d'échec, il prend 1 point d'horreur. Sinon, le Gardien gagne 2 pions Menace."
+    },
+    {
+     "tour": 13,
+     "temps": 4,
+     "effet": "Révélez la carte Objectif (si elle ne l'est pas déjà). Le Gardien gagne 1 pion Menace par investigateur."
+    },
+    {
+     "tour": 19,
+     "temps": 6,
+     "effet": "Si l'objectif n'est pas accompli, le Gardien gagne la partie."
+    }
+   ],
+   "menace": {
+    "depart": 1,
+    "mythe": 1,
+    "parTour": "1 par investigateur présent"
+   },
+   "secrets": {
+    "h": 0,
+    "m": 0,
+    "code": "",
+    "hIndice": 0,
+    "codeIndice": 0
+   },
+   "enigmesTel": []
+  },
+  "finGen": "2026-11-22T10:08:57.838Z",
+  "relu2": true,
+  "version": "V2 — 30/11/2026"
+ }
+]

@@ -1,0 +1,983 @@
+[
+ {
+  "id": "mwvwwxs5",
+  "cree": "2026-11-25T09:19:40.805Z",
+  "params": {
+   "joueurs": "3",
+   "duree": "2 h",
+   "diff": "Normale",
+   "mode": "unique",
+   "theme": "Sous la maison — la Dernière Veille, la grande cloche et le culte",
+   "idees": "Partie 2 sur 2 de La Dernière Veille (campagne Les Veilles). Sous le domaine Wren, la même nuit, juste après le troisième coup de cloche. Départ : Cave. Fin : Gouffre.",
+   "interview": {
+    "lieu": "sous",
+    "depart": "Cave",
+    "fin": "Gouffre",
+    "imposees": [
+     "Souterrain 1",
+     "Crypte",
+     "Chapelle",
+     "Souterrain 2",
+     "Salle de cérémonie",
+     "Gouffre"
+    ],
+    "demeure": "Le domaine Wren, un manoir isolé du Massachusetts, au bout d'une allée d'arbres morts",
+    "epoque": "Octobre 1926",
+    "evenement": "Le troisième coup de cloche a ouvert la porte de pierre",
+    "menace": "La Voix : une présence ancienne, sans corps, qui imite la voix des morts et des proches pour qu'on lui réponde",
+    "perso": "Docteur Silas Wren",
+    "role": "le veilleur : il tient seul la grande cloche au bord du gouffre depuis trois nuits",
+    "gagner": "Tenir jusqu'à l'aube en protégeant Wren et la grande cloche contre le culte",
+    "twist": "Ce n'est pas un fantôme : c'est le rêve d'une chose endormie sous la mer. Il existe d'autres Veilles.",
+    "ambiance": "Folie qui monte peu à peu",
+    "faits": "Octobre 1926, Massachusetts. Le docteur Silas Wren, historien et spécialiste des langues anciennes, propriétaire du domaine Wren, a disparu il y a trois nuits. Il est vivant : il est descendu volontairement sous sa demeure pour empêcher quelque chose de remonter (on ne le retrouvera qu'en partie 2). Après la mort de son épouse Evelyn Wren, il a étudié un ancien rituel découvert sous la propriété, la Dernière Veille, en croyant pouvoir parler aux morts ; une présence ancienne, la Voix, lui a répondu en imitant la voix d'Evelyn. La Voix n'a pas de corps : elle se nourrit des souvenirs et des regrets des vivants et imite les voix des disparus et des proches pour qu'on lui réponde. Les investigateurs ont reçu une lettre signée de Wren : « Si vous entendez quelqu'un vous appeler depuis une pièce vide, ne lui répondez surtout pas. » Martha Bell, gouvernante depuis vingt ans, est vivante, terrifiée par les voix ; elle sait que Wren descendait souvent à la cave avec une lanterne mais ne remontait jamais par le même chemin. Au village, on entend une cloche sonner la nuit alors qu'il n'y a pas d'église. Dans le Vestibule : une enveloppe avec les noms des investigateurs (« Ne répondez pas si elle vous appelle. Même si elle utilise votre propre voix. ») et une horloge arrêtée sur 3 h 10. Salon : une photographie de Wren et Evelyn (« Pour Evelyn. Je trouverai un moyen de t'entendre encore. »). Bibliothèque : les carnets sur la Dernière Veille (« Ce n'est pas un rituel pour appeler les morts. C'est un rituel pour empêcher les vivants d'être appelés. »), une page arrachée, et la cloche ancienne située sous le domaine. Chambre principale : un miroir couvert d'un drap noir et une photo d'Evelyn (« Ce n'est pas elle. Elle connaît mes souvenirs, mais elle ne connaît pas mon amour. »). Chambre d'ami : une valise, une lettre inachevée de Wren (« Je dois partir avant qu'elle ne comprenne que je sais. La porte doit rester fermée. ») et la carte dessinée des fondations, qui permet d'ouvrir l'accès sous la Cave. Couloir 1 : trop long, on entend ses propres pas continuer. Laboratoire : un appareil d'enregistrement et le cylindre « ENREGISTREMENT 04 — NE PAS ÉCOUTER » (trois coups de cloche, un silence, la voix de Wren : « Elle apprend. Chaque fois que je lui parle, elle devient plus forte. », puis des voix qui prononcent les noms des investigateurs). Cave : derrière des caisses, une porte de pierre couverte d'inscriptions, ouverte récemment, et un escalier qui descend. Fin de la partie 1 : la cloche sonne trois fois et une voix monte des profondeurs : « Descends, Silas t'attend. » Elle peut mentir."
+   }
+  },
+  "steps": {
+   "concept": {
+    "titre": "La Dernière Veille, partie 2",
+    "accroche": "Sous la cave, des galeries plus vieilles que la maison. Au bout, Wren tient seul la grande cloche… et le culte arrive.",
+    "introduction": "Octobre 1926, la même nuit. Au troisième coup de la petite cloche, la porte de pierre de la cave s'est ouverte dans un grondement sourd. Derrière, un escalier taillé dans la roche s'enfonce sous le domaine Wren, bien plus bas que les fondations. L'air y est froid et sent la terre mouillée et le bronze.\n\nTout en bas, très loin, une cloche immense répond à la première, lentement, comme un cœur qui peine à battre. Entre deux coups, une voix monte des ténèbres. Elle prononce vos prénoms, un par un, avec une douceur terrible.\n\nLe docteur Wren est quelque part là-dessous. Et vous n'êtes pas les seuls à descendre : quelque part dans les galeries, des pas, et un chant à mi-voix.",
+    "verite": "Sous la maison s'étend la première Veille, dressée il y a des siècles par des veilleurs dont il ne reste que des fresques. La grande cloche, au bord d'un gouffre, fait taire ce qui remonte : le rêve d'une chose endormie sous la mer (le nom de Cthulhu n'est jamais prononcé). Depuis que le régulateur s'est tu, Wren tient la cloche à la main, seul, depuis trois nuits. Un culte, qui a trouvé un accès par les galeries, veut profiter de cette faiblesse pour briser la Veille. Wren a confié des pages de son grimoire à Ambrose Blackwood et au docteur Edmund Hale : il demandera aux investigateurs de les récupérer avant le culte. SECRET : la silhouette d'un veilleur, sur une fresque de la Chapelle, porte le manteau d'un des investigateurs (le Gardien choisit lequel, sans le dire) : son ancêtre était un veilleur.",
+    "personnages": [
+     {
+      "nom": "Docteur Silas Wren",
+      "role": "Le veilleur. Épuisé, il tient la chaîne de la grande cloche au bord du gouffre depuis trois nuits. Il ne sait pas tout : il donne une piste, pas un exposé."
+     },
+     {
+      "nom": "Le Chef de culte",
+      "role": "Il mène les cultistes descendus par les galeries. Selon la nuit, il veut briser la cloche, emporter Wren ou ouvrir le gouffre."
+     },
+     {
+      "nom": "Ce qui remonte",
+      "role": "Une forme sombre aux tentacules (le Chthonien), qui monte du gouffre quand la cloche faiblit. Ce n'est pas la chose endormie elle-même."
+     }
+    ],
+    "choix": [
+     {
+      "numero": 1,
+      "question": "Que veut le culte cette nuit ?",
+      "effet": "détermine l'objectif",
+      "options": [
+       {
+        "lettre": "A",
+        "libelle": "Briser la grande cloche",
+        "consequence": "Objectif A : la cloche brisée"
+       },
+       {
+        "lettre": "B",
+        "libelle": "Emporter Wren pour le livrer au culte",
+        "consequence": "Objectif B : l'enlèvement"
+       },
+       {
+        "lettre": "C",
+        "libelle": "Ouvrir le gouffre par un rituel sur l'Autel",
+        "consequence": "Objectif C : le rituel"
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "question": "Par où arrive le culte ?",
+      "effet": "salle de l'Événement II",
+      "options": [
+       {
+        "lettre": "A",
+        "libelle": "Par le Souterrain 2, la galerie du culte",
+        "consequence": "Souterrain 2"
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "question": "Où Wren a-t-il laissé sa lanterne ?",
+      "effet": "salle de l'Indice 4",
+      "options": [
+       {
+        "lettre": "A",
+        "libelle": "Dans le Souterrain 1, derrière le relais électrique",
+        "consequence": "Souterrain 1"
+       }
+      ]
+     }
+    ]
+   },
+   "plan": {
+    "description": "Le domaine Wren, un manoir isolé du Massachusetts, au bout d'une allée d'arbres morts. Les profondeurs cachent l'essentiel.",
+    "depart": "Escalier de la cave",
+    "salles": [
+     {
+      "nom": "Escalier de la cave",
+      "tuile": "Cave",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Entrée de la cave",
+      "tuile": "Cave",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Rangement de la cave",
+      "tuile": "Cave",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Souterrain 1",
+      "tuile": "Souterrain 1",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Chapelle",
+      "tuile": "Chapelle",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Crypte",
+      "tuile": "Crypte",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Souterrain 2",
+      "tuile": "Souterrain 2",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Gouffre",
+      "tuile": "Gouffre",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Salle de cérémonie",
+      "tuile": "Salle de cérémonie",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Chaufferie",
+      "tuile": "Chaufferie",
+      "role": "",
+      "ambiance": ""
+     }
+    ],
+    "placement": [
+     {
+      "face": "Cave",
+      "rot": 1,
+      "x": 3,
+      "y": 2,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Souterrain 1",
+      "rot": 0,
+      "x": 4,
+      "y": 1,
+      "w": 2,
+      "h": 1
+     },
+     {
+      "face": "Chapelle",
+      "rot": 2,
+      "x": 3,
+      "y": 4,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Crypte",
+      "rot": 0,
+      "x": 1,
+      "y": 3,
+      "w": 2,
+      "h": 1
+     },
+     {
+      "face": "Souterrain 2",
+      "rot": 2,
+      "x": 3,
+      "y": 0,
+      "w": 2,
+      "h": 1
+     },
+     {
+      "face": "Gouffre",
+      "rot": 0,
+      "x": 1,
+      "y": 0,
+      "w": 2,
+      "h": 1
+     },
+     {
+      "face": "Salle de cérémonie",
+      "rot": 3,
+      "x": 0,
+      "y": 2,
+      "w": 1,
+      "h": 2
+     },
+     {
+      "face": "Chaufferie",
+      "rot": 1,
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 2
+     }
+    ],
+    "connexions": [
+     {
+      "entre": "Cave ↔ Souterrain 1",
+      "type": "porte"
+     },
+     {
+      "entre": "Cave ↔ Chapelle",
+      "type": "porte"
+     },
+     {
+      "entre": "Cave ↔ Crypte",
+      "type": "porte"
+     },
+     {
+      "entre": "Souterrain 1 ↔ Souterrain 2",
+      "type": "porte"
+     },
+     {
+      "entre": "Crypte ↔ Salle de cérémonie",
+      "type": "porte"
+     },
+     {
+      "entre": "Gouffre ↔ Souterrain 2",
+      "type": "porte"
+     },
+     {
+      "entre": "Chaufferie ↔ Gouffre",
+      "type": "porte"
+     },
+     {
+      "entre": "Chaufferie ↔ Salle de cérémonie",
+      "type": "porte"
+     }
+    ],
+    "retirees": [],
+    "nonVerifiees": []
+   },
+   "cartes": {
+    "pistes": [
+     {
+      "option": "A",
+      "indices": [
+       {
+        "numero": 4,
+        "salle": "Souterrain 1",
+        "texte": "En réparant le relais, les lampes de la galerie se rallument une à une. Sur une marche, la lanterne de Wren, la mèche encore chaude, et un lourd pied-de-biche : prenez la carte « Pied-de-biche ». Au mur, à hauteur d'homme, trois traits de craie : il compte les nuits. Plus loin, une dalle scellée ferme l'entrée de la crypte."
+       },
+       {
+        "numero": 3,
+        "salle": "Crypte",
+        "texte": "En soulevant la dalle avec le pied-de-biche, vous découvrez la crypte. Dans les niches, les objets de ceux qui ont répondu à la Voix : une montre arrêtée, une poupée, un chapeau, une photographie jaunie. Au bout d'une chaîne pendue à un crochet, une clé : prenez la carte « Clé en Argent ». Une grille rouillée, plus loin, ferme une petite chapelle."
+       },
+       {
+        "numero": 2,
+        "salle": "Chapelle",
+        "texte": "La grille cède. La chapelle est silencieuse, aucune créature n'y entre. Sur les murs, des fresques : des veilleurs se relaient autour d'une cloche, et sous la mer, une forme endormie qu'on ne distingue pas. Au-dessus de l'autel, en grand, le même signe que sur la photo et la porte de pierre : un cercle d'où s'échappent des lignes ondulées. Gravés dans l'autel, quatre signes que vous savez lire désormais : G – L – A – S. Prenez la carte « Phrase Magique ». Les fresques montrent aussi l'ordre des coups de la cloche."
+       },
+       {
+        "numero": 1,
+        "salle": "Gouffre",
+        "texte": "Au bord du gouffre, la chemise déchirée, le docteur Wren tient à deux mains la chaîne d'une cloche immense. Des formes sombres remuent dans l'abîme à chaque silence. « Ce n'est pas un fantôme, souffle-t-il. C'est un rêve… le rêve d'une chose qui dort sous la mer. Il y a d'autres Veilles. Mon grimoire en était la carte. J'en ai confié des pages à Ambrose Blackwood, et au docteur Hale. Récupérez-les avant le culte. » À sa ceinture pend un feuillet du grimoire. Révélez la carte Objectif."
+       }
+      ]
+     }
+    ],
+    "variantes": [
+     {
+      "option": "A",
+      "changements": [
+       {
+        "salle": "Souterrain 1",
+        "type": "Verrou",
+        "titre": "Verrou Électrique",
+        "detail": "Un ancien circuit électrique, relié au mécanisme de la cloche et aux lampes de la galerie, descend le long du mur. Plusieurs fils de cuivre ont été arrachés, la galerie est plongée dans le noir. La porte est fermée. Résolvez l'Énigme Connexion #2A pour défausser cette carte.",
+        "solution": "Énigme Connexion #2A avec les pièces de l'énigme : l'investigateur a autant d'actions que son Intellect."
+       }
+      ]
+     }
+    ],
+    "exploration": [
+     {
+      "salle": "Escalier de la cave",
+      "cartes": []
+     },
+     {
+      "salle": "Entrée de la cave",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Crucifix"
+      ]
+     },
+     {
+      "salle": "Rangement de la cave",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Rubis de R'lyeh"
+      ]
+     },
+     {
+      "salle": "Souterrain 1",
+      "cartes": [
+       "Pied-de-biche"
+      ]
+     },
+     {
+      "salle": "Chapelle",
+      "cartes": [
+       "Phrase Magique"
+      ]
+     },
+     {
+      "salle": "Crypte",
+      "cartes": [
+       "Clé en Argent"
+      ]
+     },
+     {
+      "salle": "Souterrain 2",
+      "cartes": [
+       "Hache"
+      ]
+     },
+     {
+      "salle": "Gouffre",
+      "cartes": []
+     },
+     {
+      "salle": "Salle de cérémonie",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Signe des Anciens"
+      ]
+     },
+     {
+      "salle": "Chaufferie",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Masse"
+      ]
+     }
+    ],
+    "verrous_communs": [
+     {
+      "salle": "Entrée de la cave",
+      "type": "Obstacle",
+      "titre": "Court Circuit",
+      "detail": "Une vieille boîte à fusibles pend au mur, ses fils noircis grésillent encore. L'ampoule nue au-dessus des étagères clignote, puis s'éteint. Vous devez résoudre l'Énigme Connexion #3A pour défausser cette carte et continuer à explorer cette salle.",
+      "solution": "Vous devez résoudre l'Énigme Connexion #3A pour défausser cette carte et continuer à explorer cette salle. — c'est un leurre : rien d'utile pour l'enquête derrière."
+     },
+     {
+      "salle": "Rangement de la cave",
+      "type": "Verrou",
+      "titre": "Salle Obscure",
+      "detail": "Les caisses montent jusqu'au plafond et la lumière s'y perd. Quelque chose a bougé derrière, puis plus rien. En entrant, placez un pion Obscurité dans cette salle, puis défaussez cette carte.",
+      "solution": "En entrant, placez un pion Obscurité dans cette salle, puis défaussez cette carte. — c'est un leurre : rien d'utile pour l'enquête derrière."
+     },
+     {
+      "salle": "Chapelle",
+      "type": "Verrou",
+      "titre": "Porte Fermée",
+      "detail": "Une grille rouillée ferme une petite chapelle taillée dans la roche. Un cadenas ancien, en argent terni, la retient. Cette porte est fermée.",
+      "solution": "Clé en Argent (à trouver dans « Crypte »)"
+     },
+     {
+      "salle": "Souterrain 2",
+      "type": "Verrou",
+      "titre": "Porte Cadenassée",
+      "detail": "Une grille de fer ferme la galerie. Le cadenas est neuf et bien huilé : quelqu'un d'autre que Wren passe par ici. La porte est fermée. Résolvez l'Énigme Verrou #4A pour défausser cette carte.",
+      "solution": "La porte est fermée. Résolvez l'Énigme Verrou #4A pour défausser cette carte. — salle bonus : derrière, Hache."
+     },
+     {
+      "salle": "Gouffre",
+      "type": "Verrou",
+      "titre": "Verrou Magique",
+      "detail": "Une arche de pierre mène au gouffre, scellée par des signes gravés. Au-dessus, le signe au cercle et aux lignes ondulées. Il faut prononcer la bonne phrase. Cette porte est fermée.",
+      "solution": "Phrase Magique (à trouver dans « Chapelle ») : c'est GLAS, que les joueurs connaissent depuis la partie 1."
+     },
+     {
+      "salle": "Chaufferie",
+      "type": "Verrou",
+      "titre": "Passage Gardé",
+      "detail": "La vieille chaudière est froide depuis longtemps, mais la porte de fer est tiède sous la main. De l'autre côté, un chant étouffé s'interrompt d'un coup. En entrant, le Gardien gagne 2 points de menace et peut déplacer un monstre d'1 case, puis défaussez cette carte.",
+      "solution": "En entrant, le Gardien gagne 2 points de menace et peut déplacer un monstre d'1 case, puis défaussez cette carte. — c'est un leurre : rien d'utile pour l'enquête derrière."
+     },
+     {
+      "salle": "Crypte",
+      "type": "Verrou",
+      "titre": "Plaque de Bouche d'Égout",
+      "detail": "Une lourde dalle de pierre ferme le passage vers la crypte. Il faudrait un levier pour la soulever. Cette porte est fermée.",
+      "solution": "Pied-de-biche (à trouver dans « Souterrain 1 »)"
+     }
+    ]
+   },
+   "objectifs": {
+    "objectifs": [
+     {
+      "option": "A",
+      "titre": "La cloche brisée",
+      "texte_revelation": "Le culte veut briser la grande cloche. Empêchez le Chef de culte de rester au bord du Gouffre. Tenez jusqu'à l'aube, et gardez Wren en vie. +1 au compteur à la fin de chaque phase du Gardien où le Chef de culte est dans le Gouffre, n'est pas assommé, et qu'aucun investigateur n'y est. Wren (dans le Gouffre) a 5 points de vie. Seuls les Cultistes et le Chef de culte l'attaquent : 1 dégât, sans carte Combat. Un investigateur dans le Gouffre peut dépenser 1 action pour s'interposer : la prochaine attaque contre Wren le vise à sa place. Le compteur du culte : des pions sur cette carte ; à 3, le Gardien gagne.",
+      "victoire_investigateurs": "Arriver à l'aube (Événement V) avec Wren vivant et le compteur du culte sous 3.",
+      "victoire_gardien": "Le compteur du culte atteint 3, ou Wren tombe à 0 point de vie, ou tous les investigateurs sont éliminés.",
+      "condition_revelation": "Révélée par l'Indice 1 (Gouffre) ou par l'Événement IV.",
+      "fin_victoire": "À l'aube, la grande cloche sonne encore, et ce qui remontait du gouffre retombe dans le noir. Vous remontez l'escalier, épuisés. Dans le vestibule, un télégramme attend le docteur Wren : « Silas — j'ai vu où furent dressées les premières Veilles. Mais quelque chose m'a vu aussi. Venez vite. — A. B. »",
+      "fin_defaite": "La cloche se fêle dans un son terrible… mais elle sonne encore, faiblement. La Veille est fragilisée. Vous remontez à l'aube, sans savoir combien de temps elle tiendra. Dans le vestibule, un télégramme attend le docteur Wren : « Silas — j'ai vu où furent dressées les premières Veilles. Mais quelque chose m'a vu aussi. Venez vite. — A. B. »"
+     },
+     {
+      "option": "B",
+      "titre": "L'enlèvement",
+      "texte_revelation": "Le culte veut emporter Wren. Ne le laissez jamais seul face à eux. Tenez jusqu'à l'aube, et gardez Wren en vie. +1 au compteur à la fin de chaque phase du Gardien où un Cultiste ou le Chef de culte est dans le Gouffre sans aucun investigateur. Wren (dans le Gouffre) a 5 points de vie. Seuls les Cultistes et le Chef de culte l'attaquent : 1 dégât, sans carte Combat. Un investigateur dans le Gouffre peut dépenser 1 action pour s'interposer : la prochaine attaque contre Wren le vise à sa place. Le compteur du culte : des pions sur cette carte ; à 3, le Gardien gagne.",
+      "victoire_investigateurs": "Arriver à l'aube (Événement V) avec Wren vivant et le compteur du culte sous 3.",
+      "victoire_gardien": "Le compteur du culte atteint 3, ou Wren tombe à 0 point de vie, ou tous les investigateurs sont éliminés.",
+      "condition_revelation": "Révélée par l'Indice 1 (Gouffre) ou par l'Événement IV.",
+      "fin_victoire": "À l'aube, la grande cloche sonne encore, et ce qui remontait du gouffre retombe dans le noir. Vous remontez l'escalier, épuisés. Dans le vestibule, un télégramme attend le docteur Wren : « Silas — j'ai vu où furent dressées les premières Veilles. Mais quelque chose m'a vu aussi. Venez vite. — A. B. »",
+      "fin_defaite": "La cloche se fêle dans un son terrible… mais elle sonne encore, faiblement. La Veille est fragilisée. Vous remontez à l'aube, sans savoir combien de temps elle tiendra. Dans le vestibule, un télégramme attend le docteur Wren : « Silas — j'ai vu où furent dressées les premières Veilles. Mais quelque chose m'a vu aussi. Venez vite. — A. B. »"
+     },
+     {
+      "option": "C",
+      "titre": "Le gouffre ouvert",
+      "texte_revelation": "Le culte veut ouvrir le gouffre par un rituel. Empêchez les Échantillons d'arriver sur l'Autel. Tenez jusqu'à l'aube, et gardez Wren en vie. +1 au compteur pour chaque Échantillon posé sur l'Autel (Salle de cérémonie). Tuer le monstre qui porte un Échantillon le détruit. Dans la Salle de cérémonie, 1 action et un test de Volonté réussi (+1 si l'Indice 2 a été trouvé) retirent 1 pion du compteur. Wren (dans le Gouffre) a 5 points de vie. Seuls les Cultistes et le Chef de culte l'attaquent : 1 dégât, sans carte Combat. Un investigateur dans le Gouffre peut dépenser 1 action pour s'interposer : la prochaine attaque contre Wren le vise à sa place. Le compteur du culte : des pions sur cette carte ; à 3, le Gardien gagne.",
+      "victoire_investigateurs": "Arriver à l'aube (Événement V) avec Wren vivant et le compteur du culte sous 3.",
+      "victoire_gardien": "Le compteur du culte atteint 3, ou Wren tombe à 0 point de vie, ou tous les investigateurs sont éliminés.",
+      "condition_revelation": "Révélée par l'Indice 1 (Gouffre) ou par l'Événement IV.",
+      "fin_victoire": "À l'aube, la grande cloche sonne encore, et ce qui remontait du gouffre retombe dans le noir. Vous remontez l'escalier, épuisés. Dans le vestibule, un télégramme attend le docteur Wren : « Silas — j'ai vu où furent dressées les premières Veilles. Mais quelque chose m'a vu aussi. Venez vite. — A. B. »",
+      "fin_defaite": "La cloche se fêle dans un son terrible… mais elle sonne encore, faiblement. La Veille est fragilisée. Vous remontez à l'aube, sans savoir combien de temps elle tiendra. Dans le vestibule, un télégramme attend le docteur Wren : « Silas — j'ai vu où furent dressées les premières Veilles. Mais quelque chose m'a vu aussi. Venez vite. — A. B. »"
+     }
+    ],
+    "fin_cachee": null
+   },
+   "gardien": {
+    "lettres": [
+     {
+      "titre": "Note griffonnée près de la lanterne",
+      "texte": "Troisième nuit. Mes bras ne tiennent plus. Si quelqu'un lit ceci : ne répondez pas quand elle vous appelle. Descendez, et aidez-moi à tenir jusqu'à l'aube.",
+      "auteur": "S. W."
+     },
+     {
+      "titre": "Page de carnet tombée d'une poche",
+      "texte": "Le Maître dit que la cloche est faible. Quand elle se taira, la Marée montera. Nous descendrons cette nuit.",
+      "auteur": "un cultiste"
+     }
+    ],
+    "menace_depart": "1 pion Menace, et le Gardien pioche 1 carte Mythe",
+    "menace_par_tour": "1 par investigateur présent",
+    "cartes_action": [
+     "Présence Maléfique (coût 1) : Piochez 1 carte Mythe et 1 carte Trauma. Si c'était votre première action du tour, vous pouvez arrêter là pour gagner 1 point de menace.",
+     "Commander les Séides (coût 1) : Déplacez un monstre jusqu'à 2 cases. Une seule fois par monstre et par tour.",
+     "Invoquer des Adorateurs (coût 1) : Placez un Cultiste (réserve) sur une case avec un Autel. Autel : Salle de cérémonie.",
+     "Prendre un Échantillon (coût 1) : Un monstre dans la salle d'un investigateur lui prend 1 pion Échantillon (objectif C : il le posera sur l'Autel).",
+     "Pulsions Incontrôlables (coût 2) : Déplacez un investigateur d'1 case ou forcez-le à utiliser une carte."
+    ],
+    "reserve": [
+     "Cultiste",
+     "Cultiste",
+     "Cultiste",
+     "Cultiste",
+     "Chef de culte",
+     "Chthonien"
+    ],
+    "marqueurs": [
+     {
+      "salle": "Salle de cérémonie",
+      "marqueur": "Autel"
+     },
+     {
+      "salle": "Souterrain 1",
+      "marqueur": "Malle (Cachette)",
+      "note": "un investigateur peut s'y cacher (étape de mouvement ou d'action) : un monstre qui l'attaque utilise les cartes Combat « Monstre contre Dissimulé »"
+     },
+     {
+      "salle": "Salle de cérémonie",
+      "marqueur": "Malle (Cachette)",
+      "note": "un investigateur peut s'y cacher (étape de mouvement ou d'action) : un monstre qui l'attaque utilise les cartes Combat « Monstre contre Dissimulé »"
+     },
+     {
+      "salle": "Souterrain 1",
+      "marqueur": "Bibliothèque (Barricade)",
+      "note": "à pousser contre une porte pour retarder les monstres pendant la fuite"
+     },
+     {
+      "salle": "Souterrain 1",
+      "marqueur": "Conduit",
+      "note": "relié au conduit de « Salle de cérémonie » (seuls les monstres bêtes passent)"
+     },
+     {
+      "salle": "Salle de cérémonie",
+      "marqueur": "Conduit",
+      "note": "relié au conduit de « Souterrain 1 » (seuls les monstres bêtes passent)"
+     },
+     {
+      "salle": "Chapelle",
+      "marqueur": "Porte scellée",
+      "note": "sur la porte côté sud (bas du plan) de la tuile Chapelle : elle ne mène nulle part, on ne peut pas la franchir"
+     },
+     {
+      "salle": "Salle de cérémonie",
+      "marqueur": "Porte scellée",
+      "note": "sur la porte côté sud (bas du plan) de la tuile Salle de cérémonie : elle ne mène nulle part, on ne peut pas la franchir"
+     },
+     {
+      "salle": "Chaufferie",
+      "marqueur": "Porte scellée",
+      "note": "sur la porte côté nord (haut du plan) de la tuile Chaufferie : elle ne mène nulle part, on ne peut pas la franchir"
+     }
+    ],
+    "monstres_depart": [
+     {
+      "monstre": "Zombie",
+      "salle": "Crypte",
+      "note": "un Appelé"
+     },
+     {
+      "monstre": "Zombie",
+      "salle": "Crypte",
+      "note": "un Appelé"
+     },
+     {
+      "monstre": "Cultiste",
+      "salle": "Salle de cérémonie",
+      "note": ""
+     },
+     {
+      "monstre": "Cultiste",
+      "salle": "Salle de cérémonie",
+      "note": ""
+     }
+    ],
+    "mythe": "Deck Mythe de 15 cartes, choisies dans tous les paquets pour coller aux salles du plan (cave, souterrains, chapelle, crypte, gouffre) : Ténèbres Vivantes (coût 1), Obscurité Profonde (coût 1), Qui Est Là ? (coût 1), Confinement (coût 0), Une Présence Impie (coût 1), D'en Dessous (coût 2), Des Yeux dans le Noir (coût 1), Plongé dans les Ténèbres (coût 1), Enfermé (coût 1), Voix Déroutantes (coût 2), Cerné (coût 1), Savoir Ancien (coût 1), Manque de Concentration (coût 0), Ça Serpente Devant Vous (coût 1), Vertige (coût 0). Le reste du Mythe retourne dans la boîte. Les cartes « ? » (traître) ne servent jamais. À jouer pendant le tour d'un investigateur (coût en menace indiqué sur la carte).",
+    "paquet_mythe": {
+     "icones": [],
+     "cartes": [
+      "Ténèbres Vivantes (coût 1)",
+      "Obscurité Profonde (coût 1)",
+      "Qui Est Là ? (coût 1)",
+      "Confinement (coût 0)",
+      "Une Présence Impie (coût 1)",
+      "D'en Dessous (coût 2)",
+      "Des Yeux dans le Noir (coût 1)",
+      "Plongé dans les Ténèbres (coût 1)",
+      "Enfermé (coût 1)",
+      "Voix Déroutantes (coût 2)",
+      "Cerné (coût 1)",
+      "Savoir Ancien (coût 1)",
+      "Manque de Concentration (coût 0)",
+      "Ça Serpente Devant Vous (coût 1)",
+      "Vertige (coût 0)"
+     ],
+     "texte": "Deck Mythe de 15 cartes, choisies dans tous les paquets pour coller aux salles du plan (cave, souterrains, chapelle, crypte, gouffre) : Ténèbres Vivantes (coût 1), Obscurité Profonde (coût 1), Qui Est Là ? (coût 1), Confinement (coût 0), Une Présence Impie (coût 1), D'en Dessous (coût 2), Des Yeux dans le Noir (coût 1), Plongé dans les Ténèbres (coût 1), Enfermé (coût 1), Voix Déroutantes (coût 2), Cerné (coût 1), Savoir Ancien (coût 1), Manque de Concentration (coût 0), Ça Serpente Devant Vous (coût 1), Vertige (coût 0). Le reste du Mythe retourne dans la boîte. Les cartes « ? » (traître) ne servent jamais. À jouer pendant le tour d'un investigateur (coût en menace indiqué sur la carte)."
+    },
+    "trauma": "Cartes Trauma de la boîte : à jouer quand un investigateur subit des dégâts (blessure, bord rouge) ou de l'horreur (démence, bord bleu).",
+    "evenements": [
+     {
+      "tour": 3,
+      "temps": 3,
+      "titre": "Les niches chuchotent",
+      "texte_a_lire": "Depuis la crypte, les objets des disparus semblent murmurer. La Voix se souvient de ce que vous lui avez dit.",
+      "effet": "Si l'Indice 4 n'a pas été trouvé, chaque investigateur prend 1 point d'horreur. Sinon, chaque investigateur qui a répondu à la Voix en partie 1 (voir la campagne) fait un test de Volonté ; en cas d'échec, il prend 1 point d'horreur."
+     },
+     {
+      "tour": 6,
+      "temps": 3,
+      "titre": "Des pas dans les galeries",
+      "texte_a_lire": "Des pas, nombreux, et un chant à mi-voix. Le culte est descendu.",
+      "effet": "Placez 2 Cultistes (figurines de la réserve) dans la salle « Souterrain 2 ». Si elle contient déjà 2 monstres ou plus, placez-les dans la salle voisine la plus proche de la Salle de cérémonie. Le Gardien gagne 1 pion Menace."
+     },
+     {
+      "tour": 9,
+      "temps": 3,
+      "titre": "Le chant monte",
+      "texte_a_lire": "Le chant enfle, une seule voix grave domine les autres.",
+      "effet": "Placez le Chef de culte (réserve) dans la salle « Salle de cérémonie ». Si l'Indice 2 a été trouvé, le Gardien perd 2 pions Menace. Sinon, chaque investigateur fait un test de Volonté ; en cas d'échec, il prend 1 point d'horreur."
+     },
+     {
+      "tour": 14,
+      "temps": 5,
+      "titre": "Ce qui remonte",
+      "texte_a_lire": "La grande cloche faiblit. Dans le gouffre, quelque chose d'énorme remue et commence à monter.",
+      "effet": "Révélez la carte Objectif si elle ne l'est pas encore. Placez le Chthonien (réserve) dans la salle « Gouffre » : il s'en prend aux investigateurs, jamais à Wren. Puis selon l'objectif : A, le Chef de culte se met en marche vers la cloche (placez-le dans la Salle de cérémonie s'il n'est pas en jeu) ; B, placez 1 Cultiste (réserve, s'il en reste) dans la salle voisine du Gouffre ; C, posez 1 pion Échantillon sur l'Autel (+1 au compteur)."
+     },
+     {
+      "tour": 20,
+      "temps": 6,
+      "titre": "L'aube",
+      "texte_a_lire": "Très haut au-dessus de vous, la maison s'éclaire. L'aube arrive.",
+      "effet": "Si Wren est vivant et que le compteur du culte est sous 3, les investigateurs gagnent. Sinon, le Gardien gagne."
+     }
+    ],
+    "conseils": [
+     "SUITE DE LA PARTIE 1 (à faire à la mise en place, ne pas lire aux joueurs) — Si les investigateurs ont sonné les trois coups, la cérémonie a été interrompue : le compteur du culte commence à 0. S'ils ont perdu, la cérémonie n'a jamais cessé : le compteur commence à 1, et placez une Sorcière (le reflet d'Evelyn, sorti des miroirs) dans « Souterrain 1 ». Elle reste en jeu comme un monstre normal.",
+     "Wren : une figurine d'investigateur non utilisée, dans le Gouffre. 5 points de vie (pions Dégâts sur la carte Objectif). Seuls les Cultistes et le Chef de culte l'attaquent (1 dégât fixe). S'interposer : 1 action d'un investigateur dans le Gouffre, la prochaine attaque le vise à la place de Wren.",
+     "Le compteur du culte : un seul compteur de 3 pour les trois objectifs. Lis seulement la ligne de l'objectif tiré.",
+     "La Chapelle est une respiration : n'y envoie pas de monstre. Laisse le silence.",
+     "Moment individuel (Crypte) : envoie un murmure à UN investigateur : « Dans une niche, un objet que tu reconnais. Choisis en secret ce que c'est : un objet perdu, ou celui d'un proche disparu. » Reste bref.",
+     "Le signe au cercle et aux lignes ondulées revient en grand dans la Chapelle : ne l'explique jamais.",
+     "Le feuillet du grimoire est accroché à la ceinture de Wren : n'importe quel investigateur dans le Gouffre peut le prendre (1 action).",
+     "Fin : à la fin de la partie, note dans la campagne si Wren a été protégé jusqu'au bout (oui ou non) et ses points de vie restants. Victoire + protégé + 2 PV ou plus : tirage entre A (Wren survit, brisé) et B (Wren se sacrifie). Sinon : C (Wren est emporté).",
+     "Fresque de runes dans le Gouffre : quand les investigateurs y arrivent, pose toi-même l'Énigme Rune #9 (9 pièces, seule l'action « échanger » est permise) et envoie-leur le texte « La fresque brisée ». Si elle est résolue : pendant ta prochaine phase, aucun monstre n'attaque Wren et le compteur du culte ne bouge pas."
+    ]
+   },
+   "relecture": {
+    "note_globale": "Vérification relue à la main le 25/11 : chaîne, verrous, clés, monstres et événements cohérents.",
+    "problemes": []
+   }
+  },
+  "choisi": true,
+  "typeObjectif": "objet",
+  "ossature": {
+   "N": 4,
+   "depart": "Escalier de la cave",
+   "finale": "Gouffre",
+   "indices": [
+    {
+     "numero": 4,
+     "salle": "Souterrain 1",
+     "suivante": "Crypte",
+     "objet": "Pied-de-biche",
+     "verrou": null,
+     "typeVerrou": null
+    },
+    {
+     "numero": 3,
+     "salle": "Crypte",
+     "suivante": "Chapelle",
+     "objet": "Clé en Argent",
+     "verrou": "Plaque de Bouche d'Égout",
+     "typeVerrou": "Verrou"
+    },
+    {
+     "numero": 2,
+     "salle": "Chapelle",
+     "suivante": "Gouffre",
+     "objet": "Phrase Magique",
+     "verrou": "Porte Fermée",
+     "typeVerrou": "Verrou"
+    },
+    {
+     "numero": 1,
+     "salle": "Gouffre",
+     "suivante": null,
+     "objet": null,
+     "verrou": "Verrou Magique",
+     "typeVerrou": "Verrou"
+    }
+   ],
+   "leurres": [
+    {
+     "salle": "Salle de cérémonie",
+     "pour": 4,
+     "objet": "Signe des Anciens",
+     "verrou": null,
+     "typeVerrou": null
+    },
+    {
+     "salle": "Entrée de la cave",
+     "pour": 3,
+     "objet": "Crucifix",
+     "verrou": "Court Circuit",
+     "typeVerrou": "Obstacle"
+    },
+    {
+     "salle": "Rangement de la cave",
+     "pour": 2,
+     "objet": "Rubis de R'lyeh",
+     "verrou": "Salle Obscure",
+     "typeVerrou": "Verrou"
+    },
+    {
+     "salle": "Chaufferie",
+     "pour": 1,
+     "objet": "Masse",
+     "verrou": "Passage Gardé",
+     "typeVerrou": "Verrou"
+    }
+   ],
+   "bonus": [
+    {
+     "salle": "Souterrain 2",
+     "objet": "Hache",
+     "verrou": "Porte Cadenassée"
+    }
+   ],
+   "scellees": [],
+   "enigmes": [
+    {
+     "code": "2A",
+     "type": "Connexion",
+     "salle": "Souterrain 1",
+     "genre": "Verrou",
+     "titre": "Verrou Électrique"
+    },
+    {
+     "code": "3A",
+     "type": "Connexion",
+     "salle": "Entrée de la cave",
+     "genre": "Obstacle",
+     "titre": "Court Circuit"
+    },
+    {
+     "code": "4A",
+     "type": "Verrou",
+     "salle": "Souterrain 2",
+     "genre": "Verrou",
+     "titre": "Porte Cadenassée"
+    }
+   ],
+   "verrous": [
+    {
+     "salle": "Entrée de la cave",
+     "nom": "Court Circuit",
+     "type": "Obstacle",
+     "leurre": true
+    },
+    {
+     "salle": "Rangement de la cave",
+     "nom": "Salle Obscure",
+     "type": "Verrou",
+     "leurre": true
+    },
+    {
+     "salle": "Chapelle",
+     "nom": "Porte Fermée",
+     "type": "Verrou",
+     "ouvrePar": "Clé en Argent",
+     "salleCle": "Crypte"
+    },
+    {
+     "salle": "Souterrain 2",
+     "nom": "Porte Cadenassée",
+     "type": "Verrou",
+     "simple": true
+    },
+    {
+     "salle": "Gouffre",
+     "nom": "Verrou Magique",
+     "type": "Verrou",
+     "ouvrePar": "Phrase Magique",
+     "salleCle": "Chapelle"
+    },
+    {
+     "salle": "Chaufferie",
+     "nom": "Passage Gardé",
+     "type": "Verrou",
+     "leurre": true
+    },
+    {
+     "salle": "Crypte",
+     "nom": "Plaque de Bouche d'Égout",
+     "type": "Verrou",
+     "ouvrePar": "Pied-de-biche",
+     "salleCle": "Souterrain 1"
+    }
+   ],
+   "monstres": [
+    {
+     "monstre": "Zombie",
+     "salle": "Crypte"
+    },
+    {
+     "monstre": "Zombie",
+     "salle": "Crypte"
+    },
+    {
+     "monstre": "Cultiste",
+     "salle": "Salle de cérémonie"
+    },
+    {
+     "monstre": "Cultiste",
+     "salle": "Salle de cérémonie"
+    }
+   ],
+   "reserve": [
+    "Cultiste",
+    "Cultiste",
+    "Cultiste",
+    "Cultiste",
+    "Chef de culte",
+    "Chthonien"
+   ],
+   "marqueurs": [
+    {
+     "salle": "Salle de cérémonie",
+     "marqueur": "Autel"
+    },
+    {
+     "salle": "Souterrain 1",
+     "marqueur": "Malle (Cachette)",
+     "note": "un investigateur peut s'y cacher (étape de mouvement ou d'action) : un monstre qui l'attaque utilise les cartes Combat « Monstre contre Dissimulé »"
+    },
+    {
+     "salle": "Salle de cérémonie",
+     "marqueur": "Malle (Cachette)",
+     "note": "un investigateur peut s'y cacher (étape de mouvement ou d'action) : un monstre qui l'attaque utilise les cartes Combat « Monstre contre Dissimulé »"
+    },
+    {
+     "salle": "Souterrain 1",
+     "marqueur": "Bibliothèque (Barricade)",
+     "note": "à pousser contre une porte pour retarder les monstres pendant la fuite"
+    },
+    {
+     "salle": "Souterrain 1",
+     "marqueur": "Conduit",
+     "note": "relié au conduit de « Salle de cérémonie » (seuls les monstres bêtes passent)"
+    },
+    {
+     "salle": "Salle de cérémonie",
+     "marqueur": "Conduit",
+     "note": "relié au conduit de « Souterrain 1 » (seuls les monstres bêtes passent)"
+    },
+    {
+     "salle": "Chapelle",
+     "marqueur": "Porte scellée",
+     "note": "sur la porte côté sud (bas du plan) de la tuile Chapelle : elle ne mène nulle part, on ne peut pas la franchir"
+    },
+    {
+     "salle": "Salle de cérémonie",
+     "marqueur": "Porte scellée",
+     "note": "sur la porte côté sud (bas du plan) de la tuile Salle de cérémonie : elle ne mène nulle part, on ne peut pas la franchir"
+    },
+    {
+     "salle": "Chaufferie",
+     "marqueur": "Porte scellée",
+     "note": "sur la porte côté nord (haut du plan) de la tuile Chaufferie : elle ne mène nulle part, on ne peut pas la franchir"
+    }
+   ],
+   "objectif": {
+    "gardes": "Cultiste",
+    "joueurs": 3,
+    "type": "rituel",
+    "salle": "Gouffre",
+    "depart": "Escalier de la cave",
+    "monstre": "Chthonien",
+    "nomMonstre": "",
+    "revelation": "Révélée par l'Indice 1 (Gouffre) ou par l'Événement IV.",
+    "nGardes": 0
+   },
+   "exploration": [
+    {
+     "salle": "Escalier de la cave",
+     "cartes": []
+    },
+    {
+     "salle": "Entrée de la cave",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Crucifix"
+     ]
+    },
+    {
+     "salle": "Rangement de la cave",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Rubis de R'lyeh"
+     ]
+    },
+    {
+     "salle": "Souterrain 1",
+     "cartes": [
+      "Pied-de-biche"
+     ]
+    },
+    {
+     "salle": "Chapelle",
+     "cartes": [
+      "Phrase Magique"
+     ]
+    },
+    {
+     "salle": "Crypte",
+     "cartes": [
+      "Clé en Argent"
+     ]
+    },
+    {
+     "salle": "Souterrain 2",
+     "cartes": [
+      "Hache"
+     ]
+    },
+    {
+     "salle": "Gouffre",
+     "cartes": []
+    },
+    {
+     "salle": "Salle de cérémonie",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Signe des Anciens"
+     ]
+    },
+    {
+     "salle": "Chaufferie",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Masse"
+     ]
+    }
+   ],
+   "evenements": [
+    {
+     "tour": 3,
+     "temps": 3,
+     "effet": "Si l'Indice 4 n'a pas été trouvé, chaque investigateur prend 1 point d'horreur. Sinon, chaque investigateur qui a répondu à la Voix en partie 1 (voir la campagne) fait un test de Volonté ; en cas d'échec, il prend 1 point d'horreur."
+    },
+    {
+     "tour": 6,
+     "temps": 3,
+     "effet": "Placez 2 Cultistes (figurines de la réserve) dans la salle « Souterrain 2 ». Si elle contient déjà 2 monstres ou plus, placez-les dans la salle voisine la plus proche de la Salle de cérémonie. Le Gardien gagne 1 pion Menace."
+    },
+    {
+     "tour": 9,
+     "temps": 3,
+     "effet": "Placez le Chef de culte (réserve) dans la salle « Salle de cérémonie ». Si l'Indice 2 a été trouvé, le Gardien perd 2 pions Menace. Sinon, chaque investigateur fait un test de Volonté ; en cas d'échec, il prend 1 point d'horreur."
+    },
+    {
+     "tour": 14,
+     "temps": 5,
+     "effet": "Révélez la carte Objectif si elle ne l'est pas encore. Placez le Chthonien (réserve) dans la salle « Gouffre » : il s'en prend aux investigateurs, jamais à Wren. Puis selon l'objectif : A, le Chef de culte se met en marche vers la cloche (placez-le dans la Salle de cérémonie s'il n'est pas en jeu) ; B, placez 1 Cultiste (réserve, s'il en reste) dans la salle voisine du Gouffre ; C, posez 1 pion Échantillon sur l'Autel (+1 au compteur)."
+    },
+    {
+     "tour": 20,
+     "temps": 6,
+     "effet": "Si Wren est vivant et que le compteur du culte est sous 3, les investigateurs gagnent. Sinon, le Gardien gagne."
+    }
+   ],
+   "menace": {
+    "depart": 1,
+    "mythe": 1,
+    "parTour": "1 par investigateur présent"
+   },
+   "enigmesTel": [
+    {
+     "mode": "document",
+     "salle": "Gouffre",
+     "titre": "La fresque brisée",
+     "texte": "Une fresque de runes couvre le mur du Gouffre, brisée en morceaux qui ont glissé hors de leur place. La cloche gronde au-dessus de vous. Remettez la fresque en ordre pour sceller le mécanisme.",
+     "secret": "",
+     "sourceIndice": null,
+     "salleSource": "Gouffre"
+    }
+   ],
+   "secrets": {
+    "code": "",
+    "codeIndice": 0
+   },
+   "__tel": 1
+  },
+  "version": "V2 — 30/11/2026"
+ }
+]

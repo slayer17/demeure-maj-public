@@ -1,0 +1,971 @@
+[
+ {
+  "id": "mwt5cq51",
+  "cree": "2026-11-23T10:52:35.797Z",
+  "params": {
+   "joueurs": "3",
+   "duree": "2 h",
+   "diff": "Normale",
+   "mode": "unique",
+   "theme": "Des êtres venus des étoiles — Une disparition inexpliquée",
+   "idees": "Où : 🏚️ Dans la maison. La demeure : Un manoir de campagne réquisitionné en hôpital militaire, le « Pavillon 7 ». L'époque : 1944, pendant la guerre. Ce qui s'est passé : Une disparition inexpliquée. La menace : Des êtres venus des étoiles (2 Mi-Go). Le personnage clé : Docteur Edmund Hale, un allié qui cache quelque chose. Pour gagner : Fuir avec une preuve ou un objet · lieu : au choix de l'appli. Le rebondissement : L'allié est le coupable. L'ambiance : Folie qui monte peu à peu. Réglages : 3 ou 4 investigateur(s) · 2 h · Normale. Monstres : 2 Mi-Go. 8 tuiles.",
+   "interview": {
+    "lieu": "maison",
+    "depart": "",
+    "fin": "",
+    "imposees": [],
+    "demeure": "Un manoir de campagne réquisitionné en hôpital militaire, le « Pavillon 7 »",
+    "epoque": "1944, pendant la guerre",
+    "evenement": "Une disparition inexpliquée",
+    "menace": "Des êtres venus des étoiles",
+    "perso": "Docteur Edmund Hale",
+    "role": "un allié qui cache quelque chose",
+    "gagner": "objet",
+    "twist": "L'allié est le coupable",
+    "ambiance": "Folie qui monte peu à peu",
+    "faits": "Automne 1944, en Angleterre. Le manoir de Ravenscourt a été réquisitionné par l'armée et transformé en hôpital militaire : le Pavillon 7 accueille les soldats blessés au front. Depuis trois semaines, des blessés disparaissent la nuit, sans bruit ; on retrouve leur lit vide et froid. Les infirmières parlent de lueurs dans le ciel et de bourdonnements derrière les murs. Le médecin-chef, le docteur Edmund Hale, se montre aimable et inquiet, et accueille les investigateurs. En secret, c'est lui le coupable : il livre les blessés à des êtres venus des étoiles, en échange de leur savoir médical. Il note tout dans son carnet. Les investigateurs sont envoyés par le ministère de la Guerre pour enquêter discrètement. Pour gagner, ils doivent trouver le carnet du docteur Hale et fuir le manoir avec cette preuve."
+   }
+  },
+  "steps": {
+   "concept": {
+    "titre": "Les Disparus du Pavillon 7",
+    "accroche": "Au cœur de l'automne 1944, l'hôpital militaire de Ravenscourt cache un secret indicible dans ses couloirs.",
+    "introduction": "Le 14 octobre 1944. Je m'appelle Margaret Ashby. Je suis infirmière de nuit au Pavillon 7, l'hôpital militaire installé dans le vieux manoir de Ravenscourt. C'est moi qui ai écrit au ministère de la Guerre. C'est pour moi que vous êtes venus. Depuis trois semaines, nos blessés disparaissent dans la nuit. Des hommes qui ne pouvaient même plus marcher. Le matin, leurs lits sont vides et glacés, et les portes sont verrouillées de l'intérieur. La nuit, il y a ces lueurs maladives dans le ciel, et ces bourdonnements, derrière les murs. Le docteur Hale, le médecin-chef, dit que c'est la fatigue. Il sourit toujours. Vous êtes arrivés ce soir, dans le brouillard. Vous ne vous souvenez sans doute plus très bien du trajet. Ici, c'est souvent comme ça. Regardez la pendule du hall : elle s'est arrêtée sur 3 h 15. Elle s'arrête toujours à cette heure-là. Le docteur Hale va venir vous accueillir. Ne lui dites pas que c'est moi qui vous ai fait venir. Et ne restez jamais seuls dans les couloirs.",
+    "verite": "Le docteur Edmund Hale, sous des airs de médecin dévoué, a perdu la raison face à l'horreur de la guerre. Convaincu que la médecine humaine est impuissante, il a noué un pacte avec des êtres venus des étoiles. Chaque nuit, il livre des soldats blessés endormis à ces entités en échange de leur savoir médical. Il consigne méthodiquement ses macabres expériences et les détails de ses transactions dans un carnet personnel. Personne n'a prévenu les autorités civiles : le docteur Hale a l'entière confiance de la hiérarchie militaire et étouffe chaque disparition en parlant de désertions, au nom du secret militaire. Les lueurs et bourdonnements perçus par les infirmières sont les manifestations de ces créatures d'un autre monde. SECRET DU GARDIEN (campagne) : tout ceci est un cauchemar partagé, envoyé par la Voix, le rêve de Cthulhu. Les investigateurs sont en réalité en 1926 et rêvent tous la même chose. Ne le dites jamais pendant la partie : la révélation se fait à la fin. L'INFIRMIÈRE (campagne) : Margaret Ashby, qui raconte l'introduction et signe le billet glissé sous une porte, n'existe pas. C'est la Voix qui a pris cette apparence pour attirer les investigateurs dans le rêve. Ne le révélez jamais : seules les fins le laissent deviner.",
+    "personnages": [
+     {
+      "nom": "Docteur Edmund Hale",
+      "role": "médecin-chef du Pavillon 7, aimable et inquiet en apparence ; en secret, c'est lui qui livre les blessés aux êtres venus des étoiles, et il note tout dans son carnet."
+     },
+     {
+      "nom": "Margaret Ashby",
+      "role": "infirmière de nuit du Pavillon 7 ; c'est elle qui a fait venir les investigateurs. On ne la croise jamais en personne. Secret du Gardien : elle n'existe pas, c'est la Voix."
+     }
+    ],
+    "choix": [
+     {
+      "numero": 1,
+      "question": "Que devient Docteur Edmund Hale ?",
+      "effet": "détermine l'objectif",
+      "options": [
+       {
+        "lettre": "A",
+        "libelle": "Docteur Edmund Hale, un allié qui cache quelque chose — Fuir avec une preuve ou un objet",
+        "consequence": "Fuir avec une preuve ou un objet"
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "question": "Quel secret l'enquête révèle-t-elle ?",
+      "effet": "détermine le secret révélé par l'enquête",
+      "options": [
+       {
+        "lettre": "A",
+        "libelle": "Une disparition inexpliquée",
+        "consequence": "L'allié est le coupable"
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "question": "Où est cachée la preuve ?",
+      "effet": "détermine la salle du dernier indice",
+      "options": [
+       {
+        "lettre": "A",
+        "libelle": "🏚️ Dans la maison",
+        "consequence": "Bibliothèque"
+       }
+      ]
+     }
+    ],
+    "relu": true
+   },
+   "plan": {
+    "description": "Un manoir de campagne réquisitionné en hôpital militaire, le « Pavillon 7 ». L'essentiel se passe à l'intérieur.",
+    "depart": "Vestibule",
+    "salles": [
+     {
+      "nom": "Vestibule",
+      "tuile": "Vestibule",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Salle de bain 1",
+      "tuile": "Salle de bain 1",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Couloir d'angle 1",
+      "tuile": "Salle de bain 1",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Couloir d'angle 2",
+      "tuile": "Salle de bain 1",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Laboratoire",
+      "tuile": "Laboratoire",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Glacière",
+      "tuile": "Laboratoire",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Salle d'opération",
+      "tuile": "Laboratoire",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Bibliothèque",
+      "tuile": "Bibliothèque",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Étude",
+      "tuile": "Bibliothèque",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Salle à manger",
+      "tuile": "Salle à manger",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Rangement de la cuisine",
+      "tuile": "Salle à manger",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Cuisine",
+      "tuile": "Salle à manger",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Passage secret",
+      "tuile": "Passage secret",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Chambre principale",
+      "tuile": "Chambre principale",
+      "role": "",
+      "ambiance": ""
+     },
+     {
+      "nom": "Couloir 3",
+      "tuile": "Couloir 3",
+      "role": "",
+      "ambiance": ""
+     }
+    ],
+    "placement": [
+     {
+      "face": "Vestibule",
+      "rot": 1,
+      "x": 0,
+      "y": 2,
+      "w": 2,
+      "h": 3
+     },
+     {
+      "face": "Salle de bain 1",
+      "rot": 1,
+      "x": 2,
+      "y": 2,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Laboratoire",
+      "rot": 2,
+      "x": 0,
+      "y": 0,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Bibliothèque",
+      "rot": 3,
+      "x": 2,
+      "y": 0,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Salle à manger",
+      "rot": 0,
+      "x": 4,
+      "y": 0,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Passage secret",
+      "rot": 2,
+      "x": 2,
+      "y": 4,
+      "w": 2,
+      "h": 1
+     },
+     {
+      "face": "Chambre principale",
+      "rot": 2,
+      "x": 0,
+      "y": 5,
+      "w": 2,
+      "h": 1
+     },
+     {
+      "face": "Couloir 3",
+      "rot": 0,
+      "x": 2,
+      "y": 5,
+      "w": 2,
+      "h": 1
+     }
+    ],
+    "connexions": [
+     {
+      "entre": "Laboratoire ↔ Vestibule",
+      "type": "porte"
+     },
+     {
+      "entre": "Chambre principale ↔ Vestibule",
+      "type": "porte"
+     },
+     {
+      "entre": "Salle de bain 1 ↔ Vestibule",
+      "type": "porte"
+     },
+     {
+      "entre": "Passage secret ↔ Vestibule",
+      "type": "porte"
+     },
+     {
+      "entre": "Passage secret ↔ Salle de bain 1",
+      "type": "porte"
+     },
+     {
+      "entre": "Bibliothèque ↔ Laboratoire",
+      "type": "porte"
+     },
+     {
+      "entre": "Bibliothèque ↔ Salle à manger",
+      "type": "porte"
+     },
+     {
+      "entre": "Couloir 3 ↔ Passage secret",
+      "type": "porte"
+     },
+     {
+      "entre": "Chambre principale ↔ Couloir 3",
+      "type": "porte"
+     }
+    ],
+    "retirees": [],
+    "nonVerifiees": []
+   },
+   "cartes": {
+    "pistes": [
+     {
+      "option": "A",
+      "indices": [
+       {
+        "numero": 4,
+        "salle": "Passage secret",
+        "texte": "Dans le passage secret, derrière la boîte enfin ouverte, vous trouvez des notes griffonnées à la hâte sur des disparitions étouffées « au nom du secret militaire », et un petit carnet de poche couvert de signes étranges. À côté de certains signes, quelqu'un a noté au crayon la lettre qu'ils représentent, d'une écriture fine et soignée. Au dos, la même main : « Le docteur écrit tout dans sa langue. Son registre est au laboratoire. »"
+       },
+       {
+        "numero": 3,
+        "salle": "Laboratoire",
+        "texte": "Le dernier signe cède, et la phrase apparaît enfin : « SOUS LE FORMOL ». Sur l'étagère, derrière des bocaux que vous préférez ne pas regarder de trop près, un bocal plus trouble que les autres : au fond, une Clé en Argent étiquetée « Couloir 3 ». Glissés dans le registre, des rapports médicaux falsifiés font passer pour déserteurs des soldats incapables de marcher."
+       },
+       {
+        "numero": 2,
+        "salle": "Couloir 3",
+        "texte": "Sur une console du couloir, des notes de la main du docteur Edmund Hale vantent « un remède venu d'ailleurs ». En marge, une formule étrange recopiée trois fois : la Phrase Magique. Sur le sol, des traces de pas traînantes mènent vers la bibliothèque."
+       },
+       {
+        "numero": 1,
+        "salle": "Bibliothèque",
+        "texte": "Derrière une rangée de grimoires, vous trouvez le carnet personnel du docteur Edmund Hale. Il y détaille ses expériences sur les soldats et ses échanges nocturnes avec des êtres venus des étoiles. C'est la preuve qu'il vous faut. Entre deux pages, une feuille d'une autre écriture, élégante et serrée, signée « S. W. » et datée d'octobre 1926… Révélez la carte Objectif."
+       }
+      ]
+     }
+    ],
+    "variantes": [
+     {
+      "option": "A",
+      "changements": [
+       {
+        "salle": "Passage secret",
+        "type": "Obstacle",
+        "titre": "Boîte à Puzzle",
+        "detail": "Une boîte de pierre lourde et froide repose sur une table, son couvercle formé d'une mosaïque de glyphes gravés en morceaux qu'il faut réagencer avec soin. Vous devez résoudre l'Énigme Rune #8 pour défausser cette carte et continuer à explorer cette salle.",
+        "solution": "Énigme Rune #8 avec les pièces de l'énigme : l'investigateur a autant d'actions que son Intellect."
+       }
+      ]
+     }
+    ],
+    "exploration": [
+     {
+      "salle": "Vestibule",
+      "cartes": []
+     },
+     {
+      "salle": "Salle de bain 1",
+      "cartes": [
+       "Rien d'Intéressant"
+      ]
+     },
+     {
+      "salle": "Couloir d'angle 1",
+      "cartes": [
+       "Couteau"
+      ]
+     },
+     {
+      "salle": "Couloir d'angle 2",
+      "cartes": [
+       "Rien d'Intéressant"
+      ]
+     },
+     {
+      "salle": "Laboratoire",
+      "cartes": [
+       "Clé en Argent"
+      ]
+     },
+     {
+      "salle": "Glacière",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Les Chants de Dhol"
+      ]
+     },
+     {
+      "salle": "Salle d'opération",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Vin Saturnien"
+      ]
+     },
+     {
+      "salle": "Bibliothèque",
+      "cartes": []
+     },
+     {
+      "salle": "Étude",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Extincteur"
+      ]
+     },
+     {
+      "salle": "Salle à manger",
+      "cartes": [
+       "Rien d'Intéressant"
+      ]
+     },
+     {
+      "salle": "Rangement de la cuisine",
+      "cartes": [
+       "Lanterne"
+      ]
+     },
+     {
+      "salle": "Cuisine",
+      "cartes": [
+       "Colt 38"
+      ]
+     },
+     {
+      "salle": "Passage secret",
+      "cartes": []
+     },
+     {
+      "salle": "Chambre principale",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Masse"
+      ]
+     },
+     {
+      "salle": "Couloir 3",
+      "cartes": [
+       "Phrase Magique"
+      ]
+     }
+    ],
+    "verrous_communs": [
+     {
+      "salle": "Bibliothèque",
+      "type": "Verrou",
+      "titre": "Verrou Magique",
+      "detail": "Les murs de cette bibliothèque sentent la poussière et les vieux remèdes abandonnés, mais un étrange bourdonnement cristallin semble résonner derrière les étagères massives, comme si les livres eux-mêmes retenaient leur souffle face à l'indicible. Un verrou scellé par magie : il ne cède qu'à celui qui prononce la bonne phrase. Cette porte est fermée.",
+      "solution": "Phrase Magique (à trouver dans « Couloir 3 »)"
+     },
+     {
+      "salle": "Rangement de la cuisine",
+      "type": "Verrou",
+      "titre": "Porte Coincée",
+      "detail": "L'humidité stagne dans ce réduit encombré de caisses de rations et de matériel médical poussiéreux, où le bois vermoulu de la porte semble définitivement scellé par les années et le silence. Test de Force. Réussite : défaussez cette carte. Échec : la porte reste fermée.",
+      "solution": "Test de Force. Réussite : défaussez cette carte. Échec : la porte reste fermée. — salle bonus : derrière, Lanterne."
+     },
+     {
+      "salle": "Cuisine",
+      "type": "Verrou",
+      "titre": "Porte Cadenassée",
+      "detail": "Une lourde chaîne en acier et un cadenas militaire scellent la porte de la cuisine, filtrant de l'intérieur une odeur âcre de formol et un bourdonnement étrange, presque mécanique. La porte est fermée. Résolvez l'Énigme Verrou #4A pour défausser cette carte.",
+      "solution": "La porte est fermée. Résolvez l'Énigme Verrou #4A pour défausser cette carte. — salle bonus : derrière, Colt 38."
+     },
+     {
+      "salle": "Couloir 3",
+      "type": "Verrou",
+      "titre": "Porte Fermée",
+      "detail": "Une lourde odeur de désinfectant et de vieux papiers s'échappe de ce passage obscur, tandis qu'un bourdonnement étrange résonne derrière le bois vermoulu. Une serrure solide : il faudrait une clé d'argent pour l'ouvrir. Cette porte est fermée.",
+      "solution": "Clé en Argent (à trouver dans « Laboratoire »)"
+     },
+     {
+      "salle": "Laboratoire",
+      "type": "Obstacle",
+      "titre": "Registre Chiffré",
+      "detail": "Sur le bureau du laboratoire, le registre du docteur Hale est resté ouvert : des pages entières écrites dans des signes que vous ne connaissez pas. Tant que vous ne l'aurez pas déchiffré, vous ne saurez pas où chercher. Déchiffrez le message pour défausser cette carte et continuer à explorer cette salle.",
+      "solution": "Énigme Message chiffré sur téléphone. Message : « SOUS LE FORMOL ». Le carnet de l'Indice 4 (Passage secret) donne une partie des signes (autant que l'Intellect de l'investigateur) ; les autres se devinent. Piste de secours : sans le carnet, aucun signe n'est donné, mais on peut deviner avec plus d'essais. Pas de carte en carton : posez une carte Obstacle retournée comme repère."
+     }
+    ]
+   },
+   "objectifs": {
+    "objectifs": [
+     {
+      "option": "A",
+      "titre": "Les Disparus du Pavillon 7",
+      "texte_revelation": "Le carnet du docteur Edmund Hale confirme l'impensable : il a livré des soldats blessés à ces créatures en échange de leur savoir médical. Vous tenez la preuve. Il faut maintenant fuir le manoir avec le carnet avant que les êtres venus des étoiles ne vous réduisent au silence. Un pas précipité résonne dans le laboratoire : le docteur Hale a compris, et il vient reprendre son carnet.",
+      "victoire_investigateurs": "L'investigateur qui a trouvé l'Indice 1 prend le carnet du docteur (gardez la carte Indice 1 devant lui pour le montrer). Il doit rejoindre Vestibule et y dépenser 1 action pour s'enfuir : les investigateurs gagnent. Si le porteur est tué, la preuve reste dans sa salle : un autre investigateur peut la ramasser (1 action). Mise en place à la révélation : le Gardien place le Maniaque (c'est le docteur Edmund Hale, figurine de la réserve) dans « Laboratoire ». Il veut récupérer son carnet : il poursuit en priorité l'investigateur qui le porte.",
+      "victoire_gardien": "Le dernier événement est résolu avant que la preuve soit sortie de la demeure, ou tous les investigateurs sont tués.",
+      "condition_revelation": "Trouver l'Indice 1 révèle l'objectif tout de suite. Le Gardien peut aussi le révéler lui-même à tout moment après la résolution de l'Événement II, et l'Événement IV le révèle s'il ne l'est pas déjà.",
+      "fin_victoire": "Vous franchissez la porte du Vestibule, le carnet serré contre vous… et le brouillard vous avale. Vous vous réveillez en sursaut, en sueur. 1926. Le jour se lève, et une horloge indique 3 h 15. Ce n'était qu'un rêve, le même pour vous tous. Mais celui qui portait le carnet tient encore quelque chose dans son poing serré : une page arrachée du grimoire, annotée d'une main inconnue. En marge, un seul mot : « Ravenscourt ». Plus tard, vous chercherez l'infirmière qui vous avait appelés. À Ravenscourt, personne n'a jamais entendu parler d'une Margaret Ashby.",
+      "fin_defaite": "Les lumières violettes vous engloutissent… Vous vous réveillez en hurlant, trempés de sueur. 1926. Ce n'était qu'un rêve. Mais sur le miroir couvert de buée, quelqu'un a écrit avec le doigt : « À bientôt, à Ravenscourt. » En dessous, deux initiales : M. A."
+     }
+    ],
+    "fin_cachee": null
+   },
+   "gardien": {
+    "lettres": [
+     {
+      "titre": "Billet glissé sous une porte",
+      "texte": "Je ne supporte plus ces bruits étranges qui résonnent la nuit dans les couloirs, ni ces lueurs violettes qui traversent les vitres. Le docteur Hale sourit toujours, affirmant qu'il ne s'agit que de fatigue, mais les blessés s'évanouissent de leur lit sans un bruit. J'ai vu ce qu'il consigne dans ses carnets. Je crains pour ma vie.",
+      "auteur": "Margaret Ashby, infirmière de nuit",
+      "quand": "à remettre à l'investigateur qui fouille « Chambre principale », avec les cartes de cette salle"
+     },
+     {
+      "titre": "Lettre déchirée",
+      "texte": "Je ne peux plus croire à ces « désertions ». Les hommes qu'on dit partis ne pouvaient même pas marcher. La nuit, j'entends des bourdonnements derrière les murs, et je vois de la lumière sous la porte du laboratoire, toujours à la même heure. Quelqu'un ici sait ce qui se passe et se tait. Si vous lisez ceci, ne faites confiance à personne.",
+      "auteur": "Un soldat blessé du Pavillon 7",
+      "quand": "à remettre à l'investigateur qui fouille « Glacière », avec les cartes de cette salle"
+     }
+    ],
+    "menace_depart": "1 pion Menace, et le Gardien pioche 1 carte Mythe",
+    "menace_par_tour": "1 par investigateur présent",
+    "cartes_action": [
+     "Présence Maléfique (coût 1) : Piochez 1 carte Mythe et 1 carte Trauma. Si c'était votre première action du tour, vous pouvez arrêter là pour gagner 1 point de menace.",
+     "Commander les Séides (coût 1) : Déplacez un monstre jusqu'à 2 cases. Une seule fois par monstre et par tour.",
+     "Créatures de la Nuit (coût 1) : Déplacez chaque monstre jusqu'à 1 case, puis chaque bête d'1 case de plus. Une fois par tour.",
+     "Ténèbres (coût 2) : Placez un pion Obscurité dans une salle. Chaque investigateur dans l'obscurité fait un test de Volonté. Échec : 1 point d'horreur.",
+     "Pulsions Incontrôlables (coût 2) : Choisissez un investigateur : déplacez-le d'1 case, ou forcez-le à utiliser une de ses cartes Sort, Équipement, Artéfact ou Livre. Une fois par investigateur et par tour."
+    ],
+    "reserve": [
+     "Zombie",
+     "Maniaque (1 figurine : le docteur Edmund Hale — mettez-la de côté, elle n'entre en jeu qu'à la révélation de l'objectif)"
+    ],
+    "marqueurs": [
+     {
+      "salle": "Chambre principale",
+      "marqueur": "Malle (Cachette)",
+      "note": "un investigateur peut s'y cacher (étape de mouvement ou d'action) : un monstre qui l'attaque utilise les cartes Combat « Monstre contre Dissimulé »"
+     },
+     {
+      "salle": "Salle de bain 1",
+      "marqueur": "Malle (Cachette)",
+      "note": "un investigateur peut s'y cacher (étape de mouvement ou d'action) : un monstre qui l'attaque utilise les cartes Combat « Monstre contre Dissimulé »"
+     },
+     {
+      "salle": "Salle de bain 1",
+      "marqueur": "Bibliothèque (Barricade)",
+      "note": "à pousser contre une porte pour retarder les monstres pendant la fuite"
+     },
+     {
+      "salle": "Passage secret",
+      "marqueur": "Bibliothèque (Barricade)",
+      "note": "à pousser contre une porte pour retarder les monstres pendant la fuite"
+     },
+     {
+      "salle": "Salle à manger",
+      "marqueur": "Porte scellée",
+      "note": "sur la porte côté est (droite du plan) de la tuile Salle à manger : elle ne mène nulle part, on ne peut pas la franchir"
+     },
+     {
+      "salle": "Chambre principale",
+      "marqueur": "Porte scellée",
+      "note": "sur la porte côté sud (bas du plan) de la tuile Chambre principale : elle ne mène nulle part, on ne peut pas la franchir"
+     },
+     {
+      "salle": "Chambre principale",
+      "marqueur": "Porte scellée",
+      "note": "sur la porte côté ouest (gauche du plan) de la tuile Chambre principale : elle ne mène nulle part, on ne peut pas la franchir"
+     },
+     {
+      "salle": "Couloir 3",
+      "marqueur": "Porte scellée",
+      "note": "sur la porte côté est (droite du plan) de la tuile Couloir 3 : elle ne mène nulle part, on ne peut pas la franchir"
+     }
+    ],
+    "monstres_depart": [
+     {
+      "monstre": "Mi-Go",
+      "salle": "Chambre principale",
+      "note": ""
+     },
+     {
+      "monstre": "Mi-Go",
+      "salle": "Laboratoire"
+     }
+    ],
+    "mythe": "Deck Mythe de 15 cartes, choisies dans tous les paquets pour coller aux salles du plan (laboratoire, cuisine, bibliothèque, vestibule, chambre) : Cerné (coût 1), Qu'y a-t-il à l'intérieur ? (coût 0), Savoir Ancien (coût 1), Qu'y a-t-il pour le Dîner ? (coût 0), Ça Serpente Devant Vous (coût 1), Où Est la Porte ? (coût 1), Un Reflet (coût 1), Vertige (coût 0), Plancher Branlant (coût 0), Esprit Frappeur (coût 0), Plongé dans les Ténèbres (coût 1), Voix Déroutantes (coût 2), Enfermé (coût 1), Manque de Concentration (coût 0), Traqué par l'Ombre (coût 1). Le reste du Mythe retourne dans la boîte. Les cartes « ? » (traître) ne servent jamais. À jouer pendant le tour d'un investigateur (coût en menace indiqué sur la carte).",
+    "paquet_mythe": {
+     "icones": [],
+     "cartes": [
+      "Cerné (coût 1)",
+      "Qu'y a-t-il à l'intérieur ? (coût 0)",
+      "Savoir Ancien (coût 1)",
+      "Qu'y a-t-il pour le Dîner ? (coût 0)",
+      "Ça Serpente Devant Vous (coût 1)",
+      "Où Est la Porte ? (coût 1)",
+      "Un Reflet (coût 1)",
+      "Vertige (coût 0)",
+      "Plancher Branlant (coût 0)",
+      "Esprit Frappeur (coût 0)",
+      "Plongé dans les Ténèbres (coût 1)",
+      "Voix Déroutantes (coût 2)",
+      "Enfermé (coût 1)",
+      "Manque de Concentration (coût 0)",
+      "Traqué par l'Ombre (coût 1)"
+     ],
+     "texte": "Deck Mythe de 15 cartes, choisies dans tous les paquets pour coller aux salles du plan (laboratoire, cuisine, bibliothèque, vestibule, chambre) : Cerné (coût 1), Qu'y a-t-il à l'intérieur ? (coût 0), Savoir Ancien (coût 1), Qu'y a-t-il pour le Dîner ? (coût 0), Ça Serpente Devant Vous (coût 1), Où Est la Porte ? (coût 1), Un Reflet (coût 1), Vertige (coût 0), Plancher Branlant (coût 0), Esprit Frappeur (coût 0), Plongé dans les Ténèbres (coût 1), Voix Déroutantes (coût 2), Enfermé (coût 1), Manque de Concentration (coût 0), Traqué par l'Ombre (coût 1). Le reste du Mythe retourne dans la boîte. Les cartes « ? » (traître) ne servent jamais. À jouer pendant le tour d'un investigateur (coût en menace indiqué sur la carte)."
+    },
+    "trauma": "Cartes Trauma de la boîte : à jouer quand un investigateur subit des dégâts (blessure, bord rouge) ou de l'horreur (démence, bord bleu).",
+    "evenements": [
+     {
+      "tour": 3,
+      "temps": 3,
+      "titre": "Bourdonnements et lueurs nocturnes",
+      "texte_a_lire": "Un bourdonnement lancinant résonne à travers les murs tandis qu'une lumière violette filtre furtivement sous les portes, glaçant d'effroi les esprits les plus aguerris. Dans un lit, un patient aux yeux bandés se redresse et murmure le prénom de l'un d'entre vous, alors que personne ne s'est présenté.",
+      "effet": "Si l'Indice 4 n'a pas été trouvé, chaque investigateur prend 1 point d'horreur. Sinon, le Gardien gagne 2 pions Menace."
+     },
+     {
+      "tour": 6,
+      "temps": 3,
+      "titre": "Le patient du lit 7",
+      "texte_a_lire": "Des pas traînants résonnent dans la chambre. Une silhouette en blouse d'hôpital avance, la tête penchée, le regard vide. Sur son bracelet, un numéro : 7.",
+      "effet": "Placez 1 Zombie (figurine de la réserve) dans la salle « Chambre principale ». C'est un ancien patient du pavillon."
+     },
+     {
+      "tour": 9,
+      "temps": 3,
+      "titre": "Le pacte imminent",
+      "texte_a_lire": "Des bourdonnements étouffés traversent les cloisons. Quelque part au-dessus de vous, des pas précipités, des tiroirs qu'on ouvre et qu'on vide. Quelqu'un, dans ce pavillon, sait que vous êtes là.",
+      "effet": "Si l'Indice 2 n'a pas été trouvé, chaque investigateur fait un test de Volonté ; en cas d'échec, il prend 1 point d'horreur. Sinon, le Gardien gagne 2 pions Menace."
+     },
+     {
+      "tour": 12,
+      "temps": 3,
+      "titre": "Le Dernier Rapport",
+      "texte_a_lire": "Le silence du pavillon se brise : une course dans un couloir voisin, une porte qui claque, des papiers qu'on froisse. Celui qui fuit la vérité vient de comprendre qu'elle va éclater.",
+      "effet": "Révélez la carte Objectif (si elle ne l'est pas déjà). Le Gardien gagne 1 pion Menace par investigateur."
+     },
+     {
+      "tour": 15,
+      "temps": 3,
+      "titre": "Le Départ des Étoiles",
+      "texte_a_lire": "Les bourdonnements célestes s'intensifient au-dessus du manoir tandis que les créatures s'apprêtent à quitter ces lieux avec leurs derniers prisonniers, scellant à jamais le sort du Pavillon 7 dans le silence et la folie. Les murs ondulent comme du papier mouillé, et le couloir semble plus long qu'il ne l'était.",
+      "effet": "Si l'objectif n'est pas accompli, le Gardien gagne la partie."
+     }
+    ],
+    "conseils": [
+     "Secret de campagne : cette partie est un cauchemar (voir la vérité). Les joueurs ne doivent pas le savoir avant la fin. Un investigateur tué ne meurt pas vraiment : il « se réveille » avant les autres, avec 1 carte Trauma, et quitte la partie.",
+     "Début de partie, à lire après l'introduction : « Vous attendez dans le hall. Les minutes passent. Le docteur Hale ne vient pas. Personne ne vient. Quelque part, une porte grince, puis plus rien. » Hale ne viendra jamais les accueillir : on ne le verra qu'à la révélation. Les investigateurs sont seuls et commencent à fouiller.",
+     "Ne dépense pas toute ta menace aux premiers tours : garde-la pour les moments où un investigateur explore seul.",
+     "Laisse les investigateurs trouver les premiers indices sans trop les gêner : la pression doit monter vers la fin.",
+     "À la révélation, joue le docteur Hale comme un homme aux abois : il coupe la route du Vestibule et s'acharne sur le porteur du carnet.",
+     "Lettre « Billet glissé sous une porte » : à remettre à l'investigateur qui fouille « Chambre principale », avec les cartes de cette salle.",
+     "Lettre « Lettre déchirée » : à remettre à l'investigateur qui fouille « Glacière », avec les cartes de cette salle.",
+     "Le secret de Hale : l'Indice 2 le laisse entrevoir, la Lettre déchirée fait douter, l'Indice 1 le dévoile.",
+     "Margaret Ashby n'a pas de figurine : on ne la voit jamais. Si les joueurs la cherchent, elle « vient de quitter la pièce », son service « a commencé plus tôt »… Tu peux lui faire envoyer un ou deux murmures (messages secrets) pendant la partie, toujours bienveillants et inquiets. Ne révèle jamais qu'elle n'existe pas : les fins s'en chargent."
+    ]
+   },
+   "relecture": {
+    "note_globale": "Vérification automatique : scénario cohérent (ossature construite par l'appli).",
+    "problemes": []
+   }
+  },
+  "choisi": true,
+  "typeObjectif": "objet",
+  "ossature": {
+   "N": 4,
+   "depart": "Vestibule",
+   "finale": "Bibliothèque",
+   "indices": [
+    {
+     "numero": 4,
+     "salle": "Passage secret",
+     "suivante": "Laboratoire",
+     "objet": null,
+     "verrou": null,
+     "typeVerrou": null
+    },
+    {
+     "numero": 3,
+     "salle": "Laboratoire",
+     "suivante": "Couloir 3",
+     "objet": "Clé en Argent",
+     "verrou": "Registre Chiffré",
+     "typeVerrou": "Obstacle"
+    },
+    {
+     "numero": 2,
+     "salle": "Couloir 3",
+     "suivante": "Bibliothèque",
+     "objet": "Phrase Magique",
+     "verrou": "Porte Fermée",
+     "typeVerrou": "Verrou"
+    },
+    {
+     "numero": 1,
+     "salle": "Bibliothèque",
+     "suivante": null,
+     "objet": null,
+     "verrou": "Verrou Magique",
+     "typeVerrou": "Verrou"
+    }
+   ],
+   "leurres": [
+    {
+     "salle": "Chambre principale",
+     "pour": 4,
+     "objet": "Masse",
+     "verrou": null,
+     "typeVerrou": null
+    },
+    {
+     "salle": "Glacière",
+     "pour": 3,
+     "objet": "Les Chants de Dhol",
+     "verrou": null,
+     "typeVerrou": null
+    },
+    {
+     "salle": "Salle d'opération",
+     "pour": 2,
+     "objet": "Vin Saturnien",
+     "verrou": null,
+     "typeVerrou": null
+    },
+    {
+     "salle": "Étude",
+     "pour": 1,
+     "objet": "Extincteur",
+     "verrou": null,
+     "typeVerrou": null
+    }
+   ],
+   "bonus": [
+    {
+     "salle": "Cuisine",
+     "objet": "Colt 38",
+     "verrou": "Porte Cadenassée"
+    },
+    {
+     "salle": "Rangement de la cuisine",
+     "objet": "Lanterne",
+     "verrou": "Porte Coincée"
+    }
+   ],
+   "scellees": [],
+   "enigmes": [
+    {
+     "code": "8",
+     "type": "Rune",
+     "salle": "Passage secret",
+     "genre": "Obstacle",
+     "titre": "Boîte à Puzzle"
+    }
+   ],
+   "verrous": [
+    {
+     "salle": "Bibliothèque",
+     "nom": "Verrou Magique",
+     "type": "Verrou",
+     "ouvrePar": "Phrase Magique",
+     "salleCle": "Couloir 3"
+    },
+    {
+     "salle": "Rangement de la cuisine",
+     "nom": "Porte Coincée",
+     "type": "Verrou",
+     "simple": true
+    },
+    {
+     "salle": "Cuisine",
+     "nom": "Porte Cadenassée",
+     "type": "Verrou",
+     "simple": true
+    },
+    {
+     "salle": "Couloir 3",
+     "nom": "Porte Fermée",
+     "type": "Verrou",
+     "ouvrePar": "Clé en Argent",
+     "salleCle": "Laboratoire"
+    },
+    {
+     "salle": "Laboratoire",
+     "nom": "Registre Chiffré",
+     "type": "Obstacle",
+     "tel": "chiffre",
+     "secret": "SOUS LE FORMOL",
+     "sourceIndice": 4
+    }
+   ],
+   "monstres": [
+    {
+     "monstre": "Mi-Go",
+     "salle": "Chambre principale"
+    },
+    {
+     "monstre": "Mi-Go",
+     "salle": "Laboratoire"
+    }
+   ],
+   "reserve": [
+    "Zombie",
+    "Maniaque"
+   ],
+   "marqueurs": [
+    {
+     "salle": "Chambre principale",
+     "marqueur": "Malle (Cachette)",
+     "note": "un investigateur peut s'y cacher (étape de mouvement ou d'action) : un monstre qui l'attaque utilise les cartes Combat « Monstre contre Dissimulé »"
+    },
+    {
+     "salle": "Salle de bain 1",
+     "marqueur": "Malle (Cachette)",
+     "note": "un investigateur peut s'y cacher (étape de mouvement ou d'action) : un monstre qui l'attaque utilise les cartes Combat « Monstre contre Dissimulé »"
+    },
+    {
+     "salle": "Salle de bain 1",
+     "marqueur": "Bibliothèque (Barricade)",
+     "note": "à pousser contre une porte pour retarder les monstres pendant la fuite"
+    },
+    {
+     "salle": "Passage secret",
+     "marqueur": "Bibliothèque (Barricade)",
+     "note": "à pousser contre une porte pour retarder les monstres pendant la fuite"
+    },
+    {
+     "salle": "Salle à manger",
+     "marqueur": "Porte scellée",
+     "note": "sur la porte côté est (droite du plan) de la tuile Salle à manger : elle ne mène nulle part, on ne peut pas la franchir"
+    },
+    {
+     "salle": "Chambre principale",
+     "marqueur": "Porte scellée",
+     "note": "sur la porte côté sud (bas du plan) de la tuile Chambre principale : elle ne mène nulle part, on ne peut pas la franchir"
+    },
+    {
+     "salle": "Chambre principale",
+     "marqueur": "Porte scellée",
+     "note": "sur la porte côté ouest (gauche du plan) de la tuile Chambre principale : elle ne mène nulle part, on ne peut pas la franchir"
+    },
+    {
+     "salle": "Couloir 3",
+     "marqueur": "Porte scellée",
+     "note": "au bout du couloir côté est (droite du plan) de la tuile Couloir 3 : elle ne mène nulle part, on ne peut pas la franchir"
+    }
+   ],
+   "objectif": {
+    "gardes": "Mi-Go",
+    "joueurs": 3,
+    "type": "objet",
+    "salle": "Bibliothèque",
+    "depart": "Vestibule",
+    "monstre": "Maniaque",
+    "nomMonstre": "Docteur Edmund Hale",
+    "revelation": "Trouver l'Indice 1 révèle l'objectif tout de suite. Le Gardien peut aussi le révéler lui-même à tout moment après la résolution de l'Événement II, et l'Événement IV le révèle s'il ne l'est pas déjà.",
+    "preuve": "le carnet du docteur"
+   },
+   "exploration": [
+    {
+     "salle": "Vestibule",
+     "cartes": []
+    },
+    {
+     "salle": "Salle de bain 1",
+     "cartes": [
+      "Rien d'Intéressant"
+     ]
+    },
+    {
+     "salle": "Couloir d'angle 1",
+     "cartes": [
+      "Couteau"
+     ]
+    },
+    {
+     "salle": "Couloir d'angle 2",
+     "cartes": [
+      "Rien d'Intéressant"
+     ]
+    },
+    {
+     "salle": "Laboratoire",
+     "cartes": [
+      "Clé en Argent"
+     ]
+    },
+    {
+     "salle": "Glacière",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Les Chants de Dhol"
+     ]
+    },
+    {
+     "salle": "Salle d'opération",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Vin Saturnien"
+     ]
+    },
+    {
+     "salle": "Bibliothèque",
+     "cartes": []
+    },
+    {
+     "salle": "Étude",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Extincteur"
+     ]
+    },
+    {
+     "salle": "Salle à manger",
+     "cartes": [
+      "Rien d'Intéressant"
+     ]
+    },
+    {
+     "salle": "Rangement de la cuisine",
+     "cartes": [
+      "Lanterne"
+     ]
+    },
+    {
+     "salle": "Cuisine",
+     "cartes": [
+      "Colt 38"
+     ]
+    },
+    {
+     "salle": "Passage secret",
+     "cartes": []
+    },
+    {
+     "salle": "Chambre principale",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Masse"
+     ]
+    },
+    {
+     "salle": "Couloir 3",
+     "cartes": [
+      "Phrase Magique"
+     ]
+    }
+   ],
+   "evenements": [
+    {
+     "tour": 3,
+     "temps": 3,
+     "effet": "Si l'Indice 4 n'a pas été trouvé, chaque investigateur prend 1 point d'horreur. Sinon, le Gardien gagne 2 pions Menace."
+    },
+    {
+     "tour": 6,
+     "temps": 3,
+     "effet": "Placez 1 Zombie (figurine de la réserve) dans la salle « Chambre principale ». C'est un ancien patient du pavillon."
+    },
+    {
+     "tour": 9,
+     "temps": 3,
+     "effet": "Si l'Indice 2 n'a pas été trouvé, chaque investigateur fait un test de Volonté ; en cas d'échec, il prend 1 point d'horreur. Sinon, le Gardien gagne 2 pions Menace."
+    },
+    {
+     "tour": 12,
+     "temps": 3,
+     "effet": "Révélez la carte Objectif (si elle ne l'est pas déjà). Le Gardien gagne 1 pion Menace par investigateur."
+    },
+    {
+     "tour": 15,
+     "temps": 3,
+     "effet": "Si l'objectif n'est pas accompli, le Gardien gagne la partie."
+    }
+   ],
+   "menace": {
+    "depart": 1,
+    "mythe": 1,
+    "parTour": "1 par investigateur présent"
+   },
+   "enigmesTel": [
+    {
+     "mode": "chiffre",
+     "salle": "Laboratoire",
+     "titre": "Registre Chiffré",
+     "secret": "SOUS LE FORMOL",
+     "taille": "carnet",
+     "sourceIndice": 4,
+     "salleSource": "Passage secret"
+    }
+   ],
+   "secrets": {
+    "code": "",
+    "codeIndice": 0,
+    "h": 0,
+    "m": 0,
+    "hIndice": 0
+   },
+   "__tel": 1
+  },
+  "relu2": true,
+  "finGen": "2026-11-23T11:06:33.109Z",
+  "version": "V2 — 30/11/2026"
+ }
+]
