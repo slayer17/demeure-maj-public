@@ -1,5 +1,5 @@
 {
-  "version": "3.88.0",
+  "version": "3.88.1",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Essai du Wi-Fi local (bouton Test reseau local sur l'accueil). Securite renforcee."
+  "notes": "Test du Wi-Fi local dans le menu des reglages et sur l'accueil. Mise a jour sans delai de cache."
 }
