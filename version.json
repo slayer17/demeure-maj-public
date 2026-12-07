@@ -1,5 +1,5 @@
 {
-  "version": "3.87.14",
+  "version": "3.88.0",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Securite : fenetre de l'appli durcie, mise a jour verifiee, cle d'ecriture non gardee, IA locale demandee avant adoption."
+  "notes": "Essai du Wi-Fi local (bouton Test reseau local sur l'accueil). Securite renforcee."
 }
