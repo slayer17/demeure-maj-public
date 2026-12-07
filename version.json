@@ -1,5 +1,5 @@
 {
-  "version": "3.88.1",
+  "version": "3.89.0",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Test du Wi-Fi local dans le menu des reglages et sur l'accueil. Mise a jour sans delai de cache."
+  "notes": "La partie a plusieurs passe par le Wi-Fi de la piece (plus de serveur public). Le joueur tape l'adresse du Gardien et le code."
 }
