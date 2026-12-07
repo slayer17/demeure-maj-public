@@ -1,5 +1,5 @@
 {
-  "version": "3.89.1",
+  "version": "3.89.2",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Wi-Fi local : meilleure detection de l'adresse du Gardien, diagnostic dans le test reseau."
+  "notes": "Corrige les notifications reçues en double ou triple par les joueurs."
 }
