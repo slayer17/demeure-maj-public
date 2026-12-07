@@ -1,5 +1,5 @@
 {
-  "version": "3.90.0",
+  "version": "3.91.0",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Plus aucune liaison par Internet : tout passe par le Wi-Fi local du Gardien."
+  "notes": "Interne : application des choix de scenario dans un module teste. Rien ne change a l'ecran."
 }
