@@ -1,6 +1,6 @@
 {
-  "version": "3.93.0",
+  "version": "3.94.0",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "La video d'ouverture de « De l'autre cote du miroir » est lue depuis internet (GitHub) : l'appli est plus legere. Il faut du reseau pour la voir.",
-  "code": 237
+  "notes": "Nouveau scenario « De l'autre cote du miroir (V2) » (deux maisons, bascule, texte miroir). Toutes les videos d'ouverture sont lues depuis internet : l'appli est plus legere.",
+  "code": 238
 }

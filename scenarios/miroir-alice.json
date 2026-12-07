@@ -1,0 +1,4124 @@
+[
+ {
+  "params": {
+   "joueurs": "2",
+   "duree": "3 h",
+   "diff": "Normale",
+   "mode": "unique",
+   "theme": "De l'autre côté du miroir : deux maisons jumelles, à l'envers l'une de l'autre, façon Alice au pays des merveilles.",
+   "idees": "Bascule entre les deux maisons, texte miroir, reflet qui copie, énigmes inversées."
+  },
+  "steps": {
+   "concept": {
+    "titre": "De l'autre côté du miroir (V2)",
+    "accroche": "Une collègue entre dans un manoir pour un quart d'heure. Dans chaque glace, il y a une seconde maison, et elle est à l'envers.",
+    "introduction": "Le Dr Alice Sparrow est entrée dans le manoir Liddell « pour un quart d'heure ». Il y a une heure. Vous l'avez suivie jusqu'à la cave : la porte s'est refermée derrière vous. Au fond, un grand miroir ovale, fêlé, vous rend votre lumière avec un petit retard. Puis la glace se met à ressembler à une porte.",
+    "verite": "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet dit vrai. Le gardien du miroir : la Reine de Cœur.",
+    "personnages": [
+     {
+      "nom": "Dr Alice Sparrow",
+      "role": "Collègue des investigateurs. La vraie est prisonnière derrière le verre ; seul son reflet circule dans la maison-reflet."
+     },
+     {
+      "nom": "Le reflet de Sparrow",
+      "role": "Dans la Crypte du reflet, miroir-cercueil. Il ne combat jamais, il parle. Il dit vrai."
+     },
+     {
+      "nom": "La reine de cœur",
+      "role": "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Sorcière)."
+     }
+    ],
+    "choix": [
+     {
+      "numero": 1,
+      "question": "Qui garde le miroir ?",
+      "effet": "détermine l'Objectif, l'Indice 1 et le monstre de l'Événement IV",
+      "options": [
+       {
+        "lettre": "A",
+        "libelle": "La Reine de Cœur.",
+        "consequence": "Une Sorcière apparaît dans le Vestibule à l'Événement IV."
+       },
+       {
+        "lettre": "B",
+        "libelle": "Le Chapelier fou.",
+        "consequence": "Un Maniaque apparaît dans le Vestibule à l'Événement IV."
+       },
+       {
+        "lettre": "C",
+        "libelle": "Le Jabberwock.",
+        "consequence": "Un Chthonien apparaît dans le Vestibule à l'Événement IV."
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "question": "Où le Chat du Cheshire apparaît-il ?",
+      "effet": "désigne la salle réutilisée par l'Événement III",
+      "options": [
+       {
+        "lettre": "A",
+        "libelle": "Dans le Laboratoire du reflet.",
+        "consequence": "Le Chien de Tindalos apparaît dans « Laboratoire (miroir) » à l'Événement III."
+       },
+       {
+        "lettre": "B",
+        "libelle": "Dans le Grenier du reflet.",
+        "consequence": "Le Chien de Tindalos apparaît dans « Grenier (miroir) » à l'Événement III."
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "question": "Que vaut la parole du reflet de Sparrow ?",
+      "effet": "change l'Indice 3, l'Indice 2, l'Indice 1 et l'Événement IV",
+      "options": [
+       {
+        "lettre": "A",
+        "libelle": "Elle dit vrai.",
+        "consequence": "Son conseil est bon : la phrase se dit face à l'échiquier."
+       },
+       {
+        "lettre": "B",
+        "libelle": "Elle ment.",
+        "consequence": "Elle envoie à l'Entrée de la cave : un piège. La vérité est dans l'Indice 1."
+       }
+      ]
+     }
+    ],
+    "relu": true
+   },
+   "plan": {
+    "description": "Deux maisons jumelles autour d'un Vestibule en échiquier : la vraie demeure à droite (cave, crypte, laboratoire, grenier), son reflet à gauche (mêmes tuiles retournées). Le départ est « Escalier de la cave », dans la vraie maison. On passe d'une maison à l'autre par la bascule, ou à pied par le Vestibule.",
+    "depart": "Escalier de la cave",
+    "salles": [
+     {
+      "nom": "Escalier de la cave",
+      "tuile": "Cave",
+      "role": "Point de départ des investigateurs",
+      "ambiance": "La lourde porte s'est refermée dans votre dos. En bas des marches, le grand miroir ovale de l'Entrée renvoie votre lumière, avec un petit retard."
+     },
+     {
+      "nom": "Entrée de la cave",
+      "tuile": "Cave",
+      "role": "Carrefour de la cave ; le miroir fêlé",
+      "ambiance": "Au fond de la cave, un grand miroir ovale, fêlé en étoile. Votre reflet est le seul à ne pas avoir peur."
+     },
+     {
+      "nom": "Rangement de la cave",
+      "tuile": "Cave",
+      "role": "Indice 4 (moitié normale)",
+      "ambiance": "Des étagères de bocaux étiquetés d'une écriture penchée. Un coffret de fer trône sur une table, avec un napperon brodé."
+     },
+     {
+      "nom": "Crypte",
+      "tuile": "Crypte",
+      "role": "Indice 3 (moitié normale)",
+      "ambiance": "Des cercueils muets, alignés comme des lits dans un dortoir. L'un d'eux est ouvert, et vide."
+     },
+     {
+      "nom": "Salle d'opération",
+      "tuile": "Laboratoire",
+      "role": "Carrefour du laboratoire",
+      "ambiance": "Une table d'opération sous une lampe qui ne s'éteint jamais. Des instruments rangés au millimètre, du plus petit au plus grand."
+     },
+     {
+      "nom": "Glacière",
+      "tuile": "Laboratoire",
+      "role": "Chambre froide (décor)",
+      "ambiance": "Une chambre froide. Dans un bloc de glace, des lettres sont prises comme des mouches."
+     },
+     {
+      "nom": "Laboratoire",
+      "tuile": "Laboratoire",
+      "role": "Passage vers le grenier",
+      "ambiance": "Des éprouvettes, un samovar, une longue table dressée pour un thé que personne n'a bu."
+     },
+     {
+      "nom": "Grenier",
+      "tuile": "Grenier",
+      "role": "Indice 2 (moitié normale)",
+      "ambiance": "Des malles, des chapeaux, un lapin en peluche cousu de bas en haut. Une odeur de poussière et de menthe."
+     },
+     {
+      "nom": "Escalier du grenier",
+      "tuile": "Grenier",
+      "role": "Mène au Vestibule",
+      "ambiance": "Un escalier étroit descend vers une lumière en damier."
+     },
+     {
+      "nom": "Vestibule",
+      "tuile": "Vestibule",
+      "role": "Le miroir-échiquier, au centre des deux maisons",
+      "ambiance": "Un sol en damier à perte de vue. Les deux maisons s'y reflètent l'une dans l'autre, et le damier, lui, vous regarde jouer."
+     },
+     {
+      "nom": "Escalier de la cave (miroir)",
+      "tuile": "Cave (miroir)",
+      "role": "Point d'arrivée possible",
+      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Ici on monte en descendant. Le sol est au plafond, mais vos pieds, eux, n'ont pas l'air de s'en soucier."
+     },
+     {
+      "nom": "Entrée de la cave (miroir)",
+      "tuile": "Cave (miroir)",
+      "role": "Carrefour du reflet ; la porte minuscule",
+      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Le miroir est devenu une mare noire. Dans le mur, une porte pas plus haute qu'un chat attend qu'on la rapetisse."
+     },
+     {
+      "nom": "Rangement de la cave (miroir)",
+      "tuile": "Cave (miroir)",
+      "role": "Indice 4 (moitié reflet)",
+      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Des fioles étiquetées « BOIS-MOI ». Sur la table, une valise ouverte où quelqu'un a rangé trop de choses."
+     },
+     {
+      "nom": "Crypte (miroir)",
+      "tuile": "Crypte (miroir)",
+      "role": "Le reflet de Sparrow",
+      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Deux grands miroirs en forme de cercueil se font face. Dans l'un d'eux, une femme qui vous ressemble fait semblant de ne pas vous voir."
+     },
+     {
+      "nom": "Salle d'opération (miroir)",
+      "tuile": "Laboratoire (miroir)",
+      "role": "La cour de la Reine",
+      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Un damier de marbre, des soldats-cartes plantés au garde-à-vous. Quelque part, quelqu'un crie qu'on lui coupe la tête, sans conviction."
+     },
+     {
+      "nom": "Glacière (miroir)",
+      "tuile": "Laboratoire (miroir)",
+      "role": "Le goûter figé (décor)",
+      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Un goûter figé dans la glace : tasses, théière, tartines. Les couverts sont encore en train de tomber."
+     },
+     {
+      "nom": "Laboratoire (miroir)",
+      "tuile": "Laboratoire (miroir)",
+      "role": "Indice 1 : le thé du Chapelier",
+      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Une table interminable, trente tasses, pas un invité. Toutes les pendules indiquent six heures."
+     },
+     {
+      "nom": "Grenier (miroir)",
+      "tuile": "Grenier (miroir)",
+      "role": "Indice 2 (moitié reflet) : le terrier du Lapin blanc",
+      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Des coussins géants, des portes à toutes les hauteurs. Au loin, un petit pas pressé qui n'arrive jamais."
+     },
+     {
+      "nom": "Escalier du grenier (miroir)",
+      "tuile": "Grenier (miroir)",
+      "role": "Mène au Vestibule (la chute)",
+      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Une cage d'escalier sans fond. On n'y tombe pas : on y flotte, longtemps."
+     }
+    ],
+    "placement": [
+     {
+      "face": "Cave (miroir)",
+      "rot": 0,
+      "x": 0,
+      "y": 3,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Laboratoire (miroir)",
+      "rot": 0,
+      "x": 0,
+      "y": 1,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Grenier (miroir)",
+      "rot": 0,
+      "x": 2,
+      "y": 0,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Crypte (miroir)",
+      "rot": 0,
+      "x": 2,
+      "y": 4,
+      "w": 2,
+      "h": 1
+     },
+     {
+      "face": "Vestibule",
+      "rot": 0,
+      "x": 3,
+      "y": 2,
+      "w": 3,
+      "h": 2
+     },
+     {
+      "face": "Grenier",
+      "rot": 1,
+      "x": 5,
+      "y": 0,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Crypte",
+      "rot": 0,
+      "x": 5,
+      "y": 4,
+      "w": 2,
+      "h": 1
+     },
+     {
+      "face": "Laboratoire",
+      "rot": 3,
+      "x": 7,
+      "y": 1,
+      "w": 2,
+      "h": 2
+     },
+     {
+      "face": "Cave",
+      "rot": 1,
+      "x": 7,
+      "y": 3,
+      "w": 2,
+      "h": 2
+     }
+    ],
+    "connexions": [
+     {
+      "entre": "Crypte ↔ Rangement de la cave",
+      "type": "porte"
+     },
+     {
+      "entre": "Crypte (miroir) ↔ Rangement de la cave (miroir)",
+      "type": "porte"
+     },
+     {
+      "entre": "Entrée de la cave ↔ Escalier de la cave",
+      "type": "porte"
+     },
+     {
+      "entre": "Entrée de la cave ↔ Rangement de la cave",
+      "type": "porte"
+     },
+     {
+      "entre": "Entrée de la cave ↔ Salle d'opération",
+      "type": "porte"
+     },
+     {
+      "entre": "Entrée de la cave (miroir) ↔ Escalier de la cave (miroir)",
+      "type": "porte"
+     },
+     {
+      "entre": "Entrée de la cave (miroir) ↔ Rangement de la cave (miroir)",
+      "type": "porte"
+     },
+     {
+      "entre": "Entrée de la cave (miroir) ↔ Salle d'opération (miroir)",
+      "type": "porte"
+     },
+     {
+      "entre": "Escalier du grenier ↔ Grenier",
+      "type": "porte"
+     },
+     {
+      "entre": "Escalier du grenier ↔ Vestibule",
+      "type": "porte"
+     },
+     {
+      "entre": "Escalier du grenier (miroir) ↔ Grenier (miroir)",
+      "type": "porte"
+     },
+     {
+      "entre": "Escalier du grenier (miroir) ↔ Vestibule",
+      "type": "porte"
+     },
+     {
+      "entre": "Glacière ↔ Salle d'opération",
+      "type": "porte"
+     },
+     {
+      "entre": "Glacière (miroir) ↔ Salle d'opération (miroir)",
+      "type": "porte"
+     },
+     {
+      "entre": "Grenier ↔ Laboratoire",
+      "type": "porte"
+     },
+     {
+      "entre": "Grenier (miroir) ↔ Laboratoire (miroir)",
+      "type": "porte"
+     },
+     {
+      "entre": "Laboratoire ↔ Salle d'opération",
+      "type": "porte"
+     },
+     {
+      "entre": "Laboratoire (miroir) ↔ Salle d'opération (miroir)",
+      "type": "porte"
+     }
+    ],
+    "retirees": [],
+    "nonVerifiees": []
+   },
+   "cartes": {
+    "pistes": [
+     {
+      "option": "A",
+      "indices": [
+       {
+        "numero": 4,
+        "salle": "Rangement de la cave",
+        "texte": "Le coffret cède. Sur le napperon brodé : une petite clé en laiton et une étiquette, « PETITE : ELLE OUVRE LA PORTE PETITE ». Derrière les étagères, quelque chose racle la pierre, lentement.",
+        "jumelle": {
+         "salle": "Rangement de la cave (miroir)",
+         "texte": "⟦MIROIR⟧La valise s'ouvre sur une clé en laiton, mais énorme, impossible à tenir. Elle rapetisse quand on ne la regarde pas. Étiquette : « BOIS-MOI ».⟦/MIROIR⟧"
+        }
+       },
+       {
+        "numero": 3,
+        "salle": "Crypte",
+        "texte": "Dans le cercueil ouvert, gravé au couteau : « DIS-LE EN ENTIER, ET SANS BÉGAYER. » Une clé en argent est cousue dans la doublure.",
+        "jumelle": {
+         "salle": "Crypte (miroir)",
+         "texte": "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. »⟦/MIROIR⟧"
+        }
+       },
+       {
+        "numero": 2,
+        "salle": "Grenier (miroir)",
+        "texte": "⟦MIROIR⟧Dans le terrier, une montre à gousset tourne à l'envers. Ses chiffres dessinent la première moitié d'une phrase : « Le miroir n'a pas de côté… »⟦/MIROIR⟧ Vous tenez la Phrase Magique.",
+        "jumelle": {
+         "salle": "Grenier",
+         "texte": "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » "
+        }
+       },
+       {
+        "numero": 1,
+        "salle": "Laboratoire (miroir)",
+        "texte": "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+       }
+      ]
+     }
+    ],
+    "variantes": [
+     {
+      "option": "A",
+      "changements": [
+       {
+        "salle": "Rangement de la cave",
+        "type": "Obstacle",
+        "titre": "Coffret",
+        "detail": "Un lourd coffret de fer sur une table, scellé par une serrure compliquée. Vous devez résoudre l'Énigme Verrou #5A pour défausser cette carte et continuer à explorer cette salle.",
+        "solution": "Énigme Verrou #5A avec les pièces de l'énigme : l'investigateur a autant d'actions que son Intellect."
+       },
+       {
+        "salle": "Rangement de la cave (miroir)",
+        "type": "Obstacle",
+        "titre": "Valise",
+        "detail": "Une valise ouverte, trop pleine : tout ce qu'on remet dedans en fait sortir autre chose. Vous devez résoudre l'Énigme Verrou #6A pour défausser cette carte et continuer à explorer cette salle.",
+        "solution": "Énigme Verrou #6A avec les pièces de l'énigme : l'investigateur a autant d'actions que son Intellect."
+       }
+      ]
+     }
+    ],
+    "exploration": [
+     {
+      "salle": "Escalier de la cave",
+      "cartes": []
+     },
+     {
+      "salle": "Entrée de la cave",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Crucifix"
+      ]
+     },
+     {
+      "salle": "Rangement de la cave",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Clé en Laiton"
+      ]
+     },
+     {
+      "salle": "Crypte",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Clé en Argent"
+      ]
+     },
+     {
+      "salle": "Salle d'opération",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Colt 38"
+      ]
+     },
+     {
+      "salle": "Glacière",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Vin Saturnien"
+      ]
+     },
+     {
+      "salle": "Laboratoire",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Whisky"
+      ]
+     },
+     {
+      "salle": "Grenier",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Signe des Anciens"
+      ]
+     },
+     {
+      "salle": "Escalier du grenier",
+      "cartes": [
+       "Rien d'Intéressant"
+      ]
+     },
+     {
+      "salle": "Vestibule",
+      "cartes": [
+       "Extincteur"
+      ]
+     },
+     {
+      "salle": "Escalier de la cave (miroir)",
+      "cartes": [
+       "Rien d'Intéressant"
+      ]
+     },
+     {
+      "salle": "Entrée de la cave (miroir)",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Couteau"
+      ]
+     },
+     {
+      "salle": "Rangement de la cave (miroir)",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Lanterne"
+      ]
+     },
+     {
+      "salle": "Crypte (miroir)",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Robe du Culte"
+      ]
+     },
+     {
+      "salle": "Salle d'opération (miroir)",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Rubis de R'lyeh"
+      ]
+     },
+     {
+      "salle": "Glacière (miroir)",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Sédatif"
+      ]
+     },
+     {
+      "salle": "Laboratoire (miroir)",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Hache"
+      ]
+     },
+     {
+      "salle": "Grenier (miroir)",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Phrase Magique"
+      ]
+     },
+     {
+      "salle": "Escalier du grenier (miroir)",
+      "cartes": [
+       "Rien d'Intéressant",
+       "Preuve Flagrante"
+      ]
+     }
+    ],
+    "verrous_communs": [
+     {
+      "salle": "Crypte",
+      "type": "Obstacle",
+      "titre": "Placard Verrouillé",
+      "detail": "Un placard métallique est scellé dans le mur de la crypte, sa serrure rouillée tendue comme une bouche. Vous devez trouver la Clé en Laiton pour défausser cette carte et continuer à explorer cette salle.",
+      "solution": "Clé en Laiton (à trouver dans « Rangement de la cave »)"
+     },
+     {
+      "salle": "Grenier (miroir)",
+      "type": "Verrou",
+      "titre": "Porte Fermée",
+      "detail": "Les coussins géants s'arrêtent devant une porte épaisse, percée d'une serrure d'argent à la hauteur d'une souris. Cette porte est fermée.",
+      "solution": "Clé en Argent (à trouver dans « Crypte »)"
+     },
+     {
+      "salle": "Laboratoire (miroir)",
+      "type": "Verrou",
+      "titre": "Verrou Magique",
+      "detail": "Une porte sans poignée. Au centre, une phrase manque : on la sent dans la gorge, avant de la savoir. Cette porte est scellée par une formule.",
+      "solution": "Phrase Magique (à trouver dans « Grenier (miroir) »)"
+     }
+    ]
+   },
+   "objectifs": {
+    "objectifs": [
+     {
+      "option": "A",
+      "titre": "Dire la phrase au miroir",
+      "texte_revelation": "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que la Reine n'ait fait tomber toutes les têtes.",
+      "victoire_investigateurs": "Un investigateur est dans le Vestibule avec la carte Phrase Magique et résout l'Énigme Rune #8 (le miroir-échiquier), avant la fin du dernier événement.",
+      "victoire_gardien": "La dernière carte Événement est résolue avant que l'énigme soit résolue, ou 2 investigateurs sont tués ou deviennent fous.",
+      "condition_revelation": "Se révèle quand l'Indice 1 est trouvé (ou à l'Événement IV, si ce n'est pas déjà fait).",
+      "fin_victoire": "Le damier se fendille d'un bord à l'autre. Les deux maisons se détachent comme deux feuilles. De l'autre côté du verre, le Dr Sparrow, la vraie, reprend son souffle, retire son chapeau et dit simplement : « Vous avez mis du temps. »",
+      "fin_defaite": "Le dernier coup de six heures s'éteint. Le verre se referme sur vos visages. Quelqu'un, derrière, applaudit : « Tout le monde a gagné ! »"
+     }
+    ],
+    "fin_cachee": null
+   },
+   "gardien": {
+    "lettres": [
+     {
+      "titre": "La lettre pliée en quatre",
+      "auteur": "Dr Sparrow",
+      "texte": "Je ne reste qu'un quart d'heure. Le miroir de la cave m'a regardée plus longtemps que je ne l'ai regardé. Si je tarde, ne me cherchez pas dans la maison : cherchez-moi dans la glace."
+     },
+     {
+      "titre": "Un carton d'invitation",
+      "auteur": "inconnu",
+      "texte": "Vous êtes invités à un thé qui n'a pas de fin. Venez comme vous êtes. Repartez comme vous serez."
+     }
+    ],
+    "menace_depart": "1 pion Menace, et le Gardien pioche 1 carte Mythe",
+    "menace_par_tour": "2 à 4 (1 par investigateur : le jeu se joue à 2, 3 ou 4)",
+    "cartes_action": [
+     "Présence Maléfique (coût 1) : Piochez 1 carte Mythe et 1 carte Trauma. Si c'était votre première action du tour, vous pouvez arrêter là pour gagner 1 point de menace.",
+     "Commander les Séides (coût 1) : Déplacez un monstre jusqu'à 2 cases. Une seule fois par monstre et par tour.",
+     "Invoquer des Adorateurs (coût 1) : Placez un Cultiste sur une case contenant un Autel. Autel : Entrée de la cave. Seulement avec une figurine de Cultiste encore libre.",
+     "Invocation (coût 3) : Tuez des Cultistes d'une même salle pour y placer un monstre : 1 Cultiste = Zombie, 2 = Chien de Tindalos, 3 = Shoggoth. Seulement si une figurine de ce monstre est encore libre dans la boîte ; sinon, l'invocation est impossible.",
+     "Sombre Rituel (coût 1) : Pour chaque Cultiste en jeu, piochez 1 carte Trauma ou Mythe. Vos Cultistes ne peuvent pas attaquer ce tour-ci. Une fois par tour."
+    ],
+    "reserve": [
+     "Cultiste",
+     "Cultiste",
+     "Chien de Tindalos",
+     "Sorcière"
+    ],
+    "marqueurs": [
+     {
+      "salle": "Entrée de la cave",
+      "marqueur": "Autel"
+     },
+     {
+      "salle": "Escalier de la cave (miroir)",
+      "marqueur": "Porte scellée",
+      "note": "sur la porte côté sud (bas du plan) de la tuile Cave (miroir) : elle ne mène nulle part, on ne peut pas la franchir"
+     },
+     {
+      "salle": "Crypte (miroir)",
+      "marqueur": "Porte scellée",
+      "note": "sur la porte côté est (droite du plan) de la tuile Crypte (miroir) : elle ne mène nulle part, on ne peut pas la franchir"
+     },
+     {
+      "salle": "Vestibule",
+      "marqueur": "Porte scellée",
+      "note": "sur la porte côté est (droite du plan) de la tuile Vestibule : elle ne mène nulle part, on ne peut pas la franchir"
+     },
+     {
+      "salle": "Vestibule",
+      "marqueur": "Porte scellée",
+      "note": "sur la porte côté ouest (gauche du plan) de la tuile Vestibule : elle ne mène nulle part, on ne peut pas la franchir"
+     },
+     {
+      "salle": "Crypte",
+      "marqueur": "Porte scellée",
+      "note": "sur la porte côté ouest (gauche du plan) de la tuile Crypte : elle ne mène nulle part, on ne peut pas la franchir"
+     },
+     {
+      "salle": "Escalier de la cave",
+      "marqueur": "Porte scellée",
+      "note": "sur la porte côté sud (bas du plan) de la tuile Cave : elle ne mène nulle part, on ne peut pas la franchir"
+     }
+    ],
+    "monstres_depart": [
+     {
+      "monstre": "Cultiste",
+      "salle": "Glacière",
+      "note": ""
+     },
+     {
+      "monstre": "Cultiste",
+      "salle": "Salle d'opération",
+      "note": ""
+     },
+     {
+      "monstre": "Zombie",
+      "salle": "Glacière (miroir)",
+      "note": ""
+     },
+     {
+      "monstre": "Zombie",
+      "salle": "Salle d'opération (miroir)",
+      "note": ""
+     },
+     {
+      "monstre": "Sorcière",
+      "salle": "Entrée de la cave (miroir)",
+      "note": ""
+     }
+    ],
+    "mythe": "Deck Mythe de 15 cartes, choisies pour coller aux salles du plan : Des Yeux dans le Noir (coût 1), Plongé dans les Ténèbres (coût 1), Voix Déroutantes (coût 2), Esprit Frappeur (coût 0), Ténèbres Vivantes (coût 1), Obscurité Profonde (coût 1), Une Présence Impie (coût 1), Cerné (coût 1), Qu'y a-t-il à l'intérieur ? (coût 0), Manque de Concentration (coût 0), Savoir Ancien (coût 1), Ça Serpente Devant Vous (coût 1), Vertige (coût 0), Plancher Branlant (coût 0), D'en Dessous (coût 2).",
+    "paquet_mythe": {
+     "icones": [],
+     "cartes": [
+      "Des Yeux dans le Noir (coût 1)",
+      "Plongé dans les Ténèbres (coût 1)",
+      "Voix Déroutantes (coût 2)",
+      "Esprit Frappeur (coût 0)",
+      "Ténèbres Vivantes (coût 1)",
+      "Obscurité Profonde (coût 1)",
+      "Une Présence Impie (coût 1)",
+      "Cerné (coût 1)",
+      "Qu'y a-t-il à l'intérieur ? (coût 0)",
+      "Manque de Concentration (coût 0)",
+      "Savoir Ancien (coût 1)",
+      "Ça Serpente Devant Vous (coût 1)",
+      "Vertige (coût 0)",
+      "Plancher Branlant (coût 0)",
+      "D'en Dessous (coût 2)"
+     ],
+     "texte": "Deck Mythe de 15 cartes."
+    },
+    "trauma": "Cartes Trauma de la boîte : à jouer quand un investigateur subit des dégâts (blessure, bord rouge) ou de l'horreur (démence, bord bleu).",
+    "evenements": [
+     {
+      "tour": 3,
+      "temps": 3,
+      "titre": "Tout le monde a gagné",
+      "texte_a_lire": "Des applaudissements fusent quelque part, sans mains. Une voix de tasse fêlée : « Tout le monde a gagné, et chacun aura un prix ! »",
+      "effet": "Si l'Indice 4 n'a pas été trouvé, chaque investigateur prend 1 point d'horreur. Sinon, placez 1 Cultiste (figurine de la réserve) dans la salle « Entrée de la cave »."
+     },
+     {
+      "tour": 6,
+      "temps": 3,
+      "titre": "Il est toujours six heures",
+      "texte_a_lire": "Toutes les horloges de la maison sonnent six coups, en même temps, dans les deux sens. Les tasses se remplissent toutes seules.",
+      "effet": "Si l'Indice 3 n'a pas été trouvé, chaque investigateur prend 1 point d'horreur. Sinon, le Gardien gagne 1 pion Menace."
+     },
+     {
+      "tour": 9,
+      "temps": 3,
+      "titre": "Le sourire sans le chat",
+      "texte_a_lire": "Un sourire flotte dans l'air, très large, très blanc, puis s'efface en laissant derrière lui une griffe de froid.",
+      "effet": "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Laboratoire (miroir) »."
+     },
+     {
+      "tour": 12,
+      "temps": 3,
+      "titre": "Le miroir se fissure",
+      "texte_a_lire": "Un craquement parcourt la maison, d'un verre à l'autre. Les reflets cessent d'imiter : ils décident.",
+      "effet": "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+     },
+     {
+      "tour": 15,
+      "temps": 3,
+      "titre": "Le damier se resserre",
+      "texte_a_lire": "Les cases du sol se mettent à glisser les unes vers les autres. Les deux maisons s'approchent du Vestibule, par petits pas de cheval.",
+      "effet": "Le Gardien gagne 1 pion Menace. Chaque investigateur qui n'est pas dans le Vestibule fait un test de Volonté ; en cas d'échec, il bascule dans la même pièce de l'autre maison."
+     },
+     {
+      "tour": 18,
+      "temps": 3,
+      "titre": "Le gardien du miroir",
+      "texte_a_lire": "Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! »",
+      "effet": "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     },
+     {
+      "tour": 21,
+      "temps": 3,
+      "titre": "Qu'on lui coupe la tête !",
+      "texte_a_lire": "Le dernier coup de six heures résonne. Le damier se referme, case après case, et le verre cesse de vous reconnaître.",
+      "effet": "Dernier événement : si l'Objectif n'a pas été accompli, le Gardien gagne. Sinon, les investigateurs ont gagné."
+     }
+    ],
+    "conseils": [
+     "RÈGLE DE LA BASCULE : à la fin du tour de chaque investigateur (sauf dans le Vestibule), fais-lui faire un test de Volonté. S'il le rate, il passe dans la même pièce de l'autre maison. Chaque bascule déjà subie lui donne +1 pour résister (3 au maximum). Le plus simple : l'appli compte pour toi.",
+     "RÈGLE DU REFLET : quand un investigateur bascule, laisse un pion Reflet dans la pièce qu'il quitte. Pour 1 pion Menace, tu peux faire attaquer un monstre de cette pièce contre le pion : c'est le vrai investigateur qui subit l'attaque. Le pion disparaît au début du tour suivant de cet investigateur.",
+     "PASSAGE GARANTI : si personne ne bascule, on peut quand même passer d'une maison à l'autre à pied : Escalier du grenier ↔ Vestibule ↔ Escalier du grenier (miroir). Le Vestibule n'a jamais de bascule.",
+     "TEXTE MIROIR : les textes marqués « miroir » s'affichent à l'envers dans l'appli. Le joueur appuie sur « retourner » pour les lire. Ne les lis pas à voix haute avant qu'il l'ait fait.",
+     "Chaque Indice a DEUX moitiés : la moitié normale dans la salle de la maison normale, la moitié reflet dans la salle jumelle. Une moitié seule fait avancer, il faut les deux pour agir. Ton tableau t'indique les deux.",
+     "Énigmes : le Coffret (Énigme Verrou #5A) dans « Rangement de la cave » et la Valise (Énigme Verrou #6A) dans « Rangement de la cave (miroir) » se jouent avec les cartes. Le Miroir-Échiquier (Énigme Rune #8, taille 3×2) se lance sur téléphone dans le Vestibule quand un investigateur y dit la Phrase. Une énigme jouée côté reflet a ses commandes inversées.",
+     "Les Cultistes sont dans la maison normale : ils arrivent par la carte Action « Invoquer des Adorateurs » sur l'Autel de « Entrée de la cave » et par l'Événement I. Les Zombies et la Sorcière (la Duchesse, dans « Entrée de la cave (miroir) ») sont dans le reflet.",
+     "Ne dépense pas toute ta menace dans les premiers tours : les investigateurs se séparent vite, une moitié de chaque côté. Garde au moins un monstre actif dans chaque maison.",
+     "La porte d'entrée du Vestibule (côté sud) est fermée pour tout le scénario. Il n'y a pas d'autre sortie que de gagner."
+    ]
+   },
+   "relecture": {
+    "note_globale": "Vérification automatique à relancer dans l'Atelier.",
+    "problemes": []
+   }
+  },
+  "typeObjectif": "objet",
+  "ossature": {
+   "N": 4,
+   "depart": "Escalier de la cave",
+   "finale": "Laboratoire (miroir)",
+   "indices": [
+    {
+     "numero": 4,
+     "salle": "Rangement de la cave",
+     "suivante": "Crypte",
+     "objet": "Clé en Laiton",
+     "verrou": null,
+     "typeVerrou": null
+    },
+    {
+     "numero": 3,
+     "salle": "Crypte",
+     "suivante": "Grenier (miroir)",
+     "objet": "Clé en Argent",
+     "verrou": "Placard Verrouillé",
+     "typeVerrou": "Obstacle"
+    },
+    {
+     "numero": 2,
+     "salle": "Grenier (miroir)",
+     "suivante": "Laboratoire (miroir)",
+     "objet": "Phrase Magique",
+     "verrou": "Porte Fermée",
+     "typeVerrou": "Verrou"
+    },
+    {
+     "numero": 1,
+     "salle": "Laboratoire (miroir)",
+     "suivante": null,
+     "objet": null,
+     "verrou": "Verrou Magique",
+     "typeVerrou": "Verrou"
+    }
+   ],
+   "leurres": [
+    {
+     "salle": "Entrée de la cave",
+     "pour": 4,
+     "objet": "Crucifix",
+     "verrou": null,
+     "typeVerrou": null
+    },
+    {
+     "salle": "Salle d'opération (miroir)",
+     "pour": 3,
+     "objet": "Rubis de R'lyeh",
+     "verrou": null,
+     "typeVerrou": null
+    },
+    {
+     "salle": "Glacière (miroir)",
+     "pour": 2,
+     "objet": "Sédatif",
+     "verrou": null,
+     "typeVerrou": null
+    },
+    {
+     "salle": "Escalier du grenier (miroir)",
+     "pour": 1,
+     "objet": "Preuve Flagrante",
+     "verrou": null,
+     "typeVerrou": null
+    }
+   ],
+   "bonus": [],
+   "scellees": [],
+   "enigmes": [
+    {
+     "code": "5A",
+     "type": "Verrou",
+     "salle": "Rangement de la cave",
+     "genre": "Obstacle",
+     "titre": "Coffret"
+    },
+    {
+     "code": "6A",
+     "type": "Verrou",
+     "salle": "Rangement de la cave (miroir)",
+     "genre": "Obstacle",
+     "titre": "Valise"
+    }
+   ],
+   "verrous": [
+    {
+     "salle": "Crypte",
+     "nom": "Placard Verrouillé",
+     "type": "Obstacle",
+     "ouvrePar": "Clé en Laiton",
+     "salleCle": "Rangement de la cave"
+    },
+    {
+     "salle": "Grenier (miroir)",
+     "nom": "Porte Fermée",
+     "type": "Verrou",
+     "ouvrePar": "Clé en Argent",
+     "salleCle": "Crypte"
+    },
+    {
+     "salle": "Laboratoire (miroir)",
+     "nom": "Verrou Magique",
+     "type": "Verrou",
+     "ouvrePar": "Phrase Magique",
+     "salleCle": "Grenier (miroir)"
+    }
+   ],
+   "monstres": [
+    {
+     "monstre": "Cultiste",
+     "salle": "Glacière"
+    },
+    {
+     "monstre": "Cultiste",
+     "salle": "Salle d'opération"
+    },
+    {
+     "monstre": "Zombie",
+     "salle": "Glacière (miroir)"
+    },
+    {
+     "monstre": "Zombie",
+     "salle": "Salle d'opération (miroir)"
+    },
+    {
+     "monstre": "Sorcière",
+     "salle": "Entrée de la cave (miroir)"
+    }
+   ],
+   "reserve": [
+    "Cultiste",
+    "Cultiste",
+    "Chien de Tindalos",
+    "Sorcière"
+   ],
+   "marqueurs": [
+    {
+     "salle": "Entrée de la cave",
+     "marqueur": "Autel"
+    },
+    {
+     "salle": "Escalier de la cave (miroir)",
+     "marqueur": "Porte scellée",
+     "note": "sur la porte côté sud (bas du plan) de la tuile Cave (miroir) : elle ne mène nulle part, on ne peut pas la franchir"
+    },
+    {
+     "salle": "Crypte (miroir)",
+     "marqueur": "Porte scellée",
+     "note": "sur la porte côté est (droite du plan) de la tuile Crypte (miroir) : elle ne mène nulle part, on ne peut pas la franchir"
+    },
+    {
+     "salle": "Vestibule",
+     "marqueur": "Porte scellée",
+     "note": "sur la porte côté est (droite du plan) de la tuile Vestibule : elle ne mène nulle part, on ne peut pas la franchir"
+    },
+    {
+     "salle": "Vestibule",
+     "marqueur": "Porte scellée",
+     "note": "sur la porte côté ouest (gauche du plan) de la tuile Vestibule : elle ne mène nulle part, on ne peut pas la franchir"
+    },
+    {
+     "salle": "Crypte",
+     "marqueur": "Porte scellée",
+     "note": "sur la porte côté ouest (gauche du plan) de la tuile Crypte : elle ne mène nulle part, on ne peut pas la franchir"
+    },
+    {
+     "salle": "Escalier de la cave",
+     "marqueur": "Porte scellée",
+     "note": "sur la porte côté sud (bas du plan) de la tuile Cave : elle ne mène nulle part, on ne peut pas la franchir"
+    }
+   ],
+   "objectif": {
+    "gardes": "Cultiste",
+    "joueurs": 2,
+    "type": "objet",
+    "salle": "Vestibule",
+    "depart": "Escalier de la cave",
+    "monstre": "",
+    "nomMonstre": "",
+    "revelation": "Se révèle quand l'Indice 1 est trouvé (ou à l'Événement IV, si ce n'est pas déjà fait).",
+    "preuve": "la Phrase Magique"
+   },
+   "exploration": [
+    {
+     "salle": "Escalier de la cave",
+     "cartes": []
+    },
+    {
+     "salle": "Entrée de la cave",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Crucifix"
+     ]
+    },
+    {
+     "salle": "Rangement de la cave",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Clé en Laiton"
+     ]
+    },
+    {
+     "salle": "Crypte",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Clé en Argent"
+     ]
+    },
+    {
+     "salle": "Salle d'opération",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Colt 38"
+     ]
+    },
+    {
+     "salle": "Glacière",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Vin Saturnien"
+     ]
+    },
+    {
+     "salle": "Laboratoire",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Whisky"
+     ]
+    },
+    {
+     "salle": "Grenier",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Signe des Anciens"
+     ]
+    },
+    {
+     "salle": "Escalier du grenier",
+     "cartes": [
+      "Rien d'Intéressant"
+     ]
+    },
+    {
+     "salle": "Vestibule",
+     "cartes": [
+      "Extincteur"
+     ]
+    },
+    {
+     "salle": "Escalier de la cave (miroir)",
+     "cartes": [
+      "Rien d'Intéressant"
+     ]
+    },
+    {
+     "salle": "Entrée de la cave (miroir)",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Couteau"
+     ]
+    },
+    {
+     "salle": "Rangement de la cave (miroir)",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Lanterne"
+     ]
+    },
+    {
+     "salle": "Crypte (miroir)",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Robe du Culte"
+     ]
+    },
+    {
+     "salle": "Salle d'opération (miroir)",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Rubis de R'lyeh"
+     ]
+    },
+    {
+     "salle": "Glacière (miroir)",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Sédatif"
+     ]
+    },
+    {
+     "salle": "Laboratoire (miroir)",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Hache"
+     ]
+    },
+    {
+     "salle": "Grenier (miroir)",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Phrase Magique"
+     ]
+    },
+    {
+     "salle": "Escalier du grenier (miroir)",
+     "cartes": [
+      "Rien d'Intéressant",
+      "Preuve Flagrante"
+     ]
+    }
+   ],
+   "evenements": [
+    {
+     "tour": 3,
+     "temps": 3,
+     "effet": "Si l'Indice 4 n'a pas été trouvé, chaque investigateur prend 1 point d'horreur. Sinon, placez 1 Cultiste (figurine de la réserve) dans la salle « Entrée de la cave »."
+    },
+    {
+     "tour": 6,
+     "temps": 3,
+     "effet": "Si l'Indice 3 n'a pas été trouvé, chaque investigateur prend 1 point d'horreur. Sinon, le Gardien gagne 1 pion Menace."
+    },
+    {
+     "tour": 9,
+     "temps": 3,
+     "effet": "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Laboratoire (miroir) »."
+    },
+    {
+     "tour": 12,
+     "temps": 3,
+     "effet": "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+    },
+    {
+     "tour": 15,
+     "temps": 3,
+     "effet": "Le Gardien gagne 1 pion Menace. Chaque investigateur qui n'est pas dans le Vestibule fait un test de Volonté ; en cas d'échec, il bascule dans la même pièce de l'autre maison."
+    },
+    {
+     "tour": 18,
+     "temps": 3,
+     "effet": "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+    },
+    {
+     "tour": 21,
+     "temps": 3,
+     "effet": "Dernier événement : si l'Objectif n'a pas été accompli, le Gardien gagne. Sinon, les investigateurs ont gagné."
+    }
+   ],
+   "menace": {
+    "depart": 1,
+    "mythe": 1,
+    "parTour": "2 à 4 (1 par investigateur)"
+   },
+   "enigmesTel": [],
+   "__tel": 1,
+   "bascule": {
+    "resiste": 1,
+    "max": 3
+   },
+   "secrets": {
+    "h": 0,
+    "m": 0,
+    "code": "",
+    "hIndice": 0,
+    "codeIndice": 0
+   }
+  },
+  "relu2": true,
+  "id": "mxmiroir2",
+  "cree": "2026-12-07T18:00:00.000Z",
+  "finGen": "2026-12-07T18:00:00.000Z",
+  "choisi": true,
+  "combinaisons": {
+   "AAA": {
+    "av": [],
+    "ar": []
+   },
+   "AAB": {
+    "av": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet ment : il envoie les investigateurs au mauvais miroir. Le gardien du miroir : la Reine de Cœur."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       1,
+       "role"
+      ],
+      "Dans la Crypte du reflet, miroir-cercueil. Il ne combat jamais, il parle. Il ment sur l'endroit où dire la phrase."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       1,
+       "jumelle",
+       "texte"
+      ],
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. »⟦/MIROIR⟧"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       2,
+       "jumelle",
+       "texte"
+      ],
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. »"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "variantes",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+     ]
+    ],
+    "ar": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet dit vrai. Le gardien du miroir : la Reine de Cœur."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       1,
+       "role"
+      ],
+      "Dans la Crypte du reflet, miroir-cercueil. Il ne combat jamais, il parle. Il dit vrai."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       1,
+       "jumelle",
+       "texte"
+      ],
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. »⟦/MIROIR⟧"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       2,
+       "jumelle",
+       "texte"
+      ],
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » "
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "variantes",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+     ]
+    ]
+   },
+   "ABA": {
+    "av": [
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Grenier (miroir) »."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Grenier (miroir) »."
+     ]
+    ],
+    "ar": [
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Laboratoire (miroir) »."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Laboratoire (miroir) »."
+     ]
+    ]
+   },
+   "ABB": {
+    "av": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet ment : il envoie les investigateurs au mauvais miroir. Le gardien du miroir : la Reine de Cœur."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       1,
+       "role"
+      ],
+      "Dans la Crypte du reflet, miroir-cercueil. Il ne combat jamais, il parle. Il ment sur l'endroit où dire la phrase."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       1,
+       "jumelle",
+       "texte"
+      ],
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. »⟦/MIROIR⟧"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       2,
+       "jumelle",
+       "texte"
+      ],
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. »"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "variantes",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Grenier (miroir) »."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Grenier (miroir) »."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+     ]
+    ],
+    "ar": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet dit vrai. Le gardien du miroir : la Reine de Cœur."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       1,
+       "role"
+      ],
+      "Dans la Crypte du reflet, miroir-cercueil. Il ne combat jamais, il parle. Il dit vrai."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       1,
+       "jumelle",
+       "texte"
+      ],
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. »⟦/MIROIR⟧"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       2,
+       "jumelle",
+       "texte"
+      ],
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » "
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "variantes",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Laboratoire (miroir) »."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Laboratoire (miroir) »."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+     ]
+    ]
+   },
+   "BAA": {
+    "av": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet dit vrai. Le gardien du miroir : le Chapelier fou."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "Le chapelier fou"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Maniaque)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule. Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que le Chapelier n'ait servi la dernière tasse."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Maniaque"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Maniaque (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Maniaque"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Maniaque (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ],
+    "ar": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet dit vrai. Le gardien du miroir : la Reine de Cœur."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "La reine de cœur"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Sorcière)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que la Reine n'ait fait tomber toutes les têtes."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! »"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ]
+   },
+   "BAB": {
+    "av": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet ment : il envoie les investigateurs au mauvais miroir. Le gardien du miroir : le Chapelier fou."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       1,
+       "role"
+      ],
+      "Dans la Crypte du reflet, miroir-cercueil. Il ne combat jamais, il parle. Il ment sur l'endroit où dire la phrase."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "Le chapelier fou"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Maniaque)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       1,
+       "jumelle",
+       "texte"
+      ],
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. »⟦/MIROIR⟧"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       2,
+       "jumelle",
+       "texte"
+      ],
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. »"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule. Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "variantes",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que le Chapelier n'ait servi la dernière tasse."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Maniaque"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Maniaque (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Maniaque"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Maniaque (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ],
+    "ar": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet dit vrai. Le gardien du miroir : la Reine de Cœur."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       1,
+       "role"
+      ],
+      "Dans la Crypte du reflet, miroir-cercueil. Il ne combat jamais, il parle. Il dit vrai."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "La reine de cœur"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Sorcière)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       1,
+       "jumelle",
+       "texte"
+      ],
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. »⟦/MIROIR⟧"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       2,
+       "jumelle",
+       "texte"
+      ],
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » "
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "variantes",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que la Reine n'ait fait tomber toutes les têtes."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! »"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ]
+   },
+   "BBA": {
+    "av": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet dit vrai. Le gardien du miroir : le Chapelier fou."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "Le chapelier fou"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Maniaque)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule. Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que le Chapelier n'ait servi la dernière tasse."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Maniaque"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Grenier (miroir) »."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Maniaque (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Maniaque"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Grenier (miroir) »."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Maniaque (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ],
+    "ar": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet dit vrai. Le gardien du miroir : la Reine de Cœur."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "La reine de cœur"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Sorcière)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que la Reine n'ait fait tomber toutes les têtes."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Laboratoire (miroir) »."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! »"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Laboratoire (miroir) »."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ]
+   },
+   "BBB": {
+    "av": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet ment : il envoie les investigateurs au mauvais miroir. Le gardien du miroir : le Chapelier fou."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       1,
+       "role"
+      ],
+      "Dans la Crypte du reflet, miroir-cercueil. Il ne combat jamais, il parle. Il ment sur l'endroit où dire la phrase."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "Le chapelier fou"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Maniaque)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       1,
+       "jumelle",
+       "texte"
+      ],
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. »⟦/MIROIR⟧"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       2,
+       "jumelle",
+       "texte"
+      ],
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. »"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule. Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "variantes",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que le Chapelier n'ait servi la dernière tasse."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Maniaque"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Grenier (miroir) »."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Maniaque (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Maniaque"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Grenier (miroir) »."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Maniaque (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ],
+    "ar": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet dit vrai. Le gardien du miroir : la Reine de Cœur."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       1,
+       "role"
+      ],
+      "Dans la Crypte du reflet, miroir-cercueil. Il ne combat jamais, il parle. Il dit vrai."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "La reine de cœur"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Sorcière)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       1,
+       "jumelle",
+       "texte"
+      ],
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. »⟦/MIROIR⟧"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       2,
+       "jumelle",
+       "texte"
+      ],
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » "
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "variantes",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que la Reine n'ait fait tomber toutes les têtes."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Laboratoire (miroir) »."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! »"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Laboratoire (miroir) »."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ]
+   },
+   "CAA": {
+    "av": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet dit vrai. Le gardien du miroir : le Jabberwock."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "Le jabberwock"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Chthonien)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne. Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "C"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que le Jabberwock n'ait fini de sortir du damier."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Chthonien"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Chthonien (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Chthonien"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Chthonien (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ],
+    "ar": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet dit vrai. Le gardien du miroir : la Reine de Cœur."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "La reine de cœur"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Sorcière)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que la Reine n'ait fait tomber toutes les têtes."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! »"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ]
+   },
+   "CAB": {
+    "av": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet ment : il envoie les investigateurs au mauvais miroir. Le gardien du miroir : le Jabberwock."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       1,
+       "role"
+      ],
+      "Dans la Crypte du reflet, miroir-cercueil. Il ne combat jamais, il parle. Il ment sur l'endroit où dire la phrase."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "Le jabberwock"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Chthonien)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       1,
+       "jumelle",
+       "texte"
+      ],
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. »⟦/MIROIR⟧"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       2,
+       "jumelle",
+       "texte"
+      ],
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. »"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne. Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "variantes",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "C"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que le Jabberwock n'ait fini de sortir du damier."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Chthonien"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Chthonien (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Chthonien"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Chthonien (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ],
+    "ar": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet dit vrai. Le gardien du miroir : la Reine de Cœur."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       1,
+       "role"
+      ],
+      "Dans la Crypte du reflet, miroir-cercueil. Il ne combat jamais, il parle. Il dit vrai."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "La reine de cœur"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Sorcière)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       1,
+       "jumelle",
+       "texte"
+      ],
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. »⟦/MIROIR⟧"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       2,
+       "jumelle",
+       "texte"
+      ],
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » "
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "variantes",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que la Reine n'ait fait tomber toutes les têtes."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! »"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ]
+   },
+   "CBA": {
+    "av": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet dit vrai. Le gardien du miroir : le Jabberwock."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "Le jabberwock"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Chthonien)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne. Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "C"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que le Jabberwock n'ait fini de sortir du damier."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Chthonien"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Grenier (miroir) »."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Chthonien (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Chthonien"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Grenier (miroir) »."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Chthonien (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ],
+    "ar": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet dit vrai. Le gardien du miroir : la Reine de Cœur."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "La reine de cœur"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Sorcière)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que la Reine n'ait fait tomber toutes les têtes."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Laboratoire (miroir) »."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! »"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Laboratoire (miroir) »."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ]
+   },
+   "CBB": {
+    "av": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet ment : il envoie les investigateurs au mauvais miroir. Le gardien du miroir : le Jabberwock."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       1,
+       "role"
+      ],
+      "Dans la Crypte du reflet, miroir-cercueil. Il ne combat jamais, il parle. Il ment sur l'endroit où dire la phrase."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "Le jabberwock"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Chthonien)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       1,
+       "jumelle",
+       "texte"
+      ],
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. »⟦/MIROIR⟧"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       2,
+       "jumelle",
+       "texte"
+      ],
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. »"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne. Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "variantes",
+       0,
+       "option"
+      ],
+      "B"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "C"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que le Jabberwock n'ait fini de sortir du damier."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Chthonien"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Grenier (miroir) »."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Chthonien (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Chthonien"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Grenier (miroir) »."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Chthonien (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ],
+    "ar": [
+     [
+      [
+       "steps",
+       "concept",
+       "verite"
+      ],
+      "Le Dr Sparrow a franchi le miroir de la cave. Il y a deux maisons jumelles, séparées par un échiquier : la vraie demeure et sa maison-reflet. Ce qui s'est détaché d'elle de l'autre côté, c'est son reflet : il parle, il se trompe, quelquefois il ment. La vraie Sparrow est restée derrière le verre, et ne sortira que si quelqu'un dit la Phrase Magique en entier face à l'échiquier du Vestibule. Le reflet dit vrai. Le gardien du miroir : la Reine de Cœur."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       1,
+       "role"
+      ],
+      "Dans la Crypte du reflet, miroir-cercueil. Il ne combat jamais, il parle. Il dit vrai."
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "nom"
+      ],
+      "La reine de cœur"
+     ],
+     [
+      [
+       "steps",
+       "concept",
+       "personnages",
+       2,
+       "role"
+      ],
+      "Le gardien du miroir ; apparaît dans le Vestibule à l'Événement IV (figurine : Sorcière)."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       1,
+       "jumelle",
+       "texte"
+      ],
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. »⟦/MIROIR⟧"
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       2,
+       "jumelle",
+       "texte"
+      ],
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » "
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "pistes",
+       0,
+       "indices",
+       3,
+       "texte"
+      ],
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+     ],
+     [
+      [
+       "steps",
+       "cartes",
+       "variantes",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "option"
+      ],
+      "A"
+     ],
+     [
+      [
+       "steps",
+       "objectifs",
+       "objectifs",
+       0,
+       "texte_revelation"
+      ],
+      "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que la Reine n'ait fait tomber toutes les têtes."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Laboratoire (miroir) »."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "texte_a_lire"
+      ],
+      "Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! »"
+     ],
+     [
+      [
+       "steps",
+       "gardien",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ],
+     [
+      [
+       "ossature",
+       "reserve",
+       3
+      ],
+      "Sorcière"
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       2,
+       "effet"
+      ],
+      "Placez le Chien de Tindalos (figurine de la réserve) dans la salle choisie pour la question de préparation n°2 : « Laboratoire (miroir) »."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       3,
+       "effet"
+      ],
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+     ],
+     [
+      [
+       "ossature",
+       "evenements",
+       5,
+       "effet"
+      ],
+      "Placez 1 Sorcière (figurine de la réserve) dans la salle « Vestibule »."
+     ]
+    ]
+   }
+  }
+ }
+]
