@@ -1,6 +1,6 @@
 {
-  "version": "3.94.0",
+  "version": "3.95.0",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Nouveau scenario « De l'autre cote du miroir (V2) » (deux maisons, bascule, texte miroir). Toutes les videos d'ouverture sont lues depuis internet : l'appli est plus legere.",
-  "code": 238
+  "notes": "Texte miroir ecrit a l'envers lettre par lettre : le joueur le touche pour le lire a l'endroit (scenario « De l'autre cote du miroir (V2) »).",
+  "code": 239
 }
