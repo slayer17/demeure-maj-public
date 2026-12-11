@@ -102,7 +102,8 @@
       "nom": "Entrée de la cave",
       "tuile": "Cave",
       "role": "Carrefour de la cave ; le miroir fêlé",
-      "ambiance": "Au fond de la cave, un grand miroir ovale, fêlé en étoile. Votre reflet est le seul à ne pas avoir peur."
+      "ambiance": "Au fond de la cave, un grand miroir ovale, fêlé en étoile. Votre reflet est le seul à ne pas avoir peur.",
+      "miroir": true
      },
      {
       "nom": "Rangement de la cave",
@@ -114,13 +115,15 @@
       "nom": "Crypte",
       "tuile": "Crypte",
       "role": "Indice 3 (moitié normale)",
-      "ambiance": "Des cercueils muets, alignés comme des lits dans un dortoir. L'un d'eux est ouvert, et vide."
+      "ambiance": "Des cercueils muets, alignés comme des lits dans un dortoir. L'un d'eux est ouvert, et vide. Le couvercle d'un cercueil, poli comme une glace, vous renvoie votre visage.",
+      "miroir": true
      },
      {
       "nom": "Salle d'opération",
       "tuile": "Laboratoire",
       "role": "Carrefour du laboratoire",
-      "ambiance": "Une table d'opération sous une lampe qui ne s'éteint jamais. Des instruments rangés au millimètre, du plus petit au plus grand."
+      "ambiance": "Une table d'opération sous une lampe qui ne s'éteint jamais. Des instruments rangés au millimètre, du plus petit au plus grand. Au-dessus de la table, un grand miroir de chirurgien, ovale, penche vers vous.",
+      "miroir": true
      },
      {
       "nom": "Glacière",
@@ -138,7 +141,8 @@
       "nom": "Grenier",
       "tuile": "Grenier",
       "role": "Indice 2 (moitié normale)",
-      "ambiance": "Des malles, des chapeaux, un lapin en peluche cousu de bas en haut. Une odeur de poussière et de menthe."
+      "ambiance": "Des malles, des chapeaux, un lapin en peluche cousu de bas en haut. Une odeur de poussière et de menthe. Dans un coin, une vieille psyché sous un drap à moitié tiré.",
+      "miroir": true
      },
      {
       "nom": "Escalier du grenier",
@@ -162,7 +166,8 @@
       "nom": "Entrée de la cave (miroir)",
       "tuile": "Cave (miroir)",
       "role": "Carrefour du reflet ; la porte minuscule",
-      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Le miroir est devenu une mare noire. Dans le mur, une porte pas plus haute qu'un chat attend qu'on la rapetisse."
+      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Le miroir est devenu une mare noire. Dans le mur, une porte pas plus haute qu'un chat attend qu'on la rapetisse.",
+      "miroir": true
      },
      {
       "nom": "Rangement de la cave (miroir)",
@@ -174,13 +179,15 @@
       "nom": "Crypte (miroir)",
       "tuile": "Crypte (miroir)",
       "role": "Le reflet de Sparrow",
-      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Deux grands miroirs en forme de cercueil se font face. Dans l'un d'eux, une femme qui vous ressemble fait semblant de ne pas vous voir."
+      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Deux grands miroirs en forme de cercueil se font face. Dans l'un d'eux, une femme qui vous ressemble fait semblant de ne pas vous voir. Le couvercle d'un cercueil, poli comme une glace, vous renvoie votre visage.",
+      "miroir": true
      },
      {
       "nom": "Salle d'opération (miroir)",
       "tuile": "Laboratoire (miroir)",
       "role": "La cour de la Reine",
-      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Un damier de marbre, des soldats-cartes plantés au garde-à-vous. Quelque part, quelqu'un crie qu'on lui coupe la tête, sans conviction."
+      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Un damier de marbre, des soldats-cartes plantés au garde-à-vous. Quelque part, quelqu'un crie qu'on lui coupe la tête, sans conviction. Au-dessus de la table, un grand miroir de chirurgien, ovale, penche vers vous.",
+      "miroir": true
      },
      {
       "nom": "Glacière (miroir)",
@@ -198,7 +205,8 @@
       "nom": "Grenier (miroir)",
       "tuile": "Grenier (miroir)",
       "role": "Indice 2 (moitié reflet) : le terrier du Lapin blanc",
-      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Des coussins géants, des portes à toutes les hauteurs. Au loin, un petit pas pressé qui n'arrive jamais."
+      "ambiance": "Ici tout est à l'envers : la droite est à gauche. Des coussins géants, des portes à toutes les hauteurs. Au loin, un petit pas pressé qui n'arrive jamais. Dans un coin, une vieille psyché sous un drap à moitié tiré.",
+      "miroir": true
      },
      {
       "nom": "Escalier du grenier (miroir)",
@@ -728,7 +736,7 @@
       "temps": 3,
       "titre": "Le miroir se fissure",
       "texte_a_lire": "Un craquement parcourt la maison, d'un verre à l'autre. Les reflets cessent d'imiter : ils décident.",
-      "effet": "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+      "effet": "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte)."
      },
      {
       "tour": 15,
@@ -757,11 +765,14 @@
      "RÈGLE DU REFLET : quand un investigateur bascule, laisse un pion Reflet dans la pièce qu'il quitte. Pour 1 pion Menace, tu peux faire attaquer un monstre de cette pièce contre le pion : c'est le vrai investigateur qui subit l'attaque. Le pion disparaît au début du tour suivant de cet investigateur.",
      "PASSAGE GARANTI : si personne ne bascule, on peut quand même passer d'une maison à l'autre à pied : Escalier du grenier ↔ Vestibule ↔ Escalier du grenier (miroir). Le Vestibule n'a jamais de bascule.",
      "TEXTE MIROIR : les textes marqués « miroir » s'affichent écrits à l'envers, lettre par lettre, sur le téléphone du joueur. Il touche le passage pour le lire à l'endroit. Ne le lis pas à voix haute avant qu'il l'ait fait.",
-     "Chaque Indice a DEUX moitiés : la moitié normale dans la salle de la maison normale, la moitié reflet dans la salle jumelle. Une moitié seule fait avancer, il faut les deux pour agir. Ton tableau t'indique les deux.",
+     "Les Indices 4, 3 et 2 ont DEUX moitiés (l'Indice 1 n'en a qu'une) : la moitié normale dans la salle de la maison normale, la moitié reflet dans la salle jumelle. Une moitié seule fait avancer, il faut les deux pour agir. Ton tableau t'indique les deux.",
      "Énigmes : le Coffret (Énigme Verrou #5A) dans « Rangement de la cave » et la Valise (Énigme Verrou #6A) dans « Rangement de la cave (miroir) » se jouent avec les cartes. Le Miroir-Échiquier (Énigme Rune #8, taille 3×2) se lance sur téléphone dans le Vestibule quand un investigateur y dit la Phrase. Une énigme jouée côté reflet a ses commandes inversées.",
      "Les Cultistes sont dans la maison normale : ils arrivent par la carte Action « Invoquer des Adorateurs » sur l'Autel de « Entrée de la cave » et par l'Événement I. Les Zombies et la Sorcière (la Duchesse, dans « Entrée de la cave (miroir) ») sont dans le reflet.",
      "Ne dépense pas toute ta menace dans les premiers tours : les investigateurs se séparent vite, une moitié de chaque côté. Garde au moins un monstre actif dans chaque maison.",
-     "La porte d'entrée du Vestibule (côté sud) est fermée pour tout le scénario. Il n'y a pas d'autre sortie que de gagner."
+     "La porte d'entrée du Vestibule (côté sud) est fermée pour tout le scénario. Il n'y a pas d'autre sortie que de gagner.",
+     "RÈGLE « REPASSER LE VERRE » : un investigateur qui est dans la maison-reflet peut dépenser 1 action pour revenir dans la même salle de la vraie maison, à condition qu'il y ait un miroir dans la salle. Salles à miroir (dans les deux maisons) : Entrée de la cave, Crypte, Salle d'opération, Grenier. Pose un jeton sur chacune. Il n'y a aucun miroir au Laboratoire, au Rangement, à la Glacière, ni aux Escaliers : celui qui y est doit marcher jusqu'à un miroir. Cette règle ne sert que pour revenir : pour aller côté reflet, il faut basculer ou passer par le Vestibule.",
+     "LE TEMPS QUI ACCÉLÈRE : à la fin de chaque tour, si au moins 2 investigateurs sont dans la maison-reflet, pose 2 pions Temps au lieu d'1. L'appli compte pour toi.",
+     "LE REFLET QUI TRAHIT : à l'Événement IV, chaque investigateur encore dans la maison-reflet voit son Reflet se retourner contre lui (1 Cultiste dans sa salle). Annonce-le avant, dans l'histoire : « les reflets cessent d'imiter »."
     ]
    },
    "relecture": {
@@ -1102,7 +1113,7 @@
     {
      "tour": 12,
      "temps": 3,
-     "effet": "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+     "effet": "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte)."
     },
     {
      "tour": 15,
@@ -1137,6 +1148,27 @@
     "code": "",
     "hIndice": 0,
     "codeIndice": 0
+   },
+   "miroirs": [
+    "Entrée de la cave",
+    "Crypte",
+    "Salle d'opération",
+    "Grenier",
+    "Entrée de la cave (miroir)",
+    "Crypte (miroir)",
+    "Salle d'opération (miroir)",
+    "Grenier (miroir)"
+   ],
+   "repasser": {
+    "cout": "1 action",
+    "sens": "maison-reflet vers vraie maison",
+    "condition": "un miroir dans la salle",
+    "bascule_subie": "non"
+   },
+   "temps_accelere": {
+    "seuil": 2,
+    "pions_en_plus": 1,
+    "condition": "au moins 2 investigateurs dans la maison-reflet en fin de tour"
    }
   },
   "relu2": true,
@@ -1225,7 +1257,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte). Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
      ],
      [
       [
@@ -1234,7 +1266,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte). Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
      ]
     ],
     "ar": [
@@ -1312,7 +1344,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte)."
      ],
      [
       [
@@ -1321,7 +1353,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte)."
      ]
     ]
    },
@@ -1485,7 +1517,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte). Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
      ],
      [
       [
@@ -1503,7 +1535,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte). Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
      ]
     ],
     "ar": [
@@ -1601,7 +1633,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte)."
      ],
      [
       [
@@ -1619,7 +1651,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte)."
      ]
     ]
    },
@@ -1966,7 +1998,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte). Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
      ],
      [
       [
@@ -2003,7 +2035,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte). Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
      ],
      [
       [
@@ -2139,7 +2171,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte)."
      ],
      [
       [
@@ -2176,7 +2208,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte)."
      ],
      [
       [
@@ -2610,7 +2642,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte). Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
      ],
      [
       [
@@ -2656,7 +2688,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte). Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
      ],
      [
       [
@@ -2812,7 +2844,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte)."
      ],
      [
       [
@@ -2858,7 +2890,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte)."
      ],
      [
       [
@@ -3214,7 +3246,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte). Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
      ],
      [
       [
@@ -3251,7 +3283,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte). Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
      ],
      [
       [
@@ -3387,7 +3419,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte)."
      ],
      [
       [
@@ -3424,7 +3456,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte)."
      ],
      [
       [
@@ -3858,7 +3890,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte). Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
      ],
      [
       [
@@ -3904,7 +3936,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois. Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte). Un investigateur qui prononce la Phrase devant le miroir de l'Entrée de la cave bascule aussitôt et prend 1 point d'horreur."
      ],
      [
       [
@@ -4060,7 +4092,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte)."
      ],
      [
       [
@@ -4106,7 +4138,7 @@
        3,
        "effet"
       ],
-      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque pion Reflet encore en jeu attaque une fois."
+      "Si l'Objectif n'a pas encore été révélé, révélez-le. Chaque investigateur qui se trouve dans la maison-reflet voit son Reflet se retourner contre lui : placez 1 Cultiste dans sa salle (1 Zombie s'il n'y a plus de Cultiste dans la boîte)."
      ],
      [
       [

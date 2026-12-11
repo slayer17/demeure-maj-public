@@ -1,6 +1,6 @@
 {
-  "version": "3.95.0",
+  "version": "3.96.0",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Texte miroir ecrit a l'envers lettre par lettre : le joueur le touche pour le lire a l'endroit (scenario « De l'autre cote du miroir (V2) »).",
-  "code": 239
+  "notes": "Echiquier du Cavalier (scenario « De l'autre cote du miroir ») : Maitre du jeu → roue crantee → Tests de jeux ; bascules, repasser le verre et temps qui accelere.",
+  "code": 240
 }
