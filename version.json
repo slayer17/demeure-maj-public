@@ -1,6 +1,6 @@
 {
-  "version": "3.96.1",
+  "version": "3.96.2",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Echiquier : le decor se brouille progressivement au depart (transition nette vers flou), plateau fixe.",
-  "code": 241
+  "notes": "Echiquier : nouveau decor realiste (damier de marbre), pieces re-rendues, mode plein ecran pour toucher les cases.",
+  "code": 242
 }
