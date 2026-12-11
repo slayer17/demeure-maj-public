@@ -1,6 +1,6 @@
 {
-  "version": "3.96.0",
+  "version": "3.96.1",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Echiquier du Cavalier (scenario « De l'autre cote du miroir ») : Maitre du jeu → roue crantee → Tests de jeux ; bascules, repasser le verre et temps qui accelere.",
-  "code": 240
+  "notes": "Echiquier : le decor se brouille progressivement au depart (transition nette vers flou), plateau fixe.",
+  "code": 241
 }
