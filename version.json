@@ -1,6 +1,6 @@
 {
-  "version": "3.96.2",
+  "version": "3.96.3",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Echiquier : nouveau decor realiste (damier de marbre), pieces re-rendues, mode plein ecran pour toucher les cases.",
-  "code": 242
+  "notes": "Echiquier : la piece entiere avant le clic, puis zoom et flou vers le plateau au lancement.",
+  "code": 243
 }
