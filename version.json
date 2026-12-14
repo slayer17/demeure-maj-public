@@ -1,6 +1,6 @@
 {
-  "version": "3.96.3",
+  "version": "3.96.4",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Echiquier : la piece entiere avant le clic, puis zoom et flou vers le plateau au lancement.",
-  "code": 243
+  "notes": "Pieces en 3D : cavalier (morceaux puis entier), pion Reflet, reine ; la Reine eclate quand on gagne, elle ecrase le Cavalier au 5e echec.",
+  "code": 244
 }
