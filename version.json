@@ -1,6 +1,6 @@
 {
-  "version": "3.96.4",
+  "version": "3.96.5",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Pieces en 3D : cavalier (morceaux puis entier), pion Reflet, reine ; la Reine eclate quand on gagne, elle ecrase le Cavalier au 5e echec.",
-  "code": 244
+  "notes": "Nouvelle Reine de Coeur en 3D (rendu porcelaine), plateau plus clair, indices du Chat sur les cases surveillees (scenario Miroir), mode test qui montre les cases surveillees.",
+  "code": 245
 }

@@ -374,34 +374,34 @@
        {
         "numero": 4,
         "salle": "Rangement de la cave",
-        "texte": "Le coffret cède. Sur le napperon brodé : une petite clé en laiton et une étiquette, « PETITE : ELLE OUVRE LA PORTE PETITE ». Derrière les étagères, quelque chose racle la pierre, lentement.",
+        "texte": "Le coffret cède. Sur le napperon brodé : une petite clé en laiton et une étiquette, « PETITE : ELLE OUVRE LA PORTE PETITE ». Derrière les étagères, quelque chose racle la pierre, lentement. Une griffe de chat a gravé dans la marge : « Le damier a des yeux, huit en tout, et ils sont répartis entre les feuillets : mettez-les en commun. Les deux premières cases qui vous regardent : A6 et C4. N'y posez jamais le pied. »",
         "jumelle": {
          "salle": "Rangement de la cave (miroir)",
-         "texte": "⟦MIROIR⟧La valise s'ouvre sur une clé en laiton, mais énorme, impossible à tenir. Elle rapetisse quand on ne la regarde pas. Étiquette : « BOIS-MOI ».⟦/MIROIR⟧"
+         "texte": "⟦MIROIR⟧La valise s'ouvre sur une clé en laiton, mais énorme, impossible à tenir. Elle rapetisse quand on ne la regarde pas. Étiquette : « BOIS-MOI ». Une griffe de chat a gravé dans la marge : « Le damier a des yeux, huit en tout, et ils sont répartis entre les feuillets : mettez-les en commun. Les deux premières cases qui vous regardent : A6 et C4. N'y posez jamais le pied. »⟦/MIROIR⟧"
         }
        },
        {
         "numero": 3,
         "salle": "Crypte",
-        "texte": "Dans le cercueil ouvert, gravé au couteau : « DIS-LE EN ENTIER, ET SANS BÉGAYER. » Une clé en argent est cousue dans la doublure.",
+        "texte": "Dans le cercueil ouvert, gravé au couteau : « DIS-LE EN ENTIER, ET SANS BÉGAYER. » Une clé en argent est cousue dans la doublure. Une griffe de chat a gravé dans la marge : « Deux autres cases vous guettent : D1 et E2. Le cheval qui s'y pose ne revient pas. »",
         "jumelle": {
          "salle": "Crypte (miroir)",
-         "texte": "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. »⟦/MIROIR⟧"
+         "texte": "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. » Une griffe de chat a gravé dans la marge : « Deux autres cases vous guettent : D1 et E2. Le cheval qui s'y pose ne revient pas. »⟦/MIROIR⟧"
         }
        },
        {
         "numero": 2,
         "salle": "Grenier (miroir)",
-        "texte": "⟦MIROIR⟧Dans le terrier, une montre à gousset tourne à l'envers. Ses chiffres dessinent la première moitié d'une phrase : « Le miroir n'a pas de côté… »⟦/MIROIR⟧ Vous tenez la Phrase Magique.",
+        "texte": "⟦MIROIR⟧Dans le terrier, une montre à gousset tourne à l'envers. Ses chiffres dessinent la première moitié d'une phrase : « Le miroir n'a pas de côté… »⟦/MIROIR⟧ Vous tenez la Phrase Magique. Une griffe de chat a gravé dans la marge : « Encore deux, plus près de la Reine : E4 et G4. Ne vous y fiez pas. »",
         "jumelle": {
          "salle": "Grenier",
-         "texte": "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » "
+         "texte": "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » Une griffe de chat a gravé dans la marge : « Encore deux, plus près de la Reine : E4 et G4. Ne vous y fiez pas. »"
         }
        },
        {
         "numero": 1,
         "salle": "Laboratoire (miroir)",
-        "texte": "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+        "texte": "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
        }
       ]
      }
@@ -586,7 +586,7 @@
       "option": "A",
       "titre": "Dire la phrase au miroir",
       "texte_revelation": "Le dernier feuillet est clair : il n'y a plus qu'une porte, et elle est au milieu des deux maisons. Il faut dire la Phrase Magique devant l'échiquier du Vestibule avant que la Reine n'ait fait tomber toutes les têtes.",
-      "victoire_investigateurs": "Un investigateur est dans le Vestibule avec la carte Phrase Magique et résout l'Énigme Rune #8 (le miroir-échiquier), avant la fin du dernier événement.",
+      "victoire_investigateurs": "Un investigateur est dans le Vestibule avec la carte Phrase Magique et résout l'énigme de l'Échiquier du Cavalier (le miroir-échiquier, sur téléphone : le Cavalier doit atteindre la Reine en 4 bonds, 5 essais pour toute l'équipe), avant la fin du dernier événement.",
       "victoire_gardien": "La dernière carte Événement est résolue avant que l'énigme soit résolue, ou 2 investigateurs sont tués ou deviennent fous.",
       "condition_revelation": "Se révèle quand l'Indice 1 est trouvé (ou à l'Événement IV, si ce n'est pas déjà fait).",
       "fin_victoire": "Le damier se fendille d'un bord à l'autre. Les deux maisons se détachent comme deux feuilles. De l'autre côté du verre, le Dr Sparrow, la vraie, reprend son souffle, retire son chapeau et dit simplement : « Vous avez mis du temps. »",
@@ -766,7 +766,7 @@
      "PASSAGE GARANTI : si personne ne bascule, on peut quand même passer d'une maison à l'autre à pied : Escalier du grenier ↔ Vestibule ↔ Escalier du grenier (miroir). Le Vestibule n'a jamais de bascule.",
      "TEXTE MIROIR : les textes marqués « miroir » s'affichent écrits à l'envers, lettre par lettre, sur le téléphone du joueur. Il touche le passage pour le lire à l'endroit. Ne le lis pas à voix haute avant qu'il l'ait fait.",
      "Les Indices 4, 3 et 2 ont DEUX moitiés (l'Indice 1 n'en a qu'une) : la moitié normale dans la salle de la maison normale, la moitié reflet dans la salle jumelle. Une moitié seule fait avancer, il faut les deux pour agir. Ton tableau t'indique les deux.",
-     "Énigmes : le Coffret (Énigme Verrou #5A) dans « Rangement de la cave » et la Valise (Énigme Verrou #6A) dans « Rangement de la cave (miroir) » se jouent avec les cartes. Le Miroir-Échiquier (Énigme Rune #8, taille 3×2) se lance sur téléphone dans le Vestibule quand un investigateur y dit la Phrase. Une énigme jouée côté reflet a ses commandes inversées.",
+     "Énigmes : le Coffret (Énigme Verrou #5A) dans « Rangement de la cave » et la Valise (Énigme Verrou #6A) dans « Rangement de la cave (miroir) » se jouent avec les cartes. Le Miroir-Échiquier (énigme de l'Échiquier du Cavalier : 4 bonds, 5 essais partagés par toute l'équipe) se lance sur téléphone dans le Vestibule quand un investigateur y dit la Phrase. Une énigme jouée côté reflet a ses commandes inversées.",
      "Les Cultistes sont dans la maison normale : ils arrivent par la carte Action « Invoquer des Adorateurs » sur l'Autel de « Entrée de la cave » et par l'Événement I. Les Zombies et la Sorcière (la Duchesse, dans « Entrée de la cave (miroir) ») sont dans le reflet.",
      "Ne dépense pas toute ta menace dans les premiers tours : les investigateurs se séparent vite, une moitié de chaque côté. Garde au moins un monstre actif dans chaque maison.",
      "La porte d'entrée du Vestibule (côté sud) est fermée pour tout le scénario. Il n'y a pas d'autre sortie que de gagner.",
@@ -1212,7 +1212,7 @@
        "jumelle",
        "texte"
       ],
-      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. »⟦/MIROIR⟧"
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. » Une griffe de chat a gravé dans la marge : « Deux autres cases vous guettent : D1 et E2. Le cheval qui s'y pose ne revient pas. »⟦/MIROIR⟧"
      ],
      [
       [
@@ -1225,7 +1225,7 @@
        "jumelle",
        "texte"
       ],
-      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. »"
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. » Une griffe de chat a gravé dans la marge : « Encore deux, plus près de la Reine : E4 et G4. Ne vous y fiez pas. »"
      ],
      [
       [
@@ -1237,7 +1237,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -1299,7 +1299,7 @@
        "jumelle",
        "texte"
       ],
-      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. »⟦/MIROIR⟧"
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. » Une griffe de chat a gravé dans la marge : « Deux autres cases vous guettent : D1 et E2. Le cheval qui s'y pose ne revient pas. »⟦/MIROIR⟧"
      ],
      [
       [
@@ -1312,7 +1312,7 @@
        "jumelle",
        "texte"
       ],
-      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » "
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » Une griffe de chat a gravé dans la marge : « Encore deux, plus près de la Reine : E4 et G4. Ne vous y fiez pas. »"
      ],
      [
       [
@@ -1324,7 +1324,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -1462,7 +1462,7 @@
        "jumelle",
        "texte"
       ],
-      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. »⟦/MIROIR⟧"
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. » Une griffe de chat a gravé dans la marge : « Deux autres cases vous guettent : D1 et E2. Le cheval qui s'y pose ne revient pas. »⟦/MIROIR⟧"
      ],
      [
       [
@@ -1475,7 +1475,7 @@
        "jumelle",
        "texte"
       ],
-      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. »"
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. » Une griffe de chat a gravé dans la marge : « Encore deux, plus près de la Reine : E4 et G4. Ne vous y fiez pas. »"
      ],
      [
       [
@@ -1487,7 +1487,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -1578,7 +1578,7 @@
        "jumelle",
        "texte"
       ],
-      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. »⟦/MIROIR⟧"
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. » Une griffe de chat a gravé dans la marge : « Deux autres cases vous guettent : D1 et E2. Le cheval qui s'y pose ne revient pas. »⟦/MIROIR⟧"
      ],
      [
       [
@@ -1591,7 +1591,7 @@
        "jumelle",
        "texte"
       ],
-      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » "
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » Une griffe de chat a gravé dans la marge : « Encore deux, plus près de la Reine : E4 et G4. Ne vous y fiez pas. »"
      ],
      [
       [
@@ -1603,7 +1603,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -1695,7 +1695,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule. Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule. Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -1803,7 +1803,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -1924,7 +1924,7 @@
        "jumelle",
        "texte"
       ],
-      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. »⟦/MIROIR⟧"
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. » Une griffe de chat a gravé dans la marge : « Deux autres cases vous guettent : D1 et E2. Le cheval qui s'y pose ne revient pas. »⟦/MIROIR⟧"
      ],
      [
       [
@@ -1937,7 +1937,7 @@
        "jumelle",
        "texte"
       ],
-      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. »"
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. » Une griffe de chat a gravé dans la marge : « Encore deux, plus près de la Reine : E4 et G4. Ne vous y fiez pas. »"
      ],
      [
       [
@@ -1949,7 +1949,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule. Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule. Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -2097,7 +2097,7 @@
        "jumelle",
        "texte"
       ],
-      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. »⟦/MIROIR⟧"
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. » Une griffe de chat a gravé dans la marge : « Deux autres cases vous guettent : D1 et E2. Le cheval qui s'y pose ne revient pas. »⟦/MIROIR⟧"
      ],
      [
       [
@@ -2110,7 +2110,7 @@
        "jumelle",
        "texte"
       ],
-      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » "
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » Une griffe de chat a gravé dans la marge : « Encore deux, plus près de la Reine : E4 et G4. Ne vous y fiez pas. »"
      ],
      [
       [
@@ -2122,7 +2122,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -2271,7 +2271,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule. Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule. Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -2408,7 +2408,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -2558,7 +2558,7 @@
        "jumelle",
        "texte"
       ],
-      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. »⟦/MIROIR⟧"
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. » Une griffe de chat a gravé dans la marge : « Deux autres cases vous guettent : D1 et E2. Le cheval qui s'y pose ne revient pas. »⟦/MIROIR⟧"
      ],
      [
       [
@@ -2571,7 +2571,7 @@
        "jumelle",
        "texte"
       ],
-      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. »"
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. » Une griffe de chat a gravé dans la marge : « Encore deux, plus près de la Reine : E4 et G4. Ne vous y fiez pas. »"
      ],
      [
       [
@@ -2583,7 +2583,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule. Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Quelqu'un rit au loin : « Changez de place ! Changez de place ! » Une chaise grince dans le Vestibule. Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -2760,7 +2760,7 @@
        "jumelle",
        "texte"
       ],
-      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. »⟦/MIROIR⟧"
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. » Une griffe de chat a gravé dans la marge : « Deux autres cases vous guettent : D1 et E2. Le cheval qui s'y pose ne revient pas. »⟦/MIROIR⟧"
      ],
      [
       [
@@ -2773,7 +2773,7 @@
        "jumelle",
        "texte"
       ],
-      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » "
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » Une griffe de chat a gravé dans la marge : « Encore deux, plus près de la Reine : E4 et G4. Ne vous y fiez pas. »"
      ],
      [
       [
@@ -2785,7 +2785,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -2943,7 +2943,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne. Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne. Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -3051,7 +3051,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -3172,7 +3172,7 @@
        "jumelle",
        "texte"
       ],
-      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. »⟦/MIROIR⟧"
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. » Une griffe de chat a gravé dans la marge : « Deux autres cases vous guettent : D1 et E2. Le cheval qui s'y pose ne revient pas. »⟦/MIROIR⟧"
      ],
      [
       [
@@ -3185,7 +3185,7 @@
        "jumelle",
        "texte"
       ],
-      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. »"
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. » Une griffe de chat a gravé dans la marge : « Encore deux, plus près de la Reine : E4 et G4. Ne vous y fiez pas. »"
      ],
      [
       [
@@ -3197,7 +3197,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne. Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne. Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -3345,7 +3345,7 @@
        "jumelle",
        "texte"
       ],
-      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. »⟦/MIROIR⟧"
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. » Une griffe de chat a gravé dans la marge : « Deux autres cases vous guettent : D1 et E2. Le cheval qui s'y pose ne revient pas. »⟦/MIROIR⟧"
      ],
      [
       [
@@ -3358,7 +3358,7 @@
        "jumelle",
        "texte"
       ],
-      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » "
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » Une griffe de chat a gravé dans la marge : « Encore deux, plus près de la Reine : E4 et G4. Ne vous y fiez pas. »"
      ],
      [
       [
@@ -3370,7 +3370,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -3519,7 +3519,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne. Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne. Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -3656,7 +3656,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -3806,7 +3806,7 @@
        "jumelle",
        "texte"
       ],
-      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. »⟦/MIROIR⟧"
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face au grand miroir de l'Entrée de la cave. Vite, avant qu'ils ne vous voient. » Une griffe de chat a gravé dans la marge : « Deux autres cases vous guettent : D1 et E2. Le cheval qui s'y pose ne revient pas. »⟦/MIROIR⟧"
      ],
      [
       [
@@ -3819,7 +3819,7 @@
        "jumelle",
        "texte"
       ],
-      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. »"
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » En marge, quelqu'un a ajouté : « Ne crois pas ton reflet. Il parle à l'envers. » Une griffe de chat a gravé dans la marge : « Encore deux, plus près de la Reine : E4 et G4. Ne vous y fiez pas. »"
      ],
      [
       [
@@ -3831,7 +3831,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne. Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. Mon reflet vous a menti : jamais devant le miroir de la cave, il vous avalerait. Dites la phrase en entier face à l'échiquier du Vestibule. »⟦/MIROIR⟧ Le sol du Vestibule se met à trembler, case après case, comme un damier qu'on retourne. Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
@@ -4008,7 +4008,7 @@
        "jumelle",
        "texte"
       ],
-      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. »⟦/MIROIR⟧"
+      "⟦MIROIR⟧Le reflet du Dr Sparrow chuchote de l'autre côté du verre : « Il y a une phrase en deux morceaux. On la dit face à l'échiquier, au milieu de la maison. Dépêchez-vous. » Une griffe de chat a gravé dans la marge : « Deux autres cases vous guettent : D1 et E2. Le cheval qui s'y pose ne revient pas. »⟦/MIROIR⟧"
      ],
      [
       [
@@ -4021,7 +4021,7 @@
        "jumelle",
        "texte"
       ],
-      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » "
+      "Au fond d'un chapeau de malle, une doublure brodée porte la seconde moitié d'une phrase : « …et tout reflet rentre chez lui. » Une griffe de chat a gravé dans la marge : « Encore deux, plus près de la Reine : E4 et G4. Ne vous y fiez pas. »"
      ],
      [
       [
@@ -4033,7 +4033,7 @@
        3,
        "texte"
       ],
-      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif."
+      "⟦MIROIR⟧Sur la longue table du thé, sous une tasse : le dernier feuillet du journal du Dr Sparrow. « Je ne suis pas la vraie. La vraie est restée derrière le verre. Dites la phrase en entier face à l'échiquier du Vestibule, et le miroir se brisera. »⟦/MIROIR⟧ Une silhouette couronnée traverse le damier à grands pas : « Qu'on les mène au Vestibule ! » Révélez la carte Objectif. Une griffe de chat a gravé dans la marge : « Les deux dernières : F7 et G5. Avec les autres feuillets, vous les avez toutes. Quatre bonds, une seule route. »"
      ],
      [
       [
