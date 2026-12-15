@@ -1,6 +1,6 @@
 {
-  "version": "3.96.5",
+  "version": "3.96.6",
   "fichier": "Demeures-La-partie.apk",
-  "notes": "Nouvelle Reine de Coeur en 3D (rendu porcelaine), plateau plus clair, indices du Chat sur les cases surveillees (scenario Miroir), mode test qui montre les cases surveillees.",
-  "code": 245
+  "notes": "Roulette de l'événement et bascule révisée (scénario Miroir)",
+  "code": 246
 }
