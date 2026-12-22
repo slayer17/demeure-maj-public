@@ -278,17 +278,17 @@
        {
         "numero": 4,
         "salle": "Souterrain 1",
-        "texte": "En réparant le relais, les lampes de la galerie se rallument une à une. Sur une marche, la lanterne de Wren, la mèche encore chaude, et un lourd pied-de-biche : prenez la carte « Pied-de-biche ». Au mur, à hauteur d'homme, trois traits de craie : il compte les nuits. Plus loin, une dalle scellée ferme l'entrée de la crypte."
+        "texte": "En réparant le relais, les lampes de la galerie se rallument une à une. Sur une marche, la lanterne de Wren, la mèche encore chaude, et un lourd pied-de-biche. Au mur, à hauteur d'homme, trois traits de craie : il compte les nuits. Plus loin, une dalle scellée ferme l'entrée de la crypte."
        },
        {
         "numero": 3,
         "salle": "Crypte",
-        "texte": "En soulevant la dalle avec le pied-de-biche, vous découvrez la crypte. Dans les niches, les objets de ceux qui ont répondu à la Voix : une montre arrêtée, une poupée, un chapeau, une photographie jaunie. Au bout d'une chaîne pendue à un crochet, une clé : prenez la carte « Clé en Argent ». Une grille rouillée, plus loin, ferme une petite chapelle."
+        "texte": "En soulevant la dalle avec le pied-de-biche, vous découvrez la crypte. Dans les niches, les objets de ceux qui ont répondu à la Voix : une montre arrêtée, une poupée, un chapeau, une photographie jaunie. Au bout d'une chaîne pendue à un crochet, une clé. Une grille rouillée, plus loin, ferme une petite chapelle."
        },
        {
         "numero": 2,
         "salle": "Chapelle",
-        "texte": "La grille cède. La chapelle est silencieuse, aucune créature n'y entre. Sur les murs, des fresques : des veilleurs se relaient autour d'une cloche, et sous la mer, une forme endormie qu'on ne distingue pas. Au-dessus de l'autel, en grand, le même signe que sur la photo et la porte de pierre : un cercle d'où s'échappent des lignes ondulées. Gravés dans l'autel, quatre signes que vous savez lire désormais : G – L – A – S. Prenez la carte « Phrase Magique ». Les fresques montrent aussi l'ordre des coups de la cloche."
+        "texte": "La grille cède. La chapelle est silencieuse, aucune créature n'y entre. Sur les murs, des fresques : des veilleurs se relaient autour d'une cloche, et sous la mer, une forme endormie qu'on ne distingue pas. Au-dessus de l'autel, en grand, le même signe que sur la photo et la porte de pierre : un cercle d'où s'échappent des lignes ondulées. Gravés dans l'autel, quatre signes que vous savez lire désormais : G – L – A – S."
        },
        {
         "numero": 1,
